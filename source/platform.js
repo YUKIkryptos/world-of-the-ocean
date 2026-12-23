@@ -4,23 +4,50 @@
    - 'room': rooms with presence, carried over a WebSocket relay server (see online-server). */
 (()=>{
  if(window.claude&&window.claude.use)return;
- const SRV=()=>{try{const v=JSON.parse(localStorage.getItem('nutao3-srv')||'null');if(typeof v==='string'&&v.trim())return v.trim()}catch(e){}return window.NUTAO_DEFAULT_SERVER||'ws://localhost:8787'};
+ // Accept what people paste: https://x.onrender.com, x.onrender.com, wss://x..., localhost:8787
+ const LOCAL=/^(localhost|127\.|10\.|192\.168\.|172\.(1[6-9]|2\d|3[01])\.|\[::1\]|[^.:/]+(:|$))/i;
+ function norm(v){v=String(v||'').trim().replace(/\s+/g,'');if(!v)return'';
+  if(/^https?:\/\//i.test(v))v=v.replace(/^http/i,'ws');else if(!/^wss?:\/\//i.test(v))v=(LOCAL.test(v)||/^\d+(\.\d+){3}(:|\/|$)/.test(v)?'ws://':'wss://')+v;
+  if(/^ws:\/\/[^/]+\.(onrender\.com|trycloudflare\.com)(\/|$)/i.test(v))v='wss'+v.slice(2); // these hosts are encrypted only
+  return v.replace(/\/+$/,'')}
+ const isLocal=u=>LOCAL.test(u.replace(/^wss?:\/\//i,''));
+ const DEF=()=>norm(window.NUTAO_DEFAULT_SERVER)||'ws://localhost:8787';
+ const SRV=()=>{try{const v=JSON.parse(localStorage.getItem('nutao3-srv')||'null');if(typeof v==='string'&&v.trim())return norm(v)}catch(e){}return DEF()};
+ const sleep=t=>new Promise(r=>setTimeout(r,t)),fail=c=>Object.assign(new Error(c),{code:c});
+ // Free hosting puts an idle server to sleep. A plain web request wakes it; the answer itself does not matter.
+ const WAIT=window.NUTAO_WAIT_MS||120000;let wokeAt=0,wokeUrl='';
+ async function ping(url){const ac=new AbortController(),to=setTimeout(()=>ac.abort(),20000);
+  try{await fetch(url.replace(/^ws/i,'http')+'/?wake='+Date.now(),{mode:'no-cors',cache:'no-store',credentials:'omit',signal:ac.signal});return true}catch(e){return ac.signal.aborted}finally{clearTimeout(to)}}
+ function wake(){const u=SRV();if(isLocal(u)||(u===wokeUrl&&Date.now()-wokeAt<60000))return;wokeAt=Date.now();wokeUrl=u;ping(u)}
  const me='p'+Math.random().toString(36).slice(2,10)+Date.now().toString(36).slice(-4);
  const MAXB=4096,rooms=new Map();let ws=null,wsUrl='',opening=null;
  const send=o=>{if(ws&&ws.readyState===1)ws.send(JSON.stringify(o))};
  const fz=o=>Object.freeze(o);
+ // one attempt
+ function open1(url,ms){return new Promise((res,rej)=>{let s;try{s=new WebSocket(url)}catch(e){rej(fail(e&&e.name==='SecurityError'?'insecure':'address'));return}ws=s;let up=false;
+   const to=setTimeout(()=>{rej(fail('timeout'));try{s.close()}catch(e){}},ms);
+   s.onopen=()=>{clearTimeout(to);if(ws!==s){try{s.close()}catch(e){}rej(fail('cancelled'));return}up=true;s.send(JSON.stringify({t:'hello',peer:me,v:1}));res(s)};
+   s.onerror=()=>{clearTimeout(to);rej(fail('refused'))};
+   s.onclose=()=>{clearTimeout(to);rej(fail('refused'));if(ws===s){ws=null;if(up){opening=null;for(const r of[...rooms.values()])r._lost()}}};
+   s.onmessage=e=>{let d;try{d=JSON.parse(e.data)}catch(x){return}if(d.t==='ping'){send({t:'pong'});return}const r=rooms.get(d.room);if(r)r._msg(d)}})}
+ let turn=0;
+ // A public server may be asleep: keep trying while something answers at that address. A local one answers at once or not at all.
+ async function dial(url,my){const end=Date.now()+WAIT;let dead=0;
+  for(;;){
+   const seen=isLocal(url)?null:ping(url);
+   try{return await open1(url,seen?20000:7000)}catch(e){if(my!==turn)throw fail('cancelled');if(!seen||e.code==='insecure'||e.code==='address')throw e}
+   if(await seen)dead=0;else if(++dead>=3)throw fail('unreachable');
+   if(my!==turn)throw fail('cancelled');if(Date.now()>end)throw fail('timeout');
+   await sleep(2500);if(my!==turn)throw fail('cancelled')}}
  function connect(){const url=SRV();
-  if(ws&&ws.readyState<=1&&wsUrl===url)return opening;
+  if(wsUrl===url&&opening)return opening;
   if(ws){const old=ws;ws=null;try{old.close()}catch(e){}for(const r of[...rooms.values()])r._lost()}
-  wsUrl=url;
-  opening=new Promise((res,rej)=>{let s;try{s=new WebSocket(url)}catch(e){rej(e);return}ws=s;
-   const to=setTimeout(()=>{rej(new Error('timeout'));try{s.close()}catch(e){}},7000);
-   s.onopen=()=>{clearTimeout(to);s.send(JSON.stringify({t:'hello',peer:me,v:1}));res(s)};
-   s.onerror=()=>{clearTimeout(to);rej(new Error('connect failed'))};
-   s.onclose=()=>{clearTimeout(to);if(ws===s){ws=null;opening=null;for(const r of[...rooms.values()])r._lost()}};
-   s.onmessage=e=>{let d;try{d=JSON.parse(e.data)}catch(x){return}if(d.t==='ping'){send({t:'pong'});return}const r=rooms.get(d.room);if(r)r._msg(d)}});
-  opening.catch(()=>{if(ws&&ws.readyState!==1)ws=null;opening=null});
-  return opening}
+  wsUrl=url;const my=++turn,p=opening=dial(url,my);
+  p.catch(()=>{if(opening===p){opening=null;if(ws&&ws.readyState!==1)ws=null}});
+  return p}
+ function cancel(){if(ws&&ws.readyState===1)return;turn++;opening=null;const old=ws;ws=null;if(old)try{old.close()}catch(e){}}
+ // while sitting in a room, say something now and then so the server is not put to sleep under the players
+ setInterval(()=>{if(rooms.size)send({t:'pong'})},60000);
  function mkRoom(name){
   const peers=new Map(),subs=new Set(),conn=new Set();let my={},snap=fz([]),alive=true,ready=null;
   const self=()=>fz({peer:me,isMe:true,sameTab:true,presence:fz(my),updatedAt:Date.now()});
@@ -53,5 +80,6 @@
    await Promise.race([r._wait,new Promise((_,rej)=>setTimeout(()=>rej(new Error('join timeout')),7000))]).catch(e=>{rooms.delete(name);throw e});
    return r},
   peers:()=>[],presence:async()=>{},onPeers:()=>()=>{},emit:async()=>{},on:()=>()=>{},connected:()=>!!ws&&ws.readyState===1,onConnection:()=>()=>{}};
+ window.oceanNet={norm,wake,cancel,def:DEF,local:()=>isLocal(SRV())};
  window.claude={use:async n=>n==='room'?room:null};
 })();

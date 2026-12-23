@@ -1,0 +1,18 @@
+# Render 部署配置：在 Render 里用 Blueprint 选择这个仓库，就会按下面的设置建立联机服务器。
+services:
+  - type: web
+    name: world-of-the-ocean-relay
+    runtime: node
+    plan: free
+    region: singapore
+    rootDir: online-server
+    buildCommand: npm ci --omit=dev
+    startCommand: node server.js
+    healthCheckPath: /
+    # 只有联机服务器的文件改动时才重新部署，更新游戏不会打断正在联机的玩家
+    buildFilter:
+      paths:
+        - online-server/**
+    envVars:
+      - key: NODE_VERSION
+        value: 24.24.0

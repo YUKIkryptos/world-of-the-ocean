@@ -13,6 +13,15 @@ npm start
 - 用浏览器打开 `http://localhost:8787`，看到 `ocean relay ok` 就说明服务器在运行。
 - 游戏里的服务器地址填 `ws://localhost:8787`；同一局域网的其他电脑填 `ws://这台电脑的IP:8787`。
 
+## 免费部署到 Render
+
+仓库根目录的 `render.yaml` 已经写好设置：免费方案、新加坡机房、只有 `online-server` 里的文件改动时才重新部署。
+
+1. 打开 https://render.com/deploy?repo=https://github.com/YUKIkryptos/world-of-the-ocean 并确认部署。
+2. 完成后把得到的 `https://……onrender.com` 填进游戏的「服务器」。
+
+机房地点建立后不能改，要换地点需要删掉重建。
+
 ## 部署到公网（以 Ubuntu 云服务器为例）
 
 1. 买一个域名，添加一条 A 记录（例如 `relay.你的域名.com`），指向云服务器的 IP。

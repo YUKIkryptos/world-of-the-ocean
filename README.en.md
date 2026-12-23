@@ -27,9 +27,18 @@ Download the repository and open `index.html`. Progress is saved in your browser
 | `index.html` | The built game |
 | `source/` | Game source, translations and build script |
 | `online-server/` | Relay server for online battles (Node.js) |
+| `render.yaml` | Render deployment settings |
 | `steam-app/` | Desktop build (Electron) |
 
 ## Online battles
+
+### Free hosting on Render
+
+[![Deploy to Render](https://render.com/images/deploy-to-render-button.svg)](https://render.com/deploy?repo=https://github.com/YUKIkryptos/world-of-the-ocean)
+
+The settings are in `render.yaml`. When the deploy finishes, paste the `https://….onrender.com` address into Online → Server in the game. Every player uses the same address. A free server sleeps when nobody uses it; the game wakes it and waits, which takes about a minute.
+
+### On your own computer
 
 1. Install Node.js 20 or later.
 2. In `online-server`, run `npm install`, then `npm start`.

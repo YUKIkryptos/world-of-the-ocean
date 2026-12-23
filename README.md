@@ -22,7 +22,7 @@
 
 下载本仓库，双击 `index.html` 即可单机游玩。存档保存在浏览器里。
 
-联机需要一个转发服务器，见下面的「联机」。
+联机需要一个转发服务器，见下面的「联机」。联机页面里的「服务器」要填同一个地址，所有玩家才能见面。
 
 ### 基本操作
 
@@ -42,16 +42,31 @@
 | `index.html` | 生成好的游戏，直接打开 |
 | `source/` | 游戏源代码、翻译和生成脚本 |
 | `online-server/` | 联机转发服务器（Node.js），[说明](online-server/README.md) |
+| `render.yaml` | Render 部署设置 |
 | `steam-app/` | 桌面版打包项目（Electron），[说明](steam-app/README.md) |
 
 ## 联机
+
+### 办法一：免费部署到 Render（不用自己的电脑）
+
+[![Deploy to Render](https://render.com/images/deploy-to-render-button.svg)](https://render.com/deploy?repo=https://github.com/YUKIkryptos/world-of-the-ocean)
+
+1. 点上面的按钮，或在 Render 里选 New → Blueprint，再选这个仓库。设置已经写在 `render.yaml` 里，确认后就会开始部署。
+2. 部署完成后，会得到 `https://……onrender.com` 这样的网址。用浏览器打开，看到 `ocean relay ok` 就说明服务器在运行。
+3. 把这个网址填进游戏的「联机对战 → 服务器」，所有玩家填同一个。`https://` 开头的网址可以直接粘贴。
+
+免费服务器一段时间没人用就会休眠。游戏会自动唤醒它并等待，大约需要 1 分钟。
+
+想让大家不用填地址，就把网址写进 `source/server.json` 的 `default`，再重新生成游戏。
+
+### 办法二：在自己的电脑上运行
 
 1. 安装 Node.js 20 或更新版本。
 2. 在 `online-server` 里运行 `npm install`，再运行 `npm start`。
 3. 打开游戏 → 联机对战，「服务器」填 `ws://localhost:8787`。同一局域网的其他电脑填 `ws://这台电脑的IP:8787`。
 4. 一人创建房间，其他人输入 4 位房间号加入。
 
-要和外地朋友玩，需要把服务器放到公网。如果游戏网页用 `https://` 打开（例如 GitHub Pages），服务器地址必须是 `wss://`，做法见 [online-server/README.md](online-server/README.md)。
+要用自己的云服务器和外地朋友玩，需要把服务器放到公网。如果游戏网页用 `https://` 打开（例如 GitHub Pages），服务器地址必须是 `wss://`，做法见 [online-server/README.md](online-server/README.md)。
 
 对战由房主的设备计算，房主要让游戏保持在前台。
 
