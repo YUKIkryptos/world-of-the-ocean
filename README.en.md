@@ -1,0 +1,56 @@
+# The World of the Ocean
+
+[中文](README.md) | **English**
+
+A top-down real-time naval strategy game. Build a fleet, find the enemy in the fog of war with spotting, radar and aircraft, and command many warships at once.
+
+The whole game is one HTML file. It runs in a desktop or phone browser, in Chinese, English and Japanese.
+
+![Battle](docs/battle.jpg)
+
+## Features
+
+- **106 warships**: 77 from WWII, 23 from the Cold War and 6 flagships, from the US, Japan, Germany, the UK, the USSR, France, Italy, China and Russia.
+- **Four modes**: battles against the AI (5 difficulty levels), a campaign (4 fronts, 38 missions), a sandbox (up to 40 v 40) and online battles for 2–4 players.
+- **Weapons and detection**: guns, torpedoes, missiles, depth charges, mines, carrier squadrons, submarines, smoke, radar and sonar.
+- **Capture points**, module damage and damage control, day/night and weather, captains, ranks and national traits.
+- Every hotkey can be changed. All sound and music is synthesised at run time.
+
+## Play
+
+Download the repository and open `index.html`. Progress is saved in your browser.
+
+## Folders
+
+| Path | Purpose |
+|---|---|
+| `index.html` | The built game |
+| `source/` | Game source, translations and build script |
+| `online-server/` | Relay server for online battles (Node.js) |
+| `steam-app/` | Desktop build (Electron) |
+
+## Online battles
+
+1. Install Node.js 20 or later.
+2. In `online-server`, run `npm install`, then `npm start`.
+3. In the game, open Online and set the server to `ws://localhost:8787`. Other computers on the same network use `ws://YOUR-IP:8787`.
+4. One player creates a room; the others join with its 4-digit code.
+
+If the game page is opened over `https://` (GitHub Pages, for example), the server address must start with `wss://`.
+
+The host's device runs the battle, so the host must keep the game in the foreground.
+
+## Build
+
+```
+cd source
+python3 build_standalone.py
+```
+
+This rebuilds `index.html` and `steam-app/app/index.html` from `source/game.html` and `source/i18n/dict.json`.
+
+## Notes
+
+- Ship data is based on public World of Warships figures and historical sources, simplified for this game. This is an unofficial fan game. It is not affiliated with Wargaming and uses none of its art, models or sounds.
+- Gold is only an in-game number. No payment service is connected and it cannot be bought.
+- See [THIRD_PARTY.md](THIRD_PARTY.md) for third-party licences and [CHANGELOG.md](CHANGELOG.md) for changes.

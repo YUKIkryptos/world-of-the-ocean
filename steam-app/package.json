@@ -1,0 +1,52 @@
+{
+  "name": "world-of-the-ocean",
+  "productName": "The World of the Ocean",
+  "version": "1.0.0",
+  "description": "海战世界 — naval RTS",
+  "main": "main.js",
+  "private": true,
+  "scripts": {
+    "start": "electron .",
+    "smoke": "cross-env NUTAO_SMOKE=1 electron .",
+    "dist:win": "electron-builder --win --x64 --publish never",
+    "dist:mac": "electron-builder --mac --publish never",
+    "dist:linux": "electron-builder --linux --publish never"
+  },
+  "devDependencies": {
+    "cross-env": "^7.0.3",
+    "electron": "^45.0.0",
+    "electron-builder": "^26.0.0"
+  },
+  "optionalDependencies": {
+    "steamworks.js": "^0.4.0"
+  },
+  "build": {
+    "appId": "com.example.worldoftheocean",
+    "productName": "The World of the Ocean",
+    "directories": {
+      "output": "dist"
+    },
+    "files": [
+      "main.js",
+      "preload.js",
+      "config.json",
+      "app/**/*",
+      "node_modules/**/*"
+    ],
+    "asarUnpack": [
+      "node_modules/steamworks.js/**"
+    ],
+    "win": {
+      "target": "dir"
+    },
+    "mac": {
+      "target": "dir",
+      "category": "public.app-category.strategy-games"
+    },
+    "linux": {
+      "target": "dir"
+    },
+    "publish": null
+  },
+  "author": "Your Name"
+}

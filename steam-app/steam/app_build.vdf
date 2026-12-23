@@ -1,0 +1,12 @@
+"AppBuild"
+{
+	"AppID" "你的AppID"
+	"Desc" "The World of the Ocean build"
+	"BuildOutput" "./output/"
+	"ContentRoot" "../dist/win-unpacked/"
+	"SetLive" ""
+	"Depots"
+	{
+		"你的Windows DepotID" "depot_build_win.vdf"
+	}
+}

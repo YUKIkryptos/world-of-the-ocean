@@ -1,0 +1,10 @@
+# 第三方组件 · Third-party components
+
+| 组件 | 用途 | 许可 |
+|---|---|---|
+| Noto Sans SC, Saira Condensed, ZCOOL QingKe HuangYou | 界面字体（`steam-app/app/fonts` 内置；网页版从 Google Fonts 加载） | SIL Open Font License 1.1，全文见 `steam-app/app/fonts/LICENSE-fonts.txt` |
+| [ws](https://github.com/websockets/ws) | 联机服务器（npm 安装，不在本仓库内） | MIT |
+| [Electron](https://github.com/electron/electron) | 桌面版外壳（npm 安装，不在本仓库内） | MIT |
+| [electron-builder](https://github.com/electron-userland/electron-builder) | 桌面版打包（npm 安装，不在本仓库内） | MIT |
+| [cross-env](https://github.com/kentcdodds/cross-env) | 桌面版测试脚本（npm 安装，不在本仓库内） | MIT |
+| [steamworks.js](https://github.com/ceifa/steamworks.js) | Steam 接入，可选（npm 安装，不在本仓库内） | MIT |

@@ -1,0 +1,10 @@
+node_modules/
+dist/
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+*.log
+.env
+source/_standalone_*.html
+source/i18n/jskeys_b.json

@@ -1,0 +1,16 @@
+{
+  "name": "ocean-server",
+  "version": "1.0.0",
+  "description": "海战世界 联机转发服务器",
+  "main": "server.js",
+  "private": true,
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "ws": "^8.18.0"
+  }
+}
