@@ -32,11 +32,15 @@ Download the repository and open `index.html`. Progress is saved in your browser
 
 ## Online battles
 
+The game uses `wss://world-of-the-ocean.onrender.com` by default, a relay on Render's free plan, so there is nothing to set up. It sleeps when nobody uses it; the game wakes it and waits, which takes about a minute.
+
+To run your own relay instead:
+
 ### Free hosting on Render
 
 [![Deploy to Render](https://render.com/images/deploy-to-render-button.svg)](https://render.com/deploy?repo=https://github.com/YUKIkryptos/world-of-the-ocean)
 
-The settings are in `render.yaml`. When the deploy finishes, paste the `https://….onrender.com` address into Online → Server in the game. Every player uses the same address. A free server sleeps when nobody uses it; the game wakes it and waits, which takes about a minute.
+The settings are in `render.yaml`. When the deploy finishes, paste the `https://….onrender.com` address into Online → Server in the game. Every player uses the same address.
 
 ### On your own computer
 

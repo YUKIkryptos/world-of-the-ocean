@@ -22,7 +22,7 @@
 
 下载本仓库，双击 `index.html` 即可单机游玩。存档保存在浏览器里。
 
-联机需要一个转发服务器，见下面的「联机」。联机页面里的「服务器」要填同一个地址，所有玩家才能见面。
+联机也不用安装任何东西：打开「联机对战」，一人创建房间，其他人输入 4 位房间号加入。
 
 ### 基本操作
 
@@ -47,6 +47,10 @@
 
 ## 联机
 
+游戏默认使用部署在 Render 免费方案上的服务器 `wss://world-of-the-ocean.onrender.com`，不用自己填写。一段时间没人用时它会休眠，游戏会自动唤醒并等待，大约需要 1 分钟。
+
+下面的办法用来建立你自己的服务器。
+
 ### 办法一：免费部署到 Render（不用自己的电脑）
 
 [![Deploy to Render](https://render.com/images/deploy-to-render-button.svg)](https://render.com/deploy?repo=https://github.com/YUKIkryptos/world-of-the-ocean)
@@ -55,9 +59,7 @@
 2. 部署完成后，会得到 `https://……onrender.com` 这样的网址。用浏览器打开，看到 `ocean relay ok` 就说明服务器在运行。
 3. 把这个网址填进游戏的「联机对战 → 服务器」，所有玩家填同一个。`https://` 开头的网址可以直接粘贴。
 
-免费服务器一段时间没人用就会休眠。游戏会自动唤醒它并等待，大约需要 1 分钟。
-
-想让大家不用填地址，就把网址写进 `source/server.json` 的 `default`，再重新生成游戏。
+想把它设为默认地址，就写进 `source/server.json` 的 `default`，再重新生成游戏。
 
 ### 办法二：在自己的电脑上运行
 

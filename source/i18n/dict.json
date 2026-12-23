@@ -3819,9 +3819,9 @@
 ": 2–4 players with every ship and missile; the host can set each player's budget separately. With 3–4 players the map is large and everyone starts from a corner, fighting until one side is left; a host whose fleet is wiped out keeps watching as a spectator. Online battles give no silver.",
 "：2〜4人で全艦・全ミサイルを使用。ホストは各プレイヤーの予算を個別に設定できる。3〜4人では大型マップで四隅から出撃し、最後の1勢力になるまで戦う。先に全滅したホストは観戦を続ける。オンライン対戦では銀貨は得られない。"
 ],
-"最多 4 人。所有人在上方填写同一个联机服务器地址，一人创建房间，把房间号发给其他人加入。联机对战可以使用全部舰船和导弹，升级可直接用到 3 级（仍占用点数）；房主可以分别设置每个人的预算。3–4 人时使用大型地图，各自从一个角出发，混战到只剩一方。联机对战不发银币。对战由房主的设备计算，房主请保持游戏在前台。": [
-"Up to 4 players. Everyone enters the same online server address above; one player creates a room and sends the room number to the others. Online battles allow every ship and missile, and upgrades up to level 3 (they still cost points); the host can set each player’s budget. With 3–4 players the large map is used, each player starts in a corner, and the battle continues until one side remains. Online battles give no silver. The battle runs on the host’s device, so the host should keep the game in the foreground.",
-"最大 4 人。全員が上に同じオンラインサーバーのアドレスを入力し、1 人がルームを作ってルーム番号を他の人に送ります。オンライン対戦では全艦艇とミサイルが使え、強化はレベル 3 まで可能（ポイントは消費）。ホストは各プレイヤーの予算を個別に設定できます。3〜4 人では大型マップを使い、四隅から出撃して最後の 1 陣営になるまで戦います。オンライン対戦では銀貨はもらえません。対戦はホストの端末で計算されるので、ホストはゲームを前面に表示したままにしてください。"
+"最多 4 人。所有人使用同一个联机服务器（上方已经填好，一般不用改），一人创建房间，把房间号发给其他人加入。联机对战可以使用全部舰船和导弹，升级可直接用到 3 级（仍占用点数）；房主可以分别设置每个人的预算。3–4 人时使用大型地图，各自从一个角出发，混战到只剩一方。联机对战不发银币。对战由房主的设备计算，房主请保持游戏在前台。": [
+"Up to 4 players. Everyone uses the same online server (already filled in above, usually no need to change it); one player creates a room and sends the room number to the others. Online battles allow every ship and missile, and upgrades up to level 3 (they still cost points); the host can set each player’s budget. With 3–4 players the large map is used, each player starts in a corner, and the battle continues until one side remains. Online battles give no silver. The battle runs on the host’s device, so the host should keep the game in the foreground.",
+"最大 4 人。全員が同じオンラインサーバーを使い（上に入力済みで、通常は変更不要です）、1 人がルームを作ってルーム番号を他の人に送ります。オンライン対戦では全艦艇とミサイルが使え、強化はレベル 3 まで可能（ポイントは消費）。ホストは各プレイヤーの予算を個別に設定できます。3〜4 人では大型マップを使い、四隅から出撃して最後の 1 陣営になるまで戦います。オンライン対戦では銀貨はもらえません。対戦はホストの端末で計算されるので、ホストはゲームを前面に表示したままにしてください。"
 ],
 "{0}一次加入 {1} 艘": [
 "Add {1} {0}",

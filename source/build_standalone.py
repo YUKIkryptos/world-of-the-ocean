@@ -10,7 +10,7 @@ def rep(a,b,cnt=1):
 # 1. online help: no Claude accounts, a shared server address instead
 a=s[s.index('      <p>最多 4 人。先用分享按钮'):]
 a=a[:a.index('</p>')+4]
-rep(a,'      <p>最多 4 人。所有人在上方填写同一个联机服务器地址，一人创建房间，把房间号发给其他人加入。联机对战可以使用全部舰船和导弹，升级可直接用到 3 级（仍占用点数）；房主可以分别设置每个人的预算。3–4 人时使用大型地图，各自从一个角出发，混战到只剩一方。联机对战不发银币。对战由房主的设备计算，房主请保持游戏在前台。</p>')
+rep(a,'      <p>最多 4 人。所有人使用同一个联机服务器（上方已经填好，一般不用改），一人创建房间，把房间号发给其他人加入。联机对战可以使用全部舰船和导弹，升级可直接用到 3 级（仍占用点数）；房主可以分别设置每个人的预算。3–4 人时使用大型地图，各自从一个角出发，混战到只剩一方。联机对战不发银币。对战由房主的设备计算，房主请保持游戏在前台。</p>')
 # 2. server address field
 rep('''      <p id="pvpMsg">正在连接联机服务…</p>''','''      <p id="pvpMsg">正在连接联机服务…</p>
       <label class="pname" id="srvRow">服务器<input id="srv" style="letter-spacing:0;font-size:16px;font-weight:400" autocomplete="off" spellcheck="false" autocapitalize="off" aria-label="联机服务器地址" placeholder="wss://example.onrender.com"></label>

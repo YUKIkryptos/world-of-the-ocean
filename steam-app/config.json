@@ -1,4 +1,4 @@
 {
-  "server": "ws://localhost:8787",
+  "server": "wss://world-of-the-ocean.onrender.com",
   "steamAppId": 480
 }
