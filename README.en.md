@@ -10,7 +10,7 @@ The whole game is one HTML file. It runs in a desktop or phone browser, in Chine
 
 ## Features
 
-- **106 warships**: 77 from WWII, 23 from the Cold War and 6 flagships, from the US, Japan, Germany, the UK, the USSR, France, Italy, China and Russia.
+- **193 warships**: 118 from WWII, 51 from the Cold War and 24 flagships, from the US, Japan, Germany, the UK, the USSR, France, Italy, China and Russia.
 - **Four modes**: battles against the AI (5 difficulty levels), a campaign (4 fronts, 38 missions), a sandbox (up to 40 v 40) and online battles for 2–4 players.
 - **Weapons and detection**: guns, torpedoes, missiles, depth charges, mines, carrier squadrons, submarines, smoke, radar and sonar.
 - **Capture points**, module damage and damage control, day/night and weather, captains, ranks and national traits.
