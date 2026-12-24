@@ -342,6 +342,7 @@ i.cw{font-style:normal;color:#ffd27a;font-weight:700}
       <li><b>雷达 / 水听</b>：雷达能找出范围内的敌舰、飞机，也能更早发现导弹；水听和潜艇的听音器能找出敌舰和潜艇，也能更早发现鱼雷。哪些战舰带有它们，看战舰卡片的「特性」。雷达开机会被对方截获大致方位。</li>
       <li><b>弹种</b>：「自动」对驱逐舰、潜艇用高爆，对大船用穿甲。穿甲弹可能打出核心区、过穿或跳弹；高爆弹会引起火灾；意大利战舰用半穿甲弹代替高爆弹。</li>
       <li><b>发现鱼雷和导弹</b>：敌方刚发射时你看不到它们，要等它们接近到一定距离才会显示。每艘战舰的发现距离不同，写在战舰卡片的「发现来袭」里；只选中一艘舰时，青色虚线圈就是它发现鱼雷的距离。射程越远的鱼雷越容易被发现。开启水听或听音器会大幅拉远发现鱼雷的距离，开启雷达会拉远发现导弹的距离，飞机也能帮忙发现。防空炮和防空导弹只能打已经发现的导弹。你的鱼雷和导弹对敌方也是这样。</li>
+      <li><b>鱼雷伤害</b>：同一枚鱼雷打战列舰的伤害是基础值的 1.5 倍，打航母是 1.3 倍，打驱逐舰和潜艇是 0.75 倍，再按目标的「鱼雷防护」减少（最多减 40%）。舰船卡片上写的都是每发的实际伤害。</li>
       <li><b>规避鱼雷</b>：战舰发现驶来的鱼雷后会自动转向躲避，但发现得晚就来不及。靠近驱逐舰和潜艇时记得开水听。</li>
       <li><b>国家特色</b>：部分战舰带有本国特色，写在战舰卡片上。例如意大利的 SAP 半穿甲弹、法国的引擎增压、德国的高效穿甲弹和强化副炮、日本航母的大编队、美国航母的精锐攻击队、英国的强化维修和高爆弹、苏联的高初速火炮。</li>
       <li><b>引擎增压</b>：选中法国战舰（和意大利的西北风）后，点武器栏里的「增压」短时间加速，默认快捷键 E。</li>
@@ -355,7 +356,7 @@ i.cw{font-style:normal;color:#ffd27a;font-weight:700}
       <li><b>多段移动</b>：选中战舰后按住 Shift（可在设置里换键），依次左键点击海面，战舰按点击顺序航行，地图上用数字标出顺序，最多排 20 个航点。按住 Shift 点敌舰，会在走完前面的航点后再去攻击。手机上点武器栏的「航点」（电脑快捷键 H）代替 Shift，再点一次关闭。不按 Shift 直接点海面，或点「停船」，会取消整条航线。</li>
       <li><b>操作</b>：屏幕下方第一行是舰艇卡片，第二行是选中单位的武器系统（主炮弹种、鱼雷、导弹、雷达、烟幕、下潜等，点一下即可使用）；选中航母时第二行显示它的各个中队。单指拖动平移，双指缩放，点小地图跳转，点左上角状态栏定位。电脑：左键拖框，滚轮缩放，方向键或 WASD 平移；Q 全选、T 同类、R 雷达、C 烟幕、Z 潜航、V 弹种、G 手动鱼雷、M 手动导弹、X 停船、P 损管、K 布雷、J 扫雷、H 航点、N 下一艘、Y 选舰载机、＋／－ 缩放、B 游戏速度、空格暂停，这些按键都能在设置里改。</li>
     </ul>
-    <p class="credit">舰船数据参考《战舰世界》公开资料与史实，部分为近似值，并按本游戏比例简化：伤害按 30% 计算，鱼雷航速按 80% 计算（页面上显示的鱼雷航速已换算）。二战舰船的导弹是本作虚构的装备；冷战舰船的数值按公开资料大幅简化，只求相对强弱合理。本作是非官方的同人小游戏。</p>
+    <p class="credit">舰船数据参考《战舰世界》公开资料与史实，部分为近似值，并按本游戏比例简化：伤害按 30% 计算，鱼雷航速按 80% 计算（页面上显示的数值都已换算）。二战舰船的导弹是本作虚构的装备；冷战舰船的数值按公开资料大幅简化，只求相对强弱合理。本作是非官方的同人小游戏。</p>
     <p class="credit ver" data-noi></p>
   </div>
 </section>
@@ -472,7 +473,7 @@ function i18nDOM(){document.documentElement.lang=LANG==='zh'?'zh-CN':LANG;docume
  const w=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT),L=[];while(w.nextNode())L.push(w.currentNode);
  for(const n of L){if(n.parentElement&&n.parentElement.closest('[data-noi],script,style'))continue;const t=n.nodeValue.trim();if(t&&/[\u3400-\u9fff]/.test(t)){const r=T(t);if(r!==t)n.nodeValue=n.nodeValue.replace(t,r)}}
  for(const el of document.querySelectorAll('[aria-label],[placeholder]'))for(const a of['aria-label','placeholder']){const v=el.getAttribute(a);if(v&&/[\u3400-\u9fff]/.test(v))el.setAttribute(a,T(v))}}
-const $=id=>document.getElementById(id),VERSION='1.0.2';for(const e of document.querySelectorAll('.ver'))e.textContent='v'+VERSION;
+const $=id=>document.getElementById(id),VERSION='1.0.3';for(const e of document.querySelectorAll('.ver'))e.textContent='v'+VERSION;
 const cv=$('cv'),ctx=cv.getContext('2d'),mm=$('mm'),mx=mm.getContext('2d');
 let FK=12;const PI=Math.PI,TAU=PI*2,KM=60,KN=.85,RK=1.2,TK=.8,MV=.78;let WORLD=6000,WS=WORLD/4800,FN=WORLD/FK;
 const clamp=(v,a,b)=>v<a?a:v>b?b:v,rnd=(a,b)=>a+Math.random()*(b-a),hyp=Math.hypot;
@@ -485,6 +486,8 @@ function prng(a){return()=>{a|=0;a=a+0x6D2B79F5|0;let t=Math.imul(a^a>>>15,1|a);
 
 // ---------- data ----------
 const DK=.3;
+// torpedo damage by the class that is hit; torpedo protection never takes off more than TDRMAX
+const TKC={bb:1.5,cv:1.3,ca:1,dd:.75,ss:.75},TDRMAX=.4;
 // one factor slows everything (movement, reloads, timers) alike, so the balance stays the same
 const PACES=[['更慢',.5],['慢',.7],['原速',1]];let PACE=.7;
 const CD={dd:{n:'驱逐舰',acc:12,turn:.6,sdet:2.5,son:3,sp:30,size:'小型'},ca:{n:'巡洋舰',acc:8,turn:.42,sdet:7.5,son:2,sp:44,size:'中型'},bb:{n:'战列舰',acc:5,turn:.3,sdet:14,son:1.5,sp:60,size:'大型'},ss:{n:'潜艇',acc:6,turn:.5,sdet:3,son:4,sp:0,size:'小型'},cv:{n:'航母',acc:5,turn:.28,sdet:3,son:1.5,sp:30,size:'大型'}};
@@ -518,7 +521,7 @@ const SHIPS={
  missouri:{c:'bb',n:'密苏里',en:'Missouri',nat:'美国',cost:420,pr:3200,hp:78300,kn:33,det:16.2,adet:14.2,L:100,Wd:20,gun:{cal:406,t:3,g:3,rel:30,rng:23.4,he:5700,fire:36,ap:13500},sec:{rng:5,rel:6,he:1800,fire:5,n:4},aa:[520,5.8],search:{type:'radar',r:9.45,dur:30,cd:180},tdr:.27,
   d:'衣阿华级快速战列舰：33 节航速、9 门 406mm 主炮，还带雷达。',tur:[[.31,3],[.18,3],[-.32,3]],sup:[.04,.16,.55],fun:[[-.03,.25],[-.13,.25]],sec2:[[.05,1],[.05,-1],[-.1,1],[-.1,-1]]},
  yamato:{c:'bb',n:'大和',en:'Yamato',nat:'日本',cost:450,pr:4200,hp:97200,kn:27,det:17.5,adet:12.8,L:104,Wd:24,gun:{cal:460,t:3,g:3,rel:30,rng:26.6,he:7300,fire:35,ap:14800},sec:{rng:5.5,rel:7,he:2200,fire:9,n:2},aa:[440,5],tdr:.55,
-  d:'史上最大的战列舰：9 门 460mm 主炮，射程 26.6 km，鱼雷防护 55%。',tur:[[.3,3],[.16,3],[-.32,3]],sup:[0,.14,.55],fun:[[-.1,.3]],sec2:[[.07,0],[-.2,0]]},
+  d:'史上最大的战列舰：9 门 460mm 主炮，射程 26.6 km，鱼雷防护达到上限 40%。',tur:[[.3,3],[.16,3],[-.32,3]],sup:[0,.14,.55],fun:[[-.1,.3]],sec2:[[.07,0],[-.2,0]]},
  gato:{c:'ss',n:'加托',en:'Gato',nat:'美国',cost:180,pr:0,hp:13300,kn:20,skn:13,det:5.8,adet:3.6,L:48,Wd:9,tor:{n:6,dmg:10700,rng:8,kn:62,rel:80},search:{type:'phone',r:8,dur:30,cd:60},bat:90,
   d:'美国舰队潜艇：性能均衡的入门潜艇，听音器能听到 8 km 内的水面舰。',tur:[],sup:[.02,.2,.4],fun:[]},
  balao:{c:'ss',n:'白鱼',en:'Balao',nat:'美国',cost:200,pr:1500,hp:14500,kn:20,skn:15,det:5.6,adet:3.5,L:50,Wd:9,tor:{n:6,dmg:11300,rng:9,kn:64,rel:75},search:{type:'phone',r:9,dur:30,cd:60},bat:100,
@@ -673,7 +676,7 @@ for(const k in SHIPS){const S=SHIPS[k],[a,b,m]=SPT[S.c],e=S.era==='cw'?1:S.era==
  S.mvk=+Math.max(m+.14*(S.det-b)+e*2.5,S.bm&&S.bm.s?S.bm.s.r*.8:0).toFixed(1);S.tv=S.tvk*KM;S.mv=S.mvk*KM}
 // ships that carried mines: mines per drop
 const MINER={benson:5,gato:4,balao:4,kagero:4,yugumo:4,javelin:4,tclass:4,z23:6,z1:6,type7:4,maestrale:5,abruzzi:6,fantasque:5,tashkent:6,gnevny:6,gorky:6,kavkaz:6,sovremenny:5,udaloy:5};
-for(const k in SHIPS){const S=SHIPS[k],D=CD[S.c];Object.assign(S,{key:k,acc:D.acc*.8,turn:D.turn*.34,sdet:D.sdet,son:D.son,size:D.size,spd:S.kn*KN,sspd:(S.skn||0)*KN,tdr:S.tdr||0,aaD:S.aa?S.aa[0]:0,aaR:S.aa?S.aa[1]*KM:0,W:{},slots:S.slots||0});
+for(const k in SHIPS){const S=SHIPS[k],D=CD[S.c];Object.assign(S,{key:k,acc:D.acc*.8,turn:D.turn*.34,sdet:D.sdet,son:D.son,size:D.size,spd:S.kn*KN,sspd:(S.skn||0)*KN,tdr:Math.min(TDRMAX,S.tdr||0),aaD:S.aa?S.aa[0]:0,aaR:S.aa?S.aa[1]*KM:0,W:{},slots:S.slots||0});
  if(S.gun){const g=S.gun;S.W.gun={r:g.rng*KM,rel:g.rel*RK,n:g.t,mult:g.g,he:g.he,ap:g.ap,sap:g.sap||0,kr:g.kr,ov:g.ov,fc:1-Math.pow(1-g.fire/100,g.g),v:(g.cal>=380?400:g.cal>=200?430:460)*(g.vk||1),sp:D.sp,big:g.cal>=380}}
  if(S.sec){const g=S.sec;S.W.sec={r:g.rng*KM,rel:g.rel*RK,n:g.n,mult:2,he:g.he,ap:0,fc:g.fire/100,v:460,sp:24,big:false}}
  if(S.tor){const t=S.tor;S.W.tor={r:t.rng*KM,rel:t.rel*RK,n:t.n,d:t.dmg,v:t.kn*KN*TK,vf:clamp(.8+t.rng*.02,.85,1.2)*((S.tr||[]).includes('lance')?1.2:1)*((S.tr||[]).includes('deep')?.65:1)*(S.era?.8:1),dp:(S.tr||[]).includes('deep')?1:0}}
@@ -1775,7 +1778,7 @@ function stepTorps(dt){
   if(Math.random()<.6&&(G.spec||seenP(t,1)))WK.push({o:1,x:t.x-Math.cos(t.a)*7,y:t.y-Math.sin(t.a)*7,vx:0,vy:0,t:0,T:1.6,r:1.6});
   if(G.net==='guest')continue;
   if(onIsland(t.x,t.y)){splash(t.x,t.y,.6,t.side);t.dead=1;continue}
-  for(const s of SH)if(s.side!==t.side&&!s.dead&&!s.sub&&!(t.dp&&s.cls==='dd')&&hullDist(s,t.x,t.y)<s.C.Wd/2+3){boom(t.x,t.y,1.5,t.side);splash(t.x,t.y,2,t.side);netFx('h',t.x,t.y,1.5,t.side);netFx('p',t.x,t.y,2,t.side);hurt(s,t.d*(1-s.C.tdr),t.x,t.y,0,t.side);modHit(s,t.x,t.y,t.d,1);t.dead=1;break}
+  for(const s of SH)if(s.side!==t.side&&!s.dead&&!s.sub&&!(t.dp&&s.cls==='dd')&&hullDist(s,t.x,t.y)<s.C.Wd/2+3){boom(t.x,t.y,1.5,t.side);splash(t.x,t.y,2,t.side);netFx('h',t.x,t.y,1.5,t.side);netFx('p',t.x,t.y,2,t.side);hurt(s,t.d*(1-s.C.tdr)*(TKC[s.cls]||1),t.x,t.y,0,t.side);modHit(s,t.x,t.y,t.d,1);t.dead=1;break}
   if(t.left<=0)t.dead=1}
  TP=TP.filter(t=>!t.dead)}
 function stepDC(dt){for(const c of DC){c.t-=dt;if(c.t<=0){c.dead=1;snd('under',c.x,c.y,c.side);FX.push({k:'sp',o:c.side,x:c.x,y:c.y,t:0,T:1.4,r:42});netFx('p',c.x,c.y,3,c.side);for(const s of SH)if(s.cls==='ss'&&!s.dead&&s.side!==c.side){const d=hyp(s.x-c.x,s.y-c.y);if(d<90){const h=c.d*(1-d/180);hurt(s,h,s.x,s.y,0,c.side);modHit(s,s.x+rnd(-.45,.45)*s.C.L*Math.cos(s.a),s.y+rnd(-.45,.45)*s.C.L*Math.sin(s.a),h*.5,0)}}}}DC=DC.filter(c=>!c.dead)}
@@ -2599,13 +2602,15 @@ function hud(){
  {const h=$('stat').offsetHeight;if(h&&h!==G.sth){G.sth=h;document.documentElement.style.setProperty('--st',h+'px')}}
  sysHud();capHud();
  RC.forEach((b,i)=>{const g=b.querySelector('.gp');if(g){const u=OW[i];g.textContent=Object.keys(GRP).filter(d=>GRP[d].includes(u)).join('')}})}
-function shipStats(k){const S=SHIPS[k],g=S.gun,t=S.tor,[f,a,m]=owns(k)&&!isFree()?lvOf(k):[0,0,0],fr=1-.05*f,fd=1+.05*f,up=(x,on)=>on?`<span class="up">${x}</span>`:x,n1=x=>+x.toFixed(1);
+const planeTxt=(a,b)=>`鱼雷 ${a} · 炸弹 ${b}`;
+const torpTxt=(v,deep)=>`战列舰 ${v(TKC.bb)} · 航母 ${v(TKC.cv)} · 巡洋舰 ${v(TKC.ca)} · ${deep?'潜艇':'驱逐舰、潜艇'} ${v(TKC.dd)}`;
+function shipStats(k){const S=SHIPS[k],g=S.gun,t=S.tor,[f,a,m]=owns(k)&&!isFree()?lvOf(k):[0,0,0],fr=1-.05*f,fd=1+.05*f,up=(x,on)=>on?`<span class="up">${x}</span>`:x,n1=x=>+x.toFixed(1),dm=v=>up(fmt(v*fd*DK),f);
  const rows=[['血量',up(fmt(S.hp*(1+.06*a)),a)],['航速',`${up(n1(S.kn*(1+.03*m))+' 节',m)}${S.skn?` · 水下 ${up(n1(S.skn*(1+.03*m))+' 节',m)}`:''}`],['隐蔽',`${up(n1(S.det*(1-.04*m))+' km',m)}${S.c==='ss'?' · 下潜后仅声呐可见':''}`]];
- if(g)rows.push(['主炮',`${g.cal}mm × ${g.t*g.g} · 装填 ${up(n1(g.rel*fr)+' s',f)} · 射程 ${g.rng} km`],['炮弹',g.sap?`穿甲 ${up(fmt(g.ap*fd),f)} · 半穿甲 ${up(fmt(g.sap*fd),f)}`:`穿甲 ${up(fmt(g.ap*fd),f)} · 高爆 ${up(fmt(g.he*fd),f)} · 起火 ${g.fire}%`]);
+ if(g)rows.push(['主炮',`${g.cal}mm × ${g.t*g.g} · 装填 ${up(n1(g.rel*fr)+' s',f)} · 射程 ${g.rng} km`],['单发伤害',g.sap?`穿甲最高 ${dm(g.ap)} · 半穿甲 ${dm(g.sap*.4)}`:`穿甲最高 ${dm(g.ap)} · 高爆 ${dm(g.he*.33)} · 起火 ${g.fire}%`]);
  if(S.sec)rows.push(['副炮',`射程 ${S.sec.rng} km`]);
- if(t)rows.push(['鱼雷',`${t.n} 枚 · ${up(fmt(t.dmg*fd),f)} · ${t.rng} km · ${Math.round(t.kn*TK)} 节 · 装填 ${up(n1(t.rel*fr)+' s',f)}`]);
- if(S.c==='cv')rows.push(['舰载机',`${S.slots} 个中队位 · 每队 ${Math.max(2,Math.round(6*(S.wingK||1)))} 架${S.jet?' · 喷气式':''}${f?` · 伤害 ${up('+'+f*5+'%',1)}`:''}`]);
- if(S.bm&&S.bm.a){const a=S.bm.a;rows.push(['反舰导弹',`${a.n} 枚 × ${a.am} 轮 · ${up(fmt(a.d*fd),f)} · ${a.r} km · 约 ${Math.round(a.v*MV/KN)} 节`])}if(S.bm&&S.bm.s){const q=S.bm.s;rows.push(['防空导弹',`${q.am} 发 · ${q.r} km · 命中率 ${Math.round(q.kill*100)}%`])}
+ if(t)rows.push(['鱼雷',`${t.n} 枚 · ${t.rng} km · ${Math.round(t.kn*TK)} 节 · 装填 ${up(n1(t.rel*fr)+' s',f)}`],['单雷伤害',torpTxt(v=>dm(t.dmg*v),(S.tr||[]).includes('deep'))]);
+ if(S.c==='cv')rows.push(['舰载机',`${S.slots} 个中队位 · 每队 ${Math.max(2,Math.round(6*(S.wingK||1)))} 架${S.jet?' · 喷气式':''}`],['单机伤害',planeTxt(dm(AIR.tb.tor*(S.fkB||1)*(S.jet||1)),dm(AIR.db.bomb*(S.fkB||1)*(S.jet||1)))]);
+ if(S.bm&&S.bm.a){const a=S.bm.a;rows.push(['反舰导弹',`${a.n} 枚 × ${a.am} 轮 · 单发 ${dm(a.d)} · ${a.r} km · 约 ${Math.round(a.v*MV/KN)} 节`])}if(S.bm&&S.bm.s){const q=S.bm.s;rows.push(['防空导弹',`${q.am} 发 · ${q.r} km · 命中率 ${Math.round(q.kill*100)}%`])}
  if(S.bat>999)rows.push(['动力','核动力，可一直潜航']);
  if(S.aa)rows.push(['防空炮',`${S.aa[0]}/s · ${S.aa[1]} km`]);
  rows.push(['发现来袭',`${S.search&&S.search.type!=='radar'?`鱼雷 ${S.tvk} km（水听开启 ${Math.max(S.tvk,n1(S.search.r*.75))} km）`:`鱼雷 ${S.tvk} km`} · 导弹 ${S.mvk} km`]);
@@ -2627,7 +2632,7 @@ function shipCard(k){const S=SHIPS[k],own=owns(k),lv=lvOf(k),busy=DBS.st==='load
   :`<button class="add buy" data-buy="${k}" ${busy||prof.coins<S.pr?'disabled':''}>${prof.coins<S.pr?`解锁需 ${fmt(S.pr)} 银币（还差 ${fmt(S.pr-prof.coins)}）`:`解锁 · ${fmt(S.pr)} 银币`}</button>`;
  return`<div class="ac${own?'':' locked'}"><canvas class="pv" data-k="${k}" aria-hidden="true"></canvas><span class="sn"><span>${S.n}<small>${S.en} · ${T(S.nat)}${S.pr||S.gd||S.fl||sb?'':' · 免费'}${S.fl?' · <i class="cw">★ 旗舰</i>':S.era?' · <i class="cw">冷战</i>':''}</small></span><em>${S.cost} 点</em></span><span class="sd">${S.d}</span>${trHtml(S)}${shipStats(k)}${ctl}</div>`}
 function mslCard(m){const M=MSL[m],own=hasM(m),busy=DBS.st==='load';
- const rows=m==='sam'?[['拦截',`${M.rng} km 内的敌方导弹 · 每发命中率 ${M.kill*100}%`],['对空',`没有导弹时攻击 ${M.rng} km 内的敌机`],['装填',`${M.rel} s · 备弹 ${M.am} 发`]]:[['伤害',`${fmt(M.dmg)} × ${M.sv} 枚 · 起火 ${M.fire}%`],['射程',`${M.rng} km · 航速约 ${Math.round(M.v*MV/KN)} 节`],['装填',`${M.rel} s · 备弹 ${M.am} 轮`]];
+ const rows=m==='sam'?[['拦截',`${M.rng} km 内的敌方导弹 · 每发命中率 ${M.kill*100}%`],['对空',`没有导弹时攻击 ${M.rng} km 内的敌机`],['装填',`${M.rel} s · 备弹 ${M.am} 发`]]:[['伤害',`${fmt(M.dmg*DK)} × ${M.sv} 枚 · 起火 ${M.fire}%`],['射程',`${M.rng} km · 航速约 ${Math.round(M.v*MV/KN)} 节`],['装填',`${M.rel} s · 备弹 ${M.am} 轮`]];
  rows.push(['适用',M.cls.map(c=>CD[c].n).join('、')],['占用',`每艘舰 +${M.pts} 点`]);
  return`<div class="ac"><span class="sn"><span>${M.n}</span><em>+${M.pts} 点</em></span><span class="sd">${M.d}</span><dl class="kv">${rows.map(([a,b])=>`<dt>${a}</dt><dd>${b}</dd>`).join('')}</dl>${own?`<p class="ok">${isFree()?'沙盒和联机对战可直接装备：在「我的舰队」里给舰艇装上':'已解锁：在「我的舰队」里给舰艇装上'}</p>`:`<button class="add buy" data-bm="${m}" ${busy||prof.coins<M.pr?'disabled':''}>${prof.coins<M.pr?`解锁需 ${fmt(M.pr)} 银币（还差 ${fmt(M.pr-prof.coins)}）`:`解锁 · ${fmt(M.pr)} 银币`}</button>`}</div>`}
 const ERA={cw:1,mod:2},NATC={'美国':'#3b6ea8','日本':'#a83b3b','英国':'#4b5a8a','德国':'#6b6b6b','苏联':'#9a2f2f','俄罗斯':'#3a5f9a','中国':'#b8402e','法国':'#2f5aa8','意大利':'#2f8a4f'};

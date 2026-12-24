@@ -94,4 +94,4 @@ python3 build_standalone.py
 - 舰船数据参考《战舰世界》公开资料与史实，并按本游戏比例简化。本作是非官方的同人游戏，与 Wargaming 没有关联，也没有使用它的图片、模型或声音。
 - 黄金只是游戏内的数值，目前没有接入任何支付，无法购买。
 - 第三方组件的许可见 [THIRD_PARTY.md](THIRD_PARTY.md)。
-- 版本记录见 [CHANGELOG.md](CHANGELOG.md)。
+- 版本记录见 [CHANGELOG.md](CHANGELOG.md)。旧版本保留在 `version/版本号` 分支里，在 GitHub 页面左上角的分支菜单中可以切换和下载。

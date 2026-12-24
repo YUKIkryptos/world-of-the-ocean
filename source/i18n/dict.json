@@ -147,10 +147,6 @@
 "Yamato",
 "大和"
 ],
-"史上最大的战列舰：9 门 460mm 主炮，射程 26.6 km，鱼雷防护 55%。": [
-"The largest battleship ever built: nine 460 mm guns, 26.6 km range, 55% torpedo protection.",
-"史上最大の戦艦：460mm砲9門、射程26.6km、魚雷防御55%。"
-],
 "加托": [
 "Gato",
 "ガトー"
@@ -5046,5 +5042,61 @@
 "联机服务器正在启动，大约需要 1 分钟（已等 {0} 秒）": [
 "The online server is starting. This takes about a minute ({0} s so far).",
 "オンラインサーバーを起動しています。約1分かかります（{0}秒経過）"
+],
+"舰船数据参考《战舰世界》公开资料与史实，部分为近似值，并按本游戏比例简化：伤害按 30% 计算，鱼雷航速按 80% 计算（页面上显示的数值都已换算）。二战舰船的导弹是本作虚构的装备；冷战舰船的数值按公开资料大幅简化，只求相对强弱合理。本作是非官方的同人小游戏。": [
+"Ship data is based on public World of Warships information and history; some values are approximate and simplified to this game's scale: damage is counted at 30% and torpedo speed at 80% (all numbers shown on this page are already converted). Missiles on WWII ships are fictional; Cold War ship stats are heavily simplified from public sources, aiming only for sensible relative strength. This is an unofficial fan game.",
+"艦船データは『World of Warships』の公開情報と史実を参考にした近似値で、本作の尺度に合わせて簡略化している：ダメージは30%、魚雷速度は80%で計算（ページ上の数値はすべて換算済み）。第二次大戦艦のミサイルは本作の架空装備。冷戦期の艦の数値は公開資料から大きく簡略化し、相対的な強さが妥当になるようにしただけ。本作は非公式のファンゲームです。"
+],
+"单发伤害": [
+"Damage per shell",
+"1発のダメージ"
+],
+"单雷伤害": [
+"Damage per torpedo",
+"魚雷1本のダメージ"
+],
+"单机伤害": [
+"Damage per plane",
+"1機のダメージ"
+],
+"穿甲最高 {0} · 半穿甲 {1}": [
+"AP up to {0} · SAP {1}",
+"徹甲 最大 {0}・半徹甲 {1}"
+],
+"穿甲最高 {0} · 高爆 {1} · 起火 {2}%": [
+"AP up to {0} · HE {1} · fire {2}%",
+"徹甲 最大 {0}・榴弾 {1}・火災 {2}%"
+],
+"战列舰 {0} · 航母 {1} · 巡洋舰 {2} · {3} {4}": [
+"Battleship {0} · Carrier {1} · Cruiser {2} · {3} {4}",
+"戦艦 {0}・空母 {1}・巡洋艦 {2}・{3} {4}"
+],
+"驱逐舰、潜艇": [
+"Destroyer, submarine",
+"駆逐艦・潜水艦"
+],
+"鱼雷 {0} · 炸弹 {1}": [
+"Torpedo {0} · Bomb {1}",
+"魚雷 {0}・爆弾 {1}"
+],
+"{0} 枚 · {1} km · {2} 节 · 装填 {3}": [
+"{0} tubes · {1} km · {2} kn · reload {3}",
+"{0}本・{1}km・{2}ノット・装填 {3}"
+],
+"{0} 枚 × {1} 轮 · 单发 {2} · {3} km · 约 {4} 节": [
+"{0} × {1} salvos · {2} each · {3} km · ~{4} kn",
+"{0}発 × {1}斉射・1発 {2}・{3} km・約{4}ノット"
+],
+"鱼雷伤害": [
+"Torpedo damage",
+"魚雷のダメージ"
+],
+"：同一枚鱼雷打战列舰的伤害是基础值的 1.5 倍，打航母是 1.3 倍，打驱逐舰和潜艇是 0.75 倍，再按目标的「鱼雷防护」减少（最多减 40%）。舰船卡片上写的都是每发的实际伤害。": [
+": the same torpedo does 1.5 times its base damage to battleships, 1.3 times to carriers and 0.75 times to destroyers and submarines, then the target’s torpedo protection reduces it (by at most 40%). Ship cards show the real damage of each hit.",
+"：同じ魚雷でも、戦艦には基本値の 1.5 倍、空母には 1.3 倍、駆逐艦と潜水艦には 0.75 倍のダメージになり、そこから目標の「魚雷防御」の分だけ減る（最大 40%）。艦カードの数値は1発ごとの実際のダメージ。"
+],
+"史上最大的战列舰：9 门 460mm 主炮，射程 26.6 km，鱼雷防护达到上限 40%。": [
+"The largest battleship ever built: nine 460 mm guns, 26.6 km range, torpedo protection at the 40% maximum.",
+"史上最大の戦艦：460mm砲9門、射程26.6km、魚雷防御は上限の40%。"
 ]
 }

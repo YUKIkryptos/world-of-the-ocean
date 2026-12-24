@@ -66,4 +66,4 @@ This rebuilds `index.html` and `steam-app/app/index.html` from `source/game.html
 
 - Ship data is based on public World of Warships figures and historical sources, simplified for this game. This is an unofficial fan game. It is not affiliated with Wargaming and uses none of its art, models or sounds.
 - Gold is only an in-game number. No payment service is connected and it cannot be bought.
-- See [THIRD_PARTY.md](THIRD_PARTY.md) for third-party licences and [CHANGELOG.md](CHANGELOG.md) for changes.
+- See [THIRD_PARTY.md](THIRD_PARTY.md) for third-party licences and [CHANGELOG.md](CHANGELOG.md) for changes. Older versions are kept in their own `version/…` branches.
