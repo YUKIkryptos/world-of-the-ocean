@@ -6438,5 +6438,157 @@
 "起火": [
 "Fire",
 "火災"
+],
+"直升机": [
+"Helicopter ",
+"ヘリ"
+],
+"反潜直升机": [
+"ASW helicopters",
+"対潜ヘリ"
+],
+" 组直升机出击，": [
+" helicopter group(s) launched, ",
+"組のヘリが出撃、"
+],
+"{0}{1}集火{2}": [
+"{0}{1}Attacking {2}",
+"{0}{1}{2}を集中攻撃"
+],
+"{0} 组直升机前往搜索潜艇": [
+"{0} helicopter group(s) searching for submarines",
+"ヘリ{0}組が潜水艦の捜索に向かう"
+],
+"{0} 组反潜直升机起飞": [
+"{0} ASW helicopter group(s) taking off",
+"対潜ヘリ{0}組が発進"
+],
+"敌方直升机正在攻击我方潜艇！": [
+"Enemy helicopters are attacking our submarine!",
+"敵のヘリが味方の潜水艦を攻撃中！"
+],
+"反潜武器": [
+"Anti-submarine",
+"対潜武器"
+],
+"起火和进水": [
+"Fire and flooding",
+"火災と浸水"
+],
+"伤害 {0}": [
+"Damage {0}",
+"ダメージ {0}"
+],
+"命中率 {0}": [
+"Hit rate {0}",
+"命中率 {0}"
+],
+"侦察 {0}": [
+"Recon {0}",
+"索敵 {0}"
+],
+"击落 {0}": [
+"Shot down {0}",
+"撃墜 {0}"
+],
+"总伤害 {0} · 命中率 {1} · 击沉 {2} · 击落 {3}": [
+"Total damage {0} · hit rate {1} · sunk {2} · shot down {3}",
+"合計ダメージ {0}・命中率 {1}・撃沈 {2}・撃墜 {3}"
+],
+"舰船": [
+"Ship",
+"艦"
+],
+"命中": [
+"Hits",
+"命中"
+],
+"布设 {0} · 触发 {1}": [
+"laid {0} · hit {1}",
+"設置 {0}・命中 {1}"
+],
+"命中 {0} / {1}（{2}）": [
+"{0} of {1} hit ({2})",
+"命中 {0} / {1}（{2}）"
+],
+"击落飞机和导弹": [
+"Aircraft and missiles shot down",
+"撃墜した航空機とミサイル"
+],
+"{0} 次": [
+"{0}×",
+"{0}回"
+],
+"承受伤害": [
+"Damage taken",
+"受けたダメージ"
+],
+"{0} 沉没": [
+"Sunk at {0}",
+"{0} に沈没"
+],
+"剩余血量 {0}%": [
+"{0}% HP left",
+"残りHP {0}%"
+],
+"声呐搜索": [
+"Dipping sonar",
+"ソナーで捜索中"
+],
+"飞行中": [
+"In flight",
+"飛行中"
+],
+"直升机飞回母舰": [
+"Helicopters fly home",
+"ヘリが母艦に戻る"
+],
+"{0} 架 · 悬停声呐 {1} km · 每次出击投雷 {2} 轮 · 单雷 {3}": [
+"{0} aircraft · dipping sonar {1} km · {2} torpedo drops per sortie · {3} per torpedo",
+"{0}機・ホバリング時ソナー {1} km・1回の出撃で魚雷投下 {2}回・魚雷1本 {3}"
+],
+"中队在甲板上整备时会用后备飞机补满；整队被击落后也会用后备飞机重建。直升机没有后备": [
+"Squadrons are refilled from the reserve while rearming on deck, and rebuilt from it after being shot down. Helicopters have no reserve",
+"飛行隊は甲板で整備中に予備機で補充され、全滅しても予備機で再編成できる。ヘリに予備機はない"
+],
+"：驱逐舰能放烟幕。潜艇下潜后只有声呐或水听能发现，驱逐舰会自动投深弹，反潜直升机会用鱼雷攻击，电池耗尽要上浮。": [
+": destroyers can lay smoke. A submerged submarine can only be found by sonar or hydrophone; destroyers drop depth charges on it automatically and ASW helicopters attack it with torpedoes. It has to surface when its battery runs out.",
+"：駆逐艦は煙幕を張れる。潜航中の潜水艦はソナーでしか見つけられない。駆逐艦は自動で爆雷を落とし、対潜ヘリは魚雷で攻撃する。電池が切れた潜水艦は浮上しなければならない。"
+],
+"详细战报": [
+"Battle report",
+"戦闘レポート"
+],
+"最佳战舰": [
+"Best ship",
+"最優秀艦"
+],
+"查看详细战报": [
+"View battle report",
+"戦闘レポートを見る"
+],
+"选择舰队": [
+"Choose a fleet",
+"艦隊を選ぶ"
+],
+"：战斗结束后会选出最佳战舰。点「查看详细战报」，可以看双方每艘船的伤害、命中率、侦察和击沉，再点一艘船，能看到每种武器的命中情况、承受的伤害和沉没时间。": [
+": after a battle the best ship is chosen. Tap “View battle report” to see the damage, hit rate, recon and kills of every ship on both sides. Tap a ship to see the hits of each weapon, the damage it took and when it sank.",
+"：戦闘が終わると最優秀艦が選ばれる。「戦闘レポートを見る」をタップすると、両軍のすべての艦のダメージ、命中率、索敵、撃沈数を確認できる。艦をタップすると、武器ごとの命中数、受けたダメージ、沈んだ時刻も分かる。"
+],
+"航母不再自动派出攻击机，战斗机不再自动起飞拦截，反潜直升机也不再自动出击。用下方的中队卡片逐个指挥。": [
+"Carriers no longer launch attack aircraft by themselves, fighters no longer scramble, and ASW helicopters no longer take off on their own. Use the squadron cards below to command each one.",
+"空母が攻撃機を自動で発進させなくなり、戦闘機の自動迎撃と対潜ヘリの自動発進も止まる。下の飛行隊カードで1隊ずつ指揮する。"
+],
+"点一艘船可以展开各种武器的数据。「侦察」是由它发现、被其他友舰打出的伤害。「最佳战舰」按伤害加一半侦察计算，每次占领据点加 4,000，每击落一架飞机或一枚导弹加 300。": [
+"Tap a ship to see the numbers for each weapon. “Recon” is damage that other friendly ships dealt to targets this ship had found. The best ship is chosen by damage plus half of recon, plus 4,000 for each point captured and 300 for each aircraft or missile shot down.",
+"艦をタップすると武器ごとの数字を確認できる。「索敵」は、その艦が見つけた敵に他の味方が与えたダメージ。最優秀艦は、ダメージ＋索敵の半分に、拠点の占領1回ごとに4,000、航空機やミサイルの撃墜1つごとに300を足して決まる。"
+],
+"：多数冷战和现代的导弹驱逐舰、巡洋舰和航母带有 1–3 架，卡片上会写明，不占中队位。发现敌方潜艇后，25 km 内的直升机会自动起飞，投下能追踪潜艇的鱼雷。也可以选中母舰，在下方第二行点直升机卡片，再点海面派它去搜索：悬停时吊放声呐能发现 4 km 内的潜艇，飞行中只有 2 km。直升机航程短、怕防空火力，被击落后没有后备；暴风雨中不能起飞。": [
+": most Cold War and modern missile destroyers, cruisers and carriers carry 1–3 of them. The ship card shows how many, and they take no squadron slot. When an enemy submarine is found, helicopters within 25 km take off by themselves and drop torpedoes that home in on it. You can also select the ship, tap the helicopter card in the second row and then the sea to send it searching: while hovering, its dipping sonar finds submarines within 4 km, in flight only within 2 km. Helicopters have a short range, are vulnerable to anti-aircraft fire and have no reserve. They cannot take off in a storm.",
+"：冷戦期と現代のミサイル駆逐艦・巡洋艦・空母の多くが1〜3機を載せている。機数は艦カードに書いてあり、飛行隊の枠は使わない。敵の潜水艦を見つけると、25 km以内のヘリが自動で発進し、潜水艦を追いかける魚雷を落とす。母艦を選び、下の2段目のヘリのカードをタップしてから海面をタップすると、捜索に出せる。ホバリング中はソナーを海に下ろして4 km以内の潜水艦を見つけられるが、飛行中は2 kmだけ。飛べる距離が短く、対空砲火に弱く、撃墜されても予備機はない。嵐の中では発進できない。"
+],
+"版本不同": [
+"Different versions",
+"バージョンが違います"
 ]
 }
