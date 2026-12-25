@@ -61,7 +61,7 @@
 ],
 "鱼雷驱逐舰：三座五联装 610mm 鱼雷，射程 20 km，航速 39 节。": [
 "Torpedo destroyer: three quintuple 610 mm mounts with 20 km range, 39 knots.",
-"雷撃駆逐艦：610mm 5連装魚雷3基、射程20km、速力39ノット。"
+"雷撃駆逐艦：610mm 5連装魚雷3基、射程20km、速度39ノット。"
 ],
 "巴尔的摩": [
 "Baltimore",
@@ -77,7 +77,7 @@
 ],
 "希佩尔级三号舰：血量和防空比希佩尔更强，同样带水听和鱼雷。": [
 "Third Hipper-class ship: more HP and AA than Hipper, also with hydrophone and torpedoes.",
-"ヒッパー級3番艦：ヒッパーより耐久・対空が高く、聴音器と魚雷も装備。"
+"ヒッパー級3番艦：ヒッパーよりHP・対空が高く、ソナーと魚雷も装備。"
 ],
 "希佩尔": [
 "Admiral Hipper",
@@ -85,7 +85,7 @@
 ],
 "德国重巡：穿甲弹威力大，带水听，能发现潜艇和烟幕里的船。": [
 "German heavy cruiser: hard-hitting AP shells and a hydrophone that finds subs and ships in smoke.",
-"ドイツ重巡：強力な徹甲弾。聴音器で潜水艦や煙幕内の艦を発見できる。"
+"ドイツ重巡：強力な徹甲弾。ソナーで潜水艦や煙幕内の艦を発見できる。"
 ],
 "爱宕": [
 "Atago",
@@ -93,7 +93,7 @@
 ],
 "日本重巡：10 门 203mm 主炮、8 枚 610mm 鱼雷，35 节高速。": [
 "Japanese heavy cruiser: ten 203 mm guns, eight 610 mm torpedoes, fast at 35 knots.",
-"日本の重巡：203mm砲10門、610mm魚雷8本、速力35ノット。"
+"日本の重巡：203mm砲10門、610mm魚雷8本、速度35ノット。"
 ],
 "得梅因": [
 "Des Moines",
@@ -109,7 +109,7 @@
 ],
 "日本战列舰：8 门 410mm 主炮，射程 20.5 km，火力强但航速只有 25 节。": [
 "Japanese battleship: eight 410 mm guns with 20.5 km range; strong firepower but only 25 knots.",
-"日本の戦艦：410mm砲8門、射程20.5km。火力は高いが速力25ノット。"
+"日本の戦艦：410mm砲8門、射程20.5km。火力は高いが速度25ノット。"
 ],
 "胡德": [
 "Hood",
@@ -117,7 +117,7 @@
 ],
 "英国战列巡洋舰：31 节高速、防空强，但装甲较薄。": [
 "British battlecruiser: fast at 31 knots with strong AA, but thin armour.",
-"英国の巡洋戦艦：速力31ノット、対空が強いが装甲は薄い。"
+"英国の巡洋戦艦：速度31ノット、対空が強いが装甲は薄い。"
 ],
 "俾斯麦": [
 "Bismarck",
@@ -125,7 +125,7 @@
 ],
 "副炮射程 7.5 km，近战凶猛；主炮装填 26 秒，带水听。": [
 "7.5 km secondaries make it deadly up close; main guns reload in 26 s; has a hydrophone.",
-"副砲射程7.5kmで接近戦に強い。主砲装填26秒、聴音器装備。"
+"副砲射程7.5kmで接近戦に強い。主砲装填26秒、ソナー装備。"
 ],
 "提尔皮茨": [
 "Tirpitz",
@@ -133,7 +133,7 @@
 ],
 "俾斯麦级二号舰：血量更高，还带两座四联装鱼雷，近战非常危险。": [
 "Second Bismarck-class ship: more HP plus two quadruple torpedo mounts — very dangerous up close.",
-"ビスマルク級2番艦：耐久が高く4連装魚雷2基を持ち、接近戦では非常に危険。"
+"ビスマルク級2番艦：HPが高く4連装魚雷2基を持ち、接近戦では非常に危険。"
 ],
 "密苏里": [
 "Missouri",
@@ -141,7 +141,7 @@
 ],
 "衣阿华级快速战列舰：33 节航速、9 门 406mm 主炮，还带雷达。": [
 "Iowa-class fast battleship: 33 knots, nine 406 mm guns and a radar.",
-"アイオワ級高速戦艦：速力33ノット、406mm砲9門、レーダー装備。"
+"アイオワ級高速戦艦：速度33ノット、406mm砲9門、レーダー装備。"
 ],
 "大和": [
 "Yamato",
@@ -189,7 +189,7 @@
 ],
 "日本主力航母：速度快，4 个中队位，血量和防空较弱。": [
 "Japanese fleet carrier: fast, 4 squadron slots, but weaker HP and AA.",
-"日本の主力空母：高速、飛行隊枠4。耐久と対空はやや低い。"
+"日本の主力空母：高速、飛行隊枠4。HPと対空はやや低い。"
 ],
 "埃塞克斯": [
 "Essex",
@@ -205,7 +205,7 @@
 ],
 "二战美国最大的航母：血量最高、防空强，5 个中队位。": [
 "The largest US carrier of WWII era: highest HP, strong AA, 5 squadron slots.",
-"大戦期最大の米空母：耐久最高、対空が強く、飛行隊枠5。"
+"大戦期最大の米空母：HPは最高、対空が強く、飛行隊枠5。"
 ],
 "雷达": [
 "Radar",
@@ -213,11 +213,11 @@
 ],
 "水听": [
 "Hydrophone",
-"聴音器"
+"ソナー"
 ],
 "听音器": [
 "Sonar",
-"ソナー"
+"パッシブソナー"
 ],
 "美国": [
 "USA",
@@ -253,11 +253,11 @@
 ],
 "轻导": [
 "Light",
-"軽ミサ"
+"軽対艦"
 ],
 "驱逐舰、巡洋舰可装备。飞行慢，会追踪已发现的目标，命中率高，但能被防空火力击落。": [
 "For destroyers and cruisers. Slow, homes in on spotted targets and hits reliably, but can be shot down by AA.",
-"駆逐艦・巡洋艦に搭載可。低速で発見済みの目標を追尾し命中率が高いが、対空砲火で撃墜されうる。"
+"駆逐艦・巡洋艦に搭載可。低速だが発見済みの目標を追いかけ、命中率が高い。対空砲火で撃ち落とされることがある。"
 ],
 "重型反舰导弹": [
 "Heavy anti-ship missile",
@@ -265,7 +265,7 @@
 ],
 "重导": [
 "Heavy",
-"重ミサ"
+"重対艦"
 ],
 "巡洋舰、战列舰可装备。射程远、威力大，但飞得更慢，更容易被拦截。": [
 "For cruisers and battleships. Long range and powerful, but even slower and easier to intercept.",
@@ -297,7 +297,7 @@
 ],
 "血量 +6%": [
 "HP +6%",
-"耐久 +6%"
+"HP +6%"
 ],
 "机动": [
 "Mobility",
@@ -305,7 +305,7 @@
 ],
 "航速 +3% · 隐蔽 −4%": [
 "Speed +3% · Detection −4%",
-"速力 +3%・発見距離 −4%"
+"速度 +3%・見つかる距離 −4%"
 ],
 "简单": [
 "Easy",
@@ -321,23 +321,23 @@
 ],
 "长风": [
 "Longwind",
-"長風"
+"疾風"
 ],
 "破浪": [
 "Wavebreaker",
-"破浪"
+"荒波"
 ],
 "惊涛": [
 "Stormsurge",
-"驚濤"
+"大波"
 ],
 "远望": [
 "Farsight",
-"遠望"
+"遠雷"
 ],
 "凌霄": [
 "Skyreach",
-"凌霄"
+"青空"
 ],
 "海燕": [
 "Petrel",
@@ -345,15 +345,15 @@
 ],
 "雷霆": [
 "Thunder",
-"雷霆"
+"雷鳴"
 ],
 "怒涛": [
 "Fury",
-"怒濤"
+"怒涛"
 ],
 "鲲鹏": [
 "Leviathan",
-"鯤鵬"
+"大鷲"
 ],
 "青龙": [
 "Azure Dragon",
@@ -373,15 +373,15 @@
 ],
 "天枢": [
 "Polaris",
-"天枢"
+"北斗"
 ],
 "定海": [
 "Steadfast",
-"定海"
+"白波"
 ],
 "镇岳": [
 "Bulwark",
-"鎮岳"
+"富士"
 ],
 "自动": [
 "Auto",
@@ -397,7 +397,7 @@
 ],
 "核心区": [
 "Citadel",
-"バイタル"
+"急所"
 ],
 "跳弹": [
 "Ricochet",
@@ -417,7 +417,7 @@
 ],
 "雷达、水听和听音器": [
 "Radar, hydrophone and sonar",
-"レーダー・聴音器・ソナー"
+"レーダー・ソナー"
 ],
 "烟幕": [
 "Smoke screen",
@@ -489,7 +489,7 @@
 ],
 "（架空）日本联合舰队的残存兵力集结。指挥全部力量，全歼敌舰队。": [
 "(Fictional) The remnants of the Combined Fleet gather. Commit everything you have and destroy their fleet.",
-"（架空）連合艦隊の残存戦力が集結した。全戦力を投入し、敵艦隊を殲滅せよ。"
+"（架空）連合艦隊の残存戦力が集結した。全戦力を投入し、敵艦隊を全滅させよ。"
 ],
 "日本海军": [
 "Imperial Japanese Navy",
@@ -497,7 +497,7 @@
 ],
 "夜色掩护下，夕云级驱逐舰向瓜达尔卡纳尔岛运送补给。击退前来拦截的美军驱逐舰。": [
 "Under cover of night, Yūgumo-class destroyers run supplies to Guadalcanal. Drive off the US destroyers sent to intercept you.",
-"夜陰に紛れ、夕雲型駆逐艦がガダルカナルへ補給を運ぶ。迎撃に来た米駆逐艦を撃退せよ。"
+"夜の闇に紛れ、夕雲型駆逐艦がガダルカナルへ補給を運ぶ。迎撃に来た米駆逐艦を撃退せよ。"
 ],
 "萨沃岛海战": [
 "Battle of Savo Island",
@@ -537,7 +537,7 @@
 ],
 "栗田舰队撞上美军航母群。冲破驱逐舰的拦截，全歼敌舰。": [
 "Kurita's force runs into a US carrier group. Break through the destroyer screen and wipe out the enemy.",
-"栗田艦隊が米空母群と遭遇した。駆逐艦の阻止を突破し、敵を殲滅せよ。"
+"栗田艦隊が米空母群と遭遇した。駆逐艦の阻止を突破し、敵を全滅させよ。"
 ],
 "击沉{0}": [
 "Sink {0}",
@@ -629,7 +629,7 @@
 ],
 "两岸大陆夹出一条水道": [
 "A channel between two landmasses",
-"両岸の陸地に挟まれた水道"
+"両岸の陸地にはさまれた水路"
 ],
 "北极冰海": [
 "Arctic Sea",
@@ -645,7 +645,7 @@
 ],
 "几乎没有掩护，拼射程": [
 "Almost no cover; range wins",
-"遮蔽物がほぼなく射程勝負"
+"隠れる場所がほとんどなく、射程がものを言う"
 ],
 "火山列岛": [
 "Volcanic Islands",
@@ -769,15 +769,15 @@
 ],
 "{0} 艘开启雷达/水听": [
 "{0} ships activated radar/hydrophone",
-"{0}隻がレーダー/聴音器を起動"
+"{0}隻がレーダー/ソナーを起動"
 ],
 "选中的舰艇没有雷达、水听或听音器": [
 "Selected ships have no radar, hydrophone or sonar",
-"選択中の艦はレーダー・聴音器・ソナーを持っていません"
+"選択中の艦はレーダーもソナーも持っていません"
 ],
 "雷达/水听还在冷却": [
 "Radar/hydrophone still on cooldown",
-"レーダー/聴音器はクールダウン中"
+"レーダー/ソナーはまだ使えません"
 ],
 "探测到 {0} 个目标": [
 "{0} contacts detected",
@@ -797,7 +797,7 @@
 ],
 "烟幕还在冷却": [
 "Smoke still on cooldown",
-"煙幕はクールダウン中"
+"煙幕はまだ使えません"
 ],
 "{0} 艘潜艇下潜": [
 "{0} submarines dived",
@@ -813,7 +813,7 @@
 ],
 "{0}电池耗尽，被迫上浮": [
 "{0} battery depleted, forced to surface",
-"{0}の電池が切れ、浮上を余儀なくされた"
+"{0}の電池が切れたため浮上"
 ],
 "，": [
 ", ",
@@ -825,7 +825,7 @@
 ],
 "{0}投弹！": [
 "{0} bombs away!",
-"{0}が投弾！"
+"{0}が爆弾を投下！"
 ],
 "{0}投放鱼雷！": [
 "{0} torpedoes away!",
@@ -833,7 +833,7 @@
 ],
 "{0} 个中队前往巡逻": [
 "{0} squadrons on patrol",
-"{0}個飛行隊が哨戒へ"
+"{0}個飛行隊が巡回へ"
 ],
 "{0}沉没": [
 "{0} sank",
@@ -853,7 +853,7 @@
 ],
 "全歼敌舰": [
 "Enemy fleet destroyed",
-"敵艦隊を殲滅"
+"敵艦隊を全滅"
 ],
 "海域已被肃清": [
 "The area is clear",
@@ -1009,7 +1009,7 @@
 ],
 "已损失": [
 "Lost",
-"損失"
+"全滅"
 ],
 "待命": [
 "Ready",
@@ -1025,7 +1025,7 @@
 ],
 "巡逻": [
 "Patrol",
-"哨戒"
+"巡回"
 ],
 "号": [
 ".",
@@ -1033,11 +1033,11 @@
 ],
 "中队\">": [
 " squadron\">",
-"中隊\">"
+"飛行隊\">"
 ],
 "中队": [
 " squadron",
-"中隊"
+"飛行隊"
 ],
 "红方 · ": [
 "Red · ",
@@ -1097,11 +1097,11 @@
 ],
 "血量": [
 "HP",
-"耐久"
+"HP"
 ],
 "航速": [
 "Speed",
-"速力"
+"速度"
 ],
 " 节": [
 " kn",
@@ -1113,7 +1113,7 @@
 ],
 "隐蔽": [
 "Detection",
-"発見距離"
+"見つかる距離"
 ],
 "主炮": [
 "Main guns",
@@ -1265,11 +1265,11 @@
 ],
 "{0} km · 航速约 {1} 节": [
 "{0} km · about {1} kn",
-"{0}km・速力 約{1}ノット"
+"{0}km・速度 約{1}ノット"
 ],
 "{0} s · 备弹 {1} 轮": [
 "{0} s · {1} salvos",
-"{0}秒・{1}斉射分"
+"{0}秒・{1}回分"
 ],
 "适用": [
 "Fits",
@@ -1305,7 +1305,7 @@
 ],
 "中队\"": [
 " squadron\"",
-"中隊\""
+"飛行隊\""
 ],
 "增加一个": [
 ": add one ",
@@ -1505,11 +1505,11 @@
 ],
 "编队 {0}：{1} 个单位": [
 "Group {0}: {1} units",
-"編隊 {0}：{1}ユニット"
+"グループ {0}：{1}ユニット"
 ],
 "编队 {0} 已清空": [
 "Group {0} cleared",
-"編隊 {0} を解除"
+"グループ {0} を解除"
 ],
 "定位到选中单位": [
 "Center on selection",
@@ -1557,7 +1557,7 @@
 ],
 "二战名舰即时战略海战。编组舰队，按隐蔽性互相侦测，用雷达、水听、舰载机找出藏在迷雾里的敌人；打赢战斗赚金币，解锁更多战舰、升级和导弹。": [
 "Real-time naval strategy with famous WWII warships. Build a fleet, spot the enemy by concealment, and use radar, hydrophones and aircraft to find ships hidden in the fog. Win battles to earn coins and unlock more ships, upgrades and missiles.",
-"第二次大戦の名艦によるリアルタイム海戦ストラテジー。艦隊を編成し、隠蔽性で互いを探り合い、レーダー・聴音器・艦載機で霧の中の敵を見つけ出そう。勝利でコインを稼ぎ、艦・強化・ミサイルを解放できる。"
+"第二次大戦の名艦によるリアルタイム海戦ストラテジー。艦隊を編成し、見つかりにくさを生かして互いを探り合い、レーダー・ソナー・艦載機で霧の中の敵を見つけ出そう。勝利でコインを稼ぎ、艦・強化・ミサイルを解放できる。"
 ],
 "金币": [
 "coins",
@@ -1645,7 +1645,7 @@
 ],
 "：敌舰在你任何单位进入它的「隐蔽距离」后才会出现。驱逐舰最隐蔽，战列舰远远就会被看到；主炮开火后隐蔽距离会暂时扩大。": [
 ": enemy ships only appear once one of your units is within their detection range. Destroyers are the stealthiest and battleships are seen from far away; firing main guns temporarily increases detection range.",
-"：敵艦は、味方のいずれかがその「発見距離」に入って初めて表示される。駆逐艦は最も見つかりにくく、戦艦は遠くからでも見える。主砲を撃つと一時的に発見距離が広がる。"
+"：敵艦は、味方のいずれかがその「見つかる距離」に入って初めて表示される。駆逐艦は最も見つかりにくく、戦艦は遠くからでも見える。主砲を撃つと一時的に見つかる距離が広がる。"
 ],
 "选中与命令": [
 "Selecting and orders",
@@ -1669,7 +1669,7 @@
 ],
 "：热带群岛岛屿多、适合伏击；海峡是两岸大陆夹出的水道；北极冰海散布冰岛和浮冰；开阔大洋几乎没有掩护；火山列岛中央的火山岛挡住直线航路。双人对战由房主选海图。": [
 ": the Tropical Archipelago has many islands for ambushes; the Strait is a channel between two landmasses; the Arctic Sea has ice islands and floes; the Open Ocean offers almost no cover; in the Volcanic Islands a central volcano blocks the direct route. In 2-player games the host picks the map.",
-"：熱帯群島は島が多く待ち伏せ向き。海峡は両岸の陸地に挟まれた水道。北極海には氷の島と流氷が点在。外洋は遮蔽物がほとんどない。火山列島は中央の火山島が直進ルートをふさぐ。2人対戦ではホストがマップを選ぶ。"
+"：熱帯群島は島が多く待ち伏せ向き。海峡は両岸の陸地に挟まれた水路。北極海には氷の島と流氷が点在。外洋は遮蔽物がほとんどない。火山列島は中央の火山島が直進ルートをふさぐ。2人対戦ではホストがマップを選ぶ。"
 ],
 "：所有战舰和导弹免费使用，升级点一下就能切换等级，还可以选更大的预算。沙盒舰队单独保存，打完不发金币。": [
 ": every ship and missile is free, upgrades switch level with a tap, and larger budgets are available. Sandbox fleets are saved separately and give no coins.",
@@ -1689,19 +1689,19 @@
 ],
 "：已拥有的战舰可以升级三项，每项最多 3 级：火力（每级装填 −5%、伤害 +5%）、装甲（血量 +6%）、机动（航速 +3%、隐蔽距离 −4%）。": [
 ": ships you own can be upgraded in three lines, up to level 3 each: Firepower (reload −5%, damage +5% per level), Armour (HP +6%), Mobility (speed +3%, detection range −4%).",
-"：所持している艦は3項目をそれぞれ最大レベル3まで強化できる：火力（1レベルごとに装填 −5%、ダメージ +5%）、装甲（耐久 +6%）、機動（速力 +3%、発見距離 −4%）。"
+"：所持している艦は3項目をそれぞれ最大レベル3まで強化できる：火力（1レベルごとに装填 −5%、ダメージ +5%）、装甲（HP +6%）、機動（速度 +3%、発見距離 −4%）。"
 ],
 "：在「导弹」页用金币解锁，再在「我的舰队」里给能装的舰艇装上（会占用舰队点数）。反舰导弹飞得慢、会追踪已发现的目标，敌方防空炮和防空导弹都能把它打下来；防空导弹自动拦截来袭导弹和敌机。": [
 ": unlock them with coins on the \"Missile\" tab, then equip them on eligible ships under \"My fleet\" (costs fleet points). Anti-ship missiles are slow and home in on spotted targets; enemy AA guns and SAMs can shoot them down. SAMs automatically intercept incoming missiles and aircraft.",
-"：「ミサイル」タブでコインを使って解放し、「マイ艦隊」で搭載可能な艦に装備する（艦隊ポイントを消費）。対艦ミサイルは遅く、発見済みの目標を追尾する。敵の対空砲や対空ミサイルで撃墜されうる。対空ミサイルは飛来するミサイルと敵機を自動迎撃する。"
+"：「ミサイル」タブでコインを使って解放し、「マイ艦隊」で搭載可能な艦に装備する（艦隊ポイントを消費）。対艦ミサイルは遅く、発見済みの目標を追尾する。敵の対空砲や対空ミサイルで撃ち落とされることがある。対空ミサイルは飛来するミサイルと敵機を自動迎撃する。"
 ],
 "雷达 / 水听": [
 "Radar / hydrophone",
-"レーダー / 聴音器"
+"レーダー / ソナー"
 ],
 "：得梅因、密苏里有雷达，希佩尔、欧根亲王、俾斯麦有水听，潜艇有听音器。雷达开机会被对方截获大致方位。": [
 ": Des Moines and Missouri have radar; Hipper, Prinz Eugen and Bismarck have a hydrophone; submarines have sonar. Switching on radar lets the enemy pick up your rough bearing.",
-"：デ・モインとミズーリはレーダー、ヒッパー・プリンツ・オイゲン・ビスマルクは聴音器、潜水艦はソナーを持つ。レーダーを使うと敵にこちらのおおよその方位を傍受される。"
+"：デ・モインとミズーリはレーダー、ヒッパー・プリンツ・オイゲン・ビスマルクはソナー、潜水艦はソナーを持つ。レーダーを使うと敵にこちらのおおよその方位を傍受される。"
 ],
 "：「自动」对驱逐舰、潜艇用高爆，对大船用穿甲。穿甲弹可能打出核心区、过穿或跳弹；高爆弹会引起火灾。": [
 ": \"Auto\" fires HE at destroyers and submarines and AP at larger ships. AP shells can score citadels, overpens or ricochets; HE shells start fires.",
@@ -1721,11 +1721,11 @@
 ],
 "：驱逐舰能放烟幕。潜艇下潜后只有声呐或水听能发现，驱逐舰会自动投深弹，电池耗尽要上浮。": [
 ": destroyers can lay smoke. Submerged submarines can only be found by sonar or hydrophone; destroyers drop depth charges automatically, and subs must surface when their battery runs out.",
-"：駆逐艦は煙幕を張れる。潜航中の潜水艦はソナーか聴音器でしか発見できない。駆逐艦は自動で爆雷を投下し、電池が切れた潜水艦は浮上しなければならない。"
+"：駆逐艦は煙幕を張れる。潜航中の潜水艦はソナーでしか発見できない。駆逐艦は自動で爆雷を投下し、電池が切れた潜水艦は浮上しなければならない。"
 ],
 "：每艘航母有 3–5 个中队位，在「我的舰队」里分配三种飞机：制空战斗机（拦截敌机，也可当侦察机）、鱼雷机（投放鱼雷）、炸弹机（俯冲投弹，容易引起火灾）。选中中队点海面巡逻、点敌舰空袭；选中航母点敌舰会自动放飞待命的攻击机；敌机来袭时制空战斗机会自动起飞拦截。": [
 ": each carrier has 3–5 squadron slots, filled under \"My fleet\" with three plane types: fighters (intercept enemy aircraft and scout), torpedo bombers (drop torpedoes) and dive bombers (bomb from above, often starting fires). Select a squadron and tap the sea to patrol or an enemy ship to strike; selecting a carrier and tapping an enemy launches ready strike aircraft; fighters scramble automatically when enemy planes approach.",
-"：空母は3〜5の飛行隊枠を持ち、「マイ艦隊」で3種類の機体を割り当てる：戦闘機（敵機を迎撃、偵察にも使える）、雷撃機（魚雷を投下）、爆撃機（急降下爆撃、火災を起こしやすい）。飛行隊を選んで海面をタップで哨戒、敵艦をタップで攻撃。空母を選んで敵をタップすると待機中の攻撃機が発進する。敵機が来ると戦闘機が自動で迎撃に上がる。"
+"：空母は3〜5の飛行隊枠を持ち、「マイ艦隊」で3種類の機体を割り当てる：戦闘機（敵機を迎撃、偵察にも使える）、雷撃機（魚雷を投下）、爆撃機（急降下爆撃、火災を起こしやすい）。飛行隊を選んで海面をタップで巡回、敵艦をタップで攻撃。空母を選んで敵をタップすると待機中の攻撃機が発進する。敵機が来ると戦闘機が自動で迎撃に上がる。"
 ],
 "操作": [
 "Controls",
@@ -1977,7 +1977,7 @@
 ],
 "二战名舰即时战略海战。编组舰队，按隐蔽性互相侦测，用雷达、水听、舰载机找出藏在迷雾里的敌人；打赢战斗赚银币，解锁更多战舰、升级和导弹。": [
 "Real-time naval strategy with famous WWII warships. Build a fleet, spot the enemy by concealment, and use radar, hydrophones and aircraft to find ships hidden in the fog. Win battles to earn silver and unlock more ships, upgrades and missiles.",
-"第二次大戦の名艦によるリアルタイム海戦ストラテジー。艦隊を編成し、隠蔽性で互いを探り合い、レーダー・聴音器・艦載機で霧の中の敵を見つけ出そう。勝利で銀貨を稼ぎ、艦・強化・ミサイルを解放できる。"
+"第二次大戦の名艦によるリアルタイム海戦ストラテジー。艦隊を編成し、見つかりにくさを生かして互いを探り合い、レーダー・ソナー・艦載機で霧の中の敵を見つけ出そう。勝利で銀貨を稼ぎ、艦・強化・ミサイルを解放できる。"
 ],
 "银币": [
 "silver",
@@ -2005,7 +2005,7 @@
 ],
 "：在「导弹」页用银币解锁，再在「我的舰队」里给能装的舰艇装上（会占用舰队点数）。反舰导弹飞得慢、会追踪已发现的目标，敌方防空炮和防空导弹都能把它打下来；防空导弹自动拦截来袭导弹和敌机。": [
 ": unlock them with silver on the \"Missile\" tab, then equip them on eligible ships under \"My fleet\" (costs fleet points). Anti-ship missiles are slow and home in on spotted targets; enemy AA guns and SAMs can shoot them down. SAMs automatically intercept incoming missiles and aircraft.",
-"：「ミサイル」タブで銀貨を使って解放し、「マイ艦隊」で搭載可能な艦に装備する（艦隊ポイントを消費）。対艦ミサイルは遅く、発見済みの目標を追尾する。敵の対空砲や対空ミサイルで撃墜されうる。対空ミサイルは飛来するミサイルと敵機を自動迎撃する。"
+"：「ミサイル」タブで銀貨を使って解放し、「マイ艦隊」で搭載可能な艦に装備する（艦隊ポイントを消費）。対艦ミサイルは遅く、発見済みの目標を追尾する。敵の対空砲や対空ミサイルで撃ち落とされることがある。対空ミサイルは飛来するミサイルと敵機を自動迎撃する。"
 ],
 "沙盒战斗不发银币。": [
 "Sandbox battles give no silver. ",
@@ -2013,7 +2013,7 @@
 ],
 "二战与冷战名舰即时战略海战。编组舰队，按隐蔽性互相侦测，用雷达、水听、舰载机找出藏在迷雾里的敌人；打赢战斗赚银币，解锁更多战舰、升级和导弹。": [
 "Real-time naval strategy with famous WWII and Cold War warships. Build a fleet, spot the enemy by concealment, and use radar, hydrophones and aircraft to find ships hidden in the fog. Win battles to earn silver and unlock more ships, upgrades and missiles.",
-"第二次大戦と冷戦期の名艦によるリアルタイム海戦ストラテジー。艦隊を編成し、隠蔽性で互いを探り合い、レーダー・聴音器・艦載機で霧の中の敵を見つけ出そう。勝利で銀貨を稼ぎ、艦・強化・ミサイルを解放できる。"
+"第二次大戦と冷戦期の名艦によるリアルタイム海戦ストラテジー。艦隊を編成し、見つかりにくさを生かして互いを探り合い、レーダー・ソナー・艦載機で霧の中の敵を見つけ出そう。勝利で銀貨を稼ぎ、艦・強化・ミサイルを解放できる。"
 ],
 "苏联": [
 "USSR",
@@ -2109,7 +2109,7 @@
 ],
 "核动力超级航母：6 个中队位、每队 7 架喷气式飞机，飞机更快、更耐打。": [
 "Nuclear supercarrier: 6 squadron slots with 7 jets each — faster and tougher aircraft.",
-"原子力超大型空母。中隊枠6、各7機のジェット機。速く、打たれ強い。"
+"原子力超大型空母。飛行隊枠6、各7機のジェット機。速く、打たれ強い。"
 ],
 "库兹涅佐夫": [
 "Admiral Kuznetsov",
@@ -2117,7 +2117,7 @@
 ],
 "苏联航母：5 个中队位的喷气式飞机，舰首还藏着 12 枚「花岗岩」反舰导弹。": [
 "Soviet carrier: 5 squadron slots of jets, plus 12 Granit anti-ship missiles hidden in the bow.",
-"ソ連の空母。ジェット機の中隊枠5に加え、艦首に「グラニート」対艦ミサイル12発を隠し持つ。"
+"ソ連の空母。ジェット機の飛行隊枠5に加え、艦首に「グラニート」対艦ミサイル12発を隠し持つ。"
 ],
 "极难": [
 "Extreme",
@@ -2133,7 +2133,7 @@
 ],
 "{0} 个中队位 · 每队 {1} 架{2}{3}": [
 "{0} squadron slots · {1} aircraft each{2}{3}",
-"中隊枠 {0}・各{1}機{2}{3}"
+"飛行隊枠 {0}・各{1}機{2}{3}"
 ],
 "反舰导弹": [
 "Anti-ship missiles",
@@ -2293,15 +2293,15 @@
 ],
 "东北方向有敌舰藏在迷雾里。选中得梅因，点下方武器栏里的「雷达」扫描 9.9 km 内的敌人。": [
 "Enemy ships are hiding in the fog to the northeast. Select Des Moines and tap \"Radar\" in the weapons row below to scan for enemies within 9.9 km.",
-"北東の霧に敵艦が隠れている。デ・モインを選択し、下の兵装列の「レーダー」をタップして9.9 km以内の敵を探知しよう。"
+"北東の霧に敵艦が隠れている。デ・モインを選択し、下の武器欄の「レーダー」をタップして9.9 km以内の敵を探知しよう。"
 ],
 "选中 3 号舰（航母），再点敌舰，派出攻击机。选中航母后，下方第二行会列出它的中队，也可以点中队卡片单独指挥。": [
 "Select ship 3 (the carrier), then tap an enemy ship to launch strike aircraft. With a carrier selected, the second row at the bottom lists its squadrons — tap a squadron card to command it on its own.",
-"3番艦（空母）を選択して敵艦をタップし、攻撃機を発艦させよう。空母を選択すると下の2段目に中隊が並び、中隊カードをタップして個別に指揮もできる。"
+"3番艦（空母）を選択して敵艦をタップし、攻撃機を発艦させよう。空母を選択すると下の2段目に飛行隊が並び、飛行隊カードをタップして個別に指揮もできる。"
 ],
 "选中 2 号舰（驱逐舰），点下方武器栏里的「烟幕」，放出烟幕隐藏自己。": [
 "Select ship 2 (the destroyer) and tap \"Smoke screen\" in the weapons row below to hide behind smoke.",
-"2番艦（駆逐艦）を選択し、下の兵装列の「煙幕」をタップして煙幕に隠れよう。"
+"2番艦（駆逐艦）を選択し、下の武器欄の「煙幕」をタップして煙幕に隠れよう。"
 ],
 "珊瑚环礁": [
 "Coral Atolls",
@@ -2309,7 +2309,7 @@
 ],
 "环礁围出潟湖，缺口处容易伏击": [
 "Atolls ring lagoons; ambushes wait at the gaps",
-"環礁が潟湖を囲み、切れ目で待ち伏せしやすい"
+"環礁がラグーンを囲み、切れ目で待ち伏せしやすい"
 ],
 "峡湾": [
 "Fjords",
@@ -2317,7 +2317,7 @@
 ],
 "山地横亘中央，只有几条窄水道": [
 "A mountain barrier with only a few narrow channels",
-"中央を山地が横切り、狭い水道が数本だけ"
+"中央を山地が横切り、通れるのは狭い水路が数本だけ"
 ],
 "沙漠海湾": [
 "Desert Gulf",
@@ -2325,11 +2325,11 @@
 ],
 "两道半岛夹出宽阔的中央水道": [
 "Two peninsulas frame a wide central channel",
-"2本の半島に挟まれた広い中央水道"
+"2本の半島にはさまれた広い中央水路"
 ],
 "<span class=\"hint\">选中舰艇后，这里显示它的武器系统；选中航母显示它的中队</span>": [
 "<span class=\"hint\">Select a ship to see its weapon systems here; select a carrier to see its squadrons</span>",
-"<span class=\"hint\">艦を選択すると兵装がここに表示され、空母なら中隊が表示される</span>"
+"<span class=\"hint\">艦を選択すると武器がここに表示され、空母なら飛行隊が表示される</span>"
 ],
 "选中同类单位": [
 "Select same type",
@@ -2349,7 +2349,7 @@
 ],
 "余 {0} 轮 · 手动发射": [
 "{0} salvos left · manual",
-"残り{0}斉射・手動"
+"残り{0}回・手動"
 ],
 "手动发射": [
 "Manual fire",
@@ -2513,7 +2513,7 @@
 ],
 "选中单位的武器系统": [
 "Weapon systems of the selection",
-"選択中ユニットの兵装"
+"選択中ユニットの武器"
 ],
 "：右上角齿轮里可以切换语言，开启手动发射鱼雷、手动发射导弹、手动操控舰载机，并自定义键盘快捷键。电脑上可用 Ctrl＋数字键编队。": [
 ": the gear at the top right switches language, turns on manual torpedoes, manual missiles and manual aircraft control, and lets you customise keyboard shortcuts. On a computer, Ctrl + number creates control groups.",
@@ -2521,15 +2521,15 @@
 ],
 "：共 8 张，地图比以前大约 25%。热带群岛岛屿多、适合伏击；珊瑚环礁的潟湖缺口适合埋伏；海峡是两岸大陆夹出的水道；峡湾中央横着山地，只有几条窄水道能穿过；沙漠海湾的两道半岛之间是宽阔的中央水道；北极冰海散布冰岛和浮冰；开阔大洋几乎没有掩护；火山列岛中央的火山岛挡住直线航路。舰艇会自动绕开岛屿寻路。双人对战由房主选海图。": [
 ": 8 maps, each about 25% larger than before. Tropical Archipelago has many islands for ambushes; Coral Atolls hide ambushes at the lagoon gaps; Strait is a channel between two coasts; Fjords has a mountain barrier crossed by only a few narrow channels; Desert Gulf has a wide central channel between two peninsulas; Arctic is dotted with ice islands and floes; Open Ocean has almost no cover; Volcanic Islands puts a volcano in the way of the direct route. Ships path-find around islands automatically. In online battles the host picks the map.",
-"：全8マップで、以前より約25%広い。熱帯群島は島が多く待ち伏せ向き。サンゴ環礁は潟湖の切れ目が待ち伏せ場所。海峡は両岸の大陸に挟まれた水道。フィヨルドは中央を山地が横切り、狭い水道が数本あるだけ。砂漠の湾は2本の半島の間に広い中央水道がある。北極海は氷の島と流氷が点在。外洋は遮蔽物がほぼない。火山列島は中央の火山島が直進ルートをふさぐ。艦は島を自動で迂回して進む。2人対戦ではホストがマップを選ぶ。"
+"：全8マップで、以前より約25%広い。熱帯群島は島が多く待ち伏せ向き。サンゴ環礁はラグーンの切れ目が待ち伏せ場所。海峡は両岸の大陸に挟まれた水路。フィヨルドは中央を山地が横切り、狭い水路が数本あるだけ。砂漠の湾は2本の半島の間に広い中央水路がある。北極海は氷の島と流氷が点在。外洋は遮蔽物がほぼない。火山列島は中央の火山島が直進ルートをふさぐ。艦は島を自動で迂回して進む。2人対戦ではホストがマップを選ぶ。"
 ],
 "：已拥有的战舰可以用银币解锁三项升级，每项最多 3 级：火力（每级装填 −5%、伤害 +5%）、装甲（血量 +6%）、机动（航速 +3%、隐蔽距离 −4%）。出战时在「我的舰队」里逐艘开启，每级占用该舰约 5% 的舰队点数（最少 10 点）。": [
 ": owned ships have three upgrades unlocked with silver, up to level 3 each: firepower (per level reload −5%, damage +5%), armour (HP +6%) and mobility (speed +3%, detection range −4%). For each battle you switch them on per ship under \"My fleet\"; every level costs about 5% of that ship's fleet points (at least 10).",
-"：所有艦は銀貨で3種の強化を解放でき、各最大レベル3：火力（1レベルごとに装填−5%、ダメージ+5%）、装甲（HP+6%）、機動（速力+3%、被発見距離−4%）。出撃時に「マイ艦隊」で艦ごとに設定し、1レベルごとにその艦の艦隊ポイントの約5%（最低10）を使う。"
+"：所有艦は銀貨で3種の強化を解放でき、各最大レベル3：火力（1レベルごとに装填−5%、ダメージ+5%）、装甲（HP+6%）、機動（速度+3%、見つかる距離−4%）。出撃時に「マイ艦隊」で艦ごとに設定し、1レベルごとにその艦の艦隊ポイントの約5%（最低10）を使う。"
 ],
 "：屏幕下方第一行是舰艇卡片，第二行是选中单位的武器系统（主炮弹种、鱼雷、导弹、雷达、烟幕、下潜等，点一下即可使用）；选中航母时第二行显示它的各个中队。单指拖动平移，双指缩放，点小地图跳转，点左上角状态栏定位。电脑：左键拖框，滚轮缩放，方向键或 WASD 平移；Q 全选、T 同类、R 雷达、C 烟幕、Z 潜航、V 弹种、G 手动鱼雷、M 手动导弹、X 停船、B 游戏速度、空格暂停，这些按键都能在设置里改。": [
 ": the first row at the bottom holds your ship cards; the second row shows the weapon systems of the selection (ammo type, torpedoes, missiles, radar, smoke, dive and so on — tap to use). With a carrier selected, the second row lists its squadrons. Drag with one finger to pan, pinch to zoom, tap the minimap to jump, tap the status bar to centre. Computer: drag-select with the left button, wheel to zoom, arrows or WASD to pan; Q all, T same type, R radar, C smoke, Z dive, V ammo, G manual torpedo, M manual missile, X stop, B game speed, Space pause — all of these keys can be changed in settings.",
-"：画面下の1段目は艦カード、2段目は選択中ユニットの兵装（弾種、魚雷、ミサイル、レーダー、煙幕、潜航など。タップで使用）。空母を選ぶと2段目に各中隊が並ぶ。1本指ドラッグで移動、ピンチでズーム、ミニマップをタップでジャンプ、左上のステータスで選択中へ移動。PC：左ドラッグで範囲選択、ホイールでズーム、矢印キーかWASDで移動。Q 全選択、T 同種、R レーダー、C 煙幕、Z 潜航、V 弾種、G 手動魚雷、M 手動ミサイル、X 停止、B ゲーム速度、Space 一時停止。これらのキーは設定で変更できる。"
+"：画面下の1段目は艦カード、2段目は選択中ユニットの武器（弾種、魚雷、ミサイル、レーダー、煙幕、潜航など。タップで使用）。空母を選ぶと2段目に各飛行隊が並ぶ。1本指ドラッグで移動、ピンチでズーム、ミニマップをタップでジャンプ、左上のステータスで選択中へ移動。PC：左ドラッグで範囲選択、ホイールでズーム、矢印キーかWASDで移動。Q 全選択、T 同種、R レーダー、C 煙幕、Z 潜航、V 弾種、G 手動魚雷、M 手動ミサイル、X 停止、B ゲーム速度、Space 一時停止。これらのキーは設定で変更できる。"
 ],
 "键盘快捷键（电脑）": [
 "Keyboard shortcuts (computer)",
@@ -2593,7 +2593,7 @@
 ],
 "德国战列舰：9 门 283mm 炮装填快，航速高，还带鱼雷和水听。": [
 "German battleship: nine fast-reloading 283 mm guns, high speed, plus torpedoes and a hydrophone.",
-"ドイツ戦艦。283mm砲9門は装填が速く、速力も高く、魚雷と聴音器も持つ。"
+"ドイツ戦艦。283mm砲9門は装填が速く、速度も速く、魚雷とソナーも持つ。"
 ],
 "伊-400": [
 "I-400",
@@ -2609,7 +2609,7 @@
 ],
 "英国航母：4 个中队位，防空较强。": [
 "British carrier: 4 squadron slots and fairly strong anti-air.",
-"英国空母。中隊枠4、対空は比較的強い。"
+"英国空母。飛行隊枠4、対空は比較的強い。"
 ],
 "阿利·伯克": [
 "Arleigh Burke",
@@ -2633,7 +2633,7 @@
 ],
 "苏联反潜驱逐舰：8 枚鱼雷、9 km 水听，专门对付潜艇。": [
 "Soviet ASW destroyer: 8 torpedoes and a 9 km hydrophone, built to hunt submarines.",
-"ソ連の対潜駆逐艦。魚雷8本と9kmの聴音器で潜水艦狩りに特化。"
+"ソ連の対潜駆逐艦。魚雷8本と9kmのソナーで潜水艦狩りに特化。"
 ],
 "长滩": [
 "Long Beach",
@@ -2649,7 +2649,7 @@
 ],
 "苏联航空巡洋舰：舰首 8 枚「玄武岩」导弹，后部斜角甲板，3 个中队位的喷气式飞机。": [
 "Soviet aviation cruiser: 8 Bazalt missiles in the bow, an angled deck aft and 3 squadron slots of jets.",
-"ソ連の航空巡洋艦。艦首に「バザーリト」8発、後部に斜め飛行甲板、ジェット機の中隊枠3。"
+"ソ連の航空巡洋艦。艦首に「バザーリト」8発、後部に斜め飛行甲板、ジェット機の飛行隊枠3。"
 ],
 "海狼级": [
 "Seawolf",
@@ -2657,7 +2657,7 @@
 ],
 "最安静的攻击核潜艇：8 具鱼雷管，隐蔽距离只有 4 km，可以一直潜航。": [
 "The quietest nuclear attack submarine: 8 torpedo tubes, only 4 km detection range, and it can stay submerged.",
-"最も静かな原子力攻撃型潜水艦。魚雷管8門、被発見距離わずか4km、ずっと潜航できる。"
+"最も静かな原子力攻撃型潜水艦。魚雷管8門、見つかる距離わずか4km、ずっと潜航できる。"
 ],
 "蓝方": [
 "Blue",
@@ -2789,7 +2789,7 @@
 ],
 "：共 8 张。热带群岛岛屿多、适合伏击；珊瑚环礁的潟湖缺口适合埋伏；海峡是两岸大陆夹出的水道；峡湾中央横着山地，只有几条窄水道能穿过（3–4 人时变成十字形山地）；沙漠海湾的两道半岛之间是宽阔的中央水道；北极冰海散布冰岛和浮冰；开阔大洋几乎没有掩护；火山列岛中央的火山岛挡住直线航路。舰艇会自动绕开岛屿寻路。联机对战由房主选海图，3–4 人时地图更大，海峡和沙漠海湾只用于 2 人。": [
 ": 8 maps. Tropical Archipelago has many islands for ambushes; Coral Atolls hide ambushes at the lagoon gaps; Strait is a channel between two coasts; Fjords has a mountain barrier crossed by only a few narrow channels (a cross-shaped barrier with 3–4 players); Desert Gulf has a wide central channel between two peninsulas; Arctic is dotted with ice islands and floes; Open Ocean has almost no cover; Volcanic Islands puts a volcano in the way of the direct route. Ships path-find around islands automatically. In online battles the host picks the map; with 3–4 players the map is larger, and Strait and Desert Gulf are 2-player only.",
-"：全8マップ。熱帯群島は島が多く待ち伏せ向き。サンゴ環礁は潟湖の切れ目が待ち伏せ場所。海峡は両岸の大陸に挟まれた水道。フィヨルドは中央を山地が横切り、狭い水道が数本あるだけ（3〜4人では十字形の山地）。砂漠の湾は2本の半島の間に広い中央水道。北極海は氷の島と流氷が点在。外洋は遮蔽物がほぼない。火山列島は中央の火山島が直進ルートをふさぐ。艦は島を自動で迂回する。オンライン対戦ではホストがマップを選び、3〜4人ではマップが広くなり、海峡と砂漠の湾は2人専用。"
+"：全8マップ。熱帯群島は島が多く待ち伏せ向き。サンゴ環礁はラグーンの切れ目が待ち伏せ場所。海峡は両岸の大陸に挟まれた水路。フィヨルドは中央を山地が横切り、狭い水路が数本あるだけ（3〜4人では十字形の山地）。砂漠の湾は2本の半島の間に広い中央水路。北極海は氷の島と流氷が点在。外洋は遮蔽物がほぼない。火山列島は中央の火山島が直進ルートをふさぐ。艦は島を自動で迂回する。オンライン対戦ではホストがマップを選び、3〜4人ではマップが広くなり、海峡と砂漠の湾は2人専用。"
 ],
 "：共 15 艘，包括斯普鲁恩斯、阿利·伯克、现代级、无畏级、提康德罗加、长滩、光荣级、基洛夫、新泽西（1982）、洛杉矶级、海狼级、阿尔法级、尼米兹、库兹涅佐夫和基辅。数值明显高于二战舰船，自带反舰导弹或防空导弹（不能再另装导弹），核潜艇可以一直潜航，冷战航母使用更快、更耐打的喷气式飞机。正式模式中需要用黄金解锁；目前无法充值黄金，沙盒和联机对战可以免费使用。": [
 ": 15 ships, including Spruance, Arleigh Burke, Sovremenny, Udaloy, Ticonderoga, Long Beach, Slava, Kirov, New Jersey (1982), Los Angeles, Seawolf, Alfa, Nimitz, Admiral Kuznetsov and Kiev. They have clearly higher stats than WWII ships and built-in anti-ship or anti-air missiles (no extra missile can be fitted); nuclear subs can stay submerged, and Cold War carriers fly faster, tougher jets. In normal modes they are unlocked with gold; gold cannot be purchased at the moment, and they are free in sandbox and online battles.",
@@ -2805,7 +2805,7 @@
 ],
 "隐身驱逐舰：楔形舰体让被发现距离只有 5.2 km；2 门 155mm 舰炮射程 26 km。": [
 "Stealth destroyer: its wedge-shaped hull cuts detection range to just 5.2 km; two 155 mm guns reach 26 km.",
-"ステルス駆逐艦。くさび形の艦体で被発見距離はわずか5.2km。155mm砲2門の射程は26km。"
+"ステルス駆逐艦。くさび形の艦体で見つかる距離はわずか5.2km。155mm砲2門の射程は26km。"
 ],
 "南昌（055 型）": [
 "Nanchang (Type 055)",
@@ -2837,7 +2837,7 @@
 ],
 "现役攻击核潜艇：隐蔽距离 3.6 km，16 km 声呐，还能从垂直发射管发射战斧导弹。": [
 "Current nuclear attack submarine: 3.6 km detection range, 16 km sonar, and Tomahawks from its vertical launch tubes.",
-"現役の原子力攻撃型潜水艦。被発見距離3.6km、ソナー16km、垂直発射管からトマホークも撃てる。"
+"現役の原子力攻撃型潜水艦。見つかる距離3.6km、ソナー16km、垂直発射管からトマホークも撃てる。"
 ],
 "伊丽莎白女王": [
 "Queen Elizabeth",
@@ -2845,7 +2845,7 @@
 ],
 "英国新航母：双舰岛、舰首滑跃甲板，5 个中队位的隐身战机。": [
 "New British carrier: twin islands, a bow ski-jump and 5 squadron slots of stealth jets.",
-"英国の新型空母。2つのアイランドと艦首スキージャンプを持ち、ステルス機の中隊枠5。"
+"英国の新型空母。2つのアイランドと艦首スキージャンプを持ち、ステルス機の飛行隊枠5。"
 ],
 "杰拉尔德·R·福特": [
 "Gerald R. Ford",
@@ -2853,7 +2853,7 @@
 ],
 "最新的核动力航母：7 个中队位，电磁弹射让整备快 25%，后备飞机最多。": [
 "The newest nuclear carrier: 7 squadron slots, electromagnetic catapults make rearming 25% faster, and it carries the most reserve aircraft.",
-"最新の原子力空母。中隊枠7、電磁カタパルトで整備が25%速く、予備機も最も多い。"
+"最新の原子力空母。飛行隊枠7、電磁カタパルトで整備が25%速く、予備機も最も多い。"
 ],
 "海军学员": [
 "Midshipman",
@@ -2913,7 +2913,7 @@
 ],
 "被发现距离 −{0}%": [
 "detection range −{0}%",
-"被発見距離 −{0}%"
+"見つかる距離 −{0}%"
 ],
 "生存": [
 "Survival",
@@ -2929,7 +2929,7 @@
 ],
 "航速 +{0}%": [
 "speed +{0}%",
-"速力 +{0}%"
+"速度 +{0}%"
 ],
 "侦察": [
 "Recon",
@@ -2937,7 +2937,7 @@
 ],
 "雷达、水听、听音器距离 +{0}%，持续 +{1}%": [
 "radar/hydrophone/sonar range +{0}%, duration +{1}%",
-"レーダー・聴音器・ソナー距離 +{0}%、持続 +{1}%"
+"レーダー・ソナー距離 +{0}%、持続 +{1}%"
 ],
 "鱼雷装填 −{0}%，伤害 +{1}%": [
 "torpedo reload −{0}%, damage +{1}%",
@@ -3161,7 +3161,7 @@
 ],
 "中队在甲板上整备时会用后备飞机补满；整队被击落后也会用后备飞机重建": [
 "Squadrons refill from reserve aircraft while on deck, and a squadron that was shot down is rebuilt from the reserve",
-"中隊は甲板で整備中に予備機で補充され、全滅した中隊も予備機で再編成される"
+"飛行隊は甲板で整備中に予備機で補充され、全滅した飛行隊も予備機で再編成される"
 ],
 "每次作战只能带一艘旗舰": [
 "Only one flagship per battle",
@@ -3205,7 +3205,7 @@
 ],
 "：每艘航母带有后备飞机。中队在甲板上整备时会自动补满，整队被击落后也能用后备飞机重建，后备用完就不能再补充。": [
 ": every carrier carries reserve aircraft. Squadrons refill automatically while rearming on deck, and a squadron that was shot down can be rebuilt from the reserve; once the reserve runs out, no more replacements.",
-"：各空母は予備機を搭載。中隊は甲板で整備中に自動で補充され、全滅した中隊も予備機で再編成できる。予備機が尽きると補充できない。"
+"：各空母は予備機を搭載。飛行隊は甲板で整備中に自動で補充され、全滅した飛行隊も予備機で再編成できる。予備機が尽きると補充できない。"
 ],
 "{0} 级": [
 "Lv {0}",
@@ -3253,7 +3253,7 @@
 ],
 "日本驱逐舰：隐蔽好，鱼雷射程 12 km。": [
 "Japanese destroyer: stealthy, with 12 km torpedoes.",
-"日本駆逐艦：隠蔽性が高く、魚雷射程 12 km。"
+"日本駆逐艦：見つかりにくく、魚雷射程 12 km。"
 ],
 "纳尔逊": [
 "Nelson",
@@ -3265,7 +3265,7 @@
 ],
 "德国驱逐舰：150mm 大口径主炮，带水听。": [
 "German destroyer: large 150 mm guns and hydrophones.",
-"ドイツ駆逐艦：150mm の大口径主砲と水中聴音機を搭載。"
+"ドイツ駆逐艦：150mm の大口径主砲とソナーを搭載。"
 ],
 "VIIC 型 U 艇": [
 "Type VIIC U-boat",
@@ -3273,7 +3273,7 @@
 ],
 "德国潜艇：小巧隐蔽，造价低。": [
 "German submarine: small, stealthy and cheap.",
-"ドイツ潜水艦：小型で隠密性が高く、安価。"
+"ドイツ潜水艦：小型で見つかりにくく、安価。"
 ],
 "塔什干": [
 "Tashkent",
@@ -3281,7 +3281,7 @@
 ],
 "苏联驱逐领舰：航速 42 节，3 座双联 130mm 炮。": [
 "Soviet destroyer leader: 42 knots and three twin 130 mm mounts.",
-"ソ連の嚮導駆逐艦：速力 42 ノット、130mm 連装砲 3 基。"
+"ソ連の大型駆逐艦：速度 42 ノット、130mm 連装砲 3 基。"
 ],
 "马克西姆·高尔基": [
 "Maxim Gorky",
@@ -3365,7 +3365,7 @@
 ],
 "西德护卫舰：鱼叉、海麻雀和反潜鱼雷，水听 8 km。": [
 "West German frigate: Harpoon, Sea Sparrow and ASW torpedoes; 8 km hydrophones.",
-"西ドイツのフリゲート：ハープーン、シースパロー、対潜魚雷。聴音 8 km。"
+"西ドイツのフリゲート：ハープーン、シースパロー、対潜魚雷。ソナー 8 km。"
 ],
 "阿库拉级": [
 "Akula",
@@ -3396,8 +3396,8 @@
 "米国フリゲート：単装発射機からハープーンとスタンダードを撃ち分ける。安価。"
 ],
 "编队 {0}": [
-"Fleet {0}",
-"編成 {0}"
+"Group {0}",
+"グループ {0}"
 ],
 "苏联/俄罗斯": [
 "USSR / Russia",
@@ -3513,7 +3513,7 @@
 ],
 "美国战列舰：4 座双联 406mm 炮，防雷好，但只有 21 节。": [
 "US battleship: four twin 406 mm turrets and good torpedo protection, but only 21 knots.",
-"米国戦艦：406mm 連装砲 4 基。水雷防御は優秀だが速力は 21 ノット。"
+"米国戦艦：406mm 連装砲 4 基。水雷防御は優秀だが速度は 21 ノット。"
 ],
 "企业": [
 "Enterprise",
@@ -3553,7 +3553,7 @@
 ],
 "日本巡洋潜艇：鱼雷射程远、威力大；1942 年击沉了美国航母黄蜂号。": [
 "Japanese cruiser submarine: long-range, hard-hitting torpedoes; sank the US carrier Wasp in 1942.",
-"日本の巡潜：魚雷は射程が長く威力も高い。1942 年に米空母ワスプを撃沈。"
+"日本の大型潜水艦：魚雷は射程が長く威力も高い。1942 年に米空母ワスプを撃沈。"
 ],
 "莱贝雷希特·马斯": [
 "Leberecht Maass",
@@ -3625,7 +3625,7 @@
 ],
 "苏联轻巡洋舰：4 门单装 180mm 炮，射程远，造价低，但火力密度小。": [
 "Soviet light cruiser: four single 180 mm guns with long range; cheap, but few shells per salvo.",
-"ソ連軽巡洋艦：180mm 単装砲 4 門。射程が長く安価だが、投射量は少ない。"
+"ソ連軽巡洋艦：180mm 単装砲 4 門。射程が長く安価だが、一度に撃てる弾は少ない。"
 ],
 "十月革命": [
 "Oktyabrskaya Revolutsiya",
@@ -3753,7 +3753,7 @@
 ],
 "约 80 km 见方，很快接敌": [
 "About 80 km a side; quick contact",
-"約 80 km 四方、すぐに会敵"
+"約 80 km 四方、すぐに敵と出会う"
 ],
 "约 100 km 见方": [
 "About 100 km a side",
@@ -3773,7 +3773,7 @@
 ],
 "地图越大，接敌越慢；可以用右上角的倍速按钮加速到 4×。": [
 "Bigger maps mean slower contact; use the speed button at the top right to go up to 4×.",
-"マップが広いほど会敵は遅くなります。右上の倍速ボタンで 4× まで加速できます。"
+"マップが広いほど、敵と出会うまで時間がかかります。右上の倍速ボタンで 4× まで加速できます。"
 ],
 "清空": [
 "Clear",
@@ -3845,7 +3845,7 @@
 ],
 "穿甲弹伤害 +8%，跳弹减半，更容易打进核心区": [
 "AP damage +8%, half the ricochets, more citadel hits",
-"徹甲弾ダメージ +8%、跳弾半減、主要区画に入りやすい"
+"徹甲弾ダメージ +8%、跳弾半減、急所に当たりやすい"
 ],
 "460mm 重炮": [
 "460 mm guns",
@@ -3881,11 +3881,11 @@
 ],
 "精密水听": [
 "Precision hydro",
-"精密聴音"
+"高性能ソナー"
 ],
 "水听距离 +20%，平时也能更远发现鱼雷": [
 "Hydro range +20%; also spots torpedoes from farther away at all times",
-"聴音距離 +20%、普段から魚雷をより遠くで発見"
+"ソナー距離 +20%、普段から魚雷をより遠くで発見"
 ],
 "长效雷达": [
 "Long-duration radar",
@@ -3909,19 +3909,19 @@
 ],
 "可手动开启：航速 +20%，持续 45 秒": [
 "Activated by hand: speed +20% for 45 s",
-"手動で発動：速力 +20%、45 秒間"
+"手動で発動：速度 +20%、45 秒間"
 ],
 "可手动开启：航速 +12%，持续 45 秒": [
 "Activated by hand: speed +12% for 45 s",
-"手動で発動：速力 +12%、45 秒間"
+"手動で発動：速度 +12%、45 秒間"
 ],
 "短时冲刺": [
 "Short sprint",
-"短時間スプリント"
+"短時間ダッシュ"
 ],
 "可手动开启：航速 +25%，持续 15 秒": [
 "Activated by hand: speed +25% for 15 s",
-"手動で発動：速力 +25%、15 秒間"
+"手動で発動：速度 +25%、15 秒間"
 ],
 "大编队": [
 "Large squadrons",
@@ -3929,7 +3929,7 @@
 ],
 "每队飞机多 1/3，后备机更多；单机伤害 −32%，飞机较脆": [
 "1/3 more planes per squadron and more reserves; damage per plane −32%, planes are fragile",
-"1 隊の機数が 1/3 多く予備機も多い。1 機あたりのダメージ −32%、機体は脆い"
+"1 隊の機数が 1/3 多く予備機も多い。1 機あたりのダメージ −32%、機体はもろい"
 ],
 "精锐攻击队": [
 "Elite strike squadrons",
@@ -3973,7 +3973,7 @@
 ],
 "密集防空": [
 "Dense AA",
-"濃密対空"
+"対空強化"
 ],
 "防空火力 +20%": [
 "AA firepower +20%",
@@ -3981,11 +3981,11 @@
 ],
 "排烟烟幕": [
 "Exhaust smoke",
-"排煙煙幕"
+"煙突の煙幕"
 ],
 "巡洋舰也能放烟幕，但冷却更长": [
 "A cruiser that can lay smoke, with a longer cooldown",
-"巡洋艦でも煙幕を張れるが、再使用は長め"
+"巡洋艦でも煙幕を張れるが、次に使えるまでが長い"
 ],
 "半穿甲": [
 "SAP",
@@ -4041,7 +4041,7 @@
 ],
 "日军用几乎没有飞机的航母当诱饵，把美军快速航母引向北方。击沉这些航母。": [
 "Japan uses carriers with almost no planes as bait to lure the US fast carriers north. Sink those carriers.",
-"日本は艦載機のほとんどない空母を囮にして、米高速空母を北へ誘い出した。その空母を撃沈せよ。"
+"日本は艦載機のほとんどない空母をおとりにして、米高速空母を北へ誘い出した。その空母を撃沈せよ。"
 ],
 "爪哇海海战": [
 "Battle of the Java Sea",
@@ -4085,7 +4085,7 @@
 ],
 "三艘英国巡洋舰围住了专门袭击商船的施佩伯爵海军上将号。对方的炮更重，分散开从不同方向进攻。": [
 "Three British cruisers have cornered the commerce raider Admiral Graf Spee. Her guns are heavier, so spread out and attack from different directions.",
-"英巡洋艦 3 隻が通商破壊艦アドミラル・グラーフ・シュペーを追い詰めた。相手の砲は強力だ。散開して別々の方向から攻めよ。"
+"英巡洋艦 3 隻が、商船を襲い続けてきたアドミラル・グラーフ・シュペーを追い詰めた。相手の砲は強力だ。分かれて別々の方向から攻めよ。"
 ],
 "马塔潘角海战": [
 "Battle of Cape Matapan",
@@ -4181,7 +4181,7 @@
 ],
 "大西洋上驶来一支护航船队。指挥 U 艇潜入，躲开护航驱逐舰，击沉全部运输船。": [
 "An escorted convoy is crossing the Atlantic. Slip your U-boats past the destroyers and sink every transport.",
-"大西洋を護衛船団が進んでくる。U ボートを忍び込ませ、護衛駆逐艦をかわして輸送船をすべて撃沈せよ。"
+"大西洋を、護衛付きの船団が進んでくる。U ボートを忍び込ませ、護衛の駆逐艦をかわして輸送船をすべて撃沈せよ。"
 ],
 "北角突围": [
 "North Cape Breakout",
@@ -4233,7 +4233,7 @@
 ],
 "引擎增压还在冷却": [
 "Engine boost is still cooling down",
-"エンジンブーストは再使用待ちです"
+"エンジンブーストはまだ使えません"
 ],
 "目标达成": [
 "Objective complete",
@@ -4265,11 +4265,11 @@
 ],
 "发现来袭": [
 "Spots",
-"発見距離"
+"発見できる距離"
 ],
 "鱼雷 {0} km（水听开启 {1} km）": [
 "Torpedoes {0} km ({1} km with hydro on)",
-"魚雷 {0} km（聴音中 {1} km）"
+"魚雷 {0} km（ソナー使用中 {1} km）"
 ],
 "鱼雷 {0} km": [
 "Torpedoes {0} km",
@@ -4293,15 +4293,15 @@
 ],
 "：四条战线共 38 关：美国海军、日本海军（太平洋），皇家海军、德意海军（大西洋和地中海），按时间顺序重现珊瑚海、中途岛、莱特湾、丹麦海峡、北角等著名海战。除了全歼敌舰，还有坚守、突围、护送运输船等目标。每过一关解锁一艘本方战舰（正式模式里也能用），并逐步开放鱼雷、雷达、烟幕、强化和导弹。没有的舰艇会用同级或相近的舰艇代表。": [
 ": 38 missions on four fronts — the US and Japanese navies in the Pacific, and the Royal Navy and the German & Italian navies in the Atlantic and Mediterranean — following famous battles in order: the Coral Sea, Midway, Leyte Gulf, the Denmark Strait, the North Cape and more. Besides sinking every enemy you will hold out, break through and escort transports. Each first clear unlocks a ship of that side (usable in standard modes too) and gradually opens torpedoes, radar, smoke, upgrades and missiles. Ships not in the game are played by sister or similar ships.",
-"：4 つの戦線、全 38 ステージ。米海軍・日本海軍（太平洋）、イギリス海軍・独伊海軍（大西洋と地中海）で、珊瑚海、ミッドウェー、レイテ沖、デンマーク海峡、北岬沖などの有名な海戦を時系列で再現する。敵の全滅のほか、持久、突破、輸送船護衛などの目標もある。初クリアごとにその陣営の艦が解放され（通常モードでも使用可）、魚雷・レーダー・煙幕・強化・ミサイルも順に開放される。ゲームにない艦は同型艦や近い艦が代役を務める。"
+"：4 つの戦線、全 38 ステージ。米海軍・日本海軍（太平洋）、イギリス海軍・独伊海軍（大西洋と地中海）で、珊瑚海、ミッドウェー、レイテ沖、デンマーク海峡、北岬沖などの有名な海戦を時系列で再現する。敵の全滅のほか、一定時間の防衛、突破、輸送船護衛などの目標もある。初クリアごとにその陣営の艦が解放され（通常モードでも使用可）、魚雷・レーダー・煙幕・強化・ミサイルも順に開放される。ゲームにない艦は同型艦や近い艦が代役を務める。"
 ],
 "：雷达能找出范围内的敌舰、飞机，也能更早发现导弹；水听和潜艇的听音器能找出敌舰和潜艇，也能更早发现鱼雷。哪些战舰带有它们，看战舰卡片的「特性」。雷达开机会被对方截获大致方位。": [
 ": radar finds enemy ships and aircraft within range and spots missiles earlier; hydro and submarines’ hydrophones find ships and submarines and spot torpedoes earlier. See “Features” on the ship card for which ships carry them. The enemy can pick up your rough bearing when you switch radar on.",
-"：レーダーは範囲内の敵艦と航空機を見つけ、ミサイルも早く発見できる。水中聴音と潜水艦の聴音機は敵艦と潜水艦を見つけ、魚雷も早く発見できる。搭載艦は艦カードの「特性」で確認できる。レーダーを使うと、おおよその方位を敵に探知される。"
+"：レーダーは範囲内の敵艦と航空機を見つけ、ミサイルも早く発見できる。ソナーは敵艦と潜水艦を見つけ、魚雷も早く発見できる。搭載艦は艦カードの「特性」で確認できる。レーダーを使うと、おおよその方位を敵に探知される。"
 ],
 "：「自动」对驱逐舰、潜艇用高爆，对大船用穿甲。穿甲弹可能打出核心区、过穿或跳弹；高爆弹会引起火灾；意大利战舰用半穿甲弹代替高爆弹。": [
 ": “Auto” uses HE against destroyers and submarines and AP against larger ships. AP can hit the citadel, over-penetrate or ricochet; HE starts fires; some Italian ships fire SAP instead of HE.",
-"：「自動」は駆逐艦・潜水艦に榴弾、大型艦に徹甲弾を使う。徹甲弾は主要区画への命中・過貫通・跳弾があり、榴弾は火災を起こす。イタリア艦は榴弾の代わりに半徹甲弾を使う。"
+"：「自動」は駆逐艦・潜水艦に榴弾、大型艦に徹甲弾を使う。徹甲弾は急所への命中・過貫通・跳弾があり、榴弾は火災を起こす。イタリア艦は榴弾の代わりに半徹甲弾を使う。"
 ],
 "发现鱼雷和导弹": [
 "Spotting torpedoes and missiles",
@@ -4309,11 +4309,11 @@
 ],
 "：敌方刚发射时你看不到它们，要等它们接近到一定距离才会显示。每艘战舰的发现距离不同，写在战舰卡片的「发现来袭」里；只选中一艘舰时，青色虚线圈就是它发现鱼雷的距离。射程越远的鱼雷越容易被发现。开启水听或听音器会大幅拉远发现鱼雷的距离，开启雷达会拉远发现导弹的距离，飞机也能帮忙发现。防空炮和防空导弹只能打已经发现的导弹。你的鱼雷和导弹对敌方也是这样。": [
 ": you cannot see them when the enemy fires; they appear only once they come close enough. Each ship has its own spotting range, shown as “Spots” on its card; with a single ship selected, the dotted cyan circle is its torpedo-spotting range. Longer-ranged torpedoes are easier to spot. Hydro or hydrophones greatly extend torpedo spotting, radar extends missile spotting, and aircraft help too. AA guns and SAMs can only engage missiles that have been spotted. Your own torpedoes and missiles work the same way against the enemy.",
-"：敵が発射した直後は見えず、一定の距離まで近づいて初めて表示される。発見距離は艦ごとに異なり、艦カードの「発見距離」に書かれている。1 隻だけ選択すると、水色の点線の円がその艦の魚雷発見距離を示す。射程の長い魚雷ほど発見されやすい。水中聴音や聴音機を使うと魚雷の発見距離が大きく伸び、レーダーはミサイルの発見距離を伸ばす。航空機も発見を助ける。対空砲と対空ミサイルは発見済みのミサイルしか撃てない。自分の魚雷やミサイルも、敵からは同じように見える。"
+"：敵が発射した直後は見えず、一定の距離まで近づいて初めて表示される。発見距離は艦ごとに異なり、艦カードの「発見できる距離」に書かれている。1 隻だけ選択すると、水色の点線の円がその艦の魚雷発見距離を示す。射程の長い魚雷ほど発見されやすい。ソナーを使うと魚雷の発見距離が大きく伸び、レーダーはミサイルの発見距離を伸ばす。航空機も発見を助ける。対空砲と対空ミサイルは発見済みのミサイルしか撃てない。自分の魚雷やミサイルも、敵からは同じように見える。"
 ],
 "：战舰发现驶来的鱼雷后会自动转向躲避，但发现得晚就来不及。靠近驱逐舰和潜艇时记得开水听。": [
 ": ships turn away on their own once they spot an incoming torpedo, but a late sighting leaves no time. Switch on hydro when you get close to destroyers and submarines.",
-"：艦は迫る魚雷を発見すると自動で回避するが、発見が遅いと間に合わない。駆逐艦や潜水艦に近づくときは水中聴音を使おう。"
+"：艦は迫る魚雷を発見すると自動で回避するが、発見が遅いと間に合わない。駆逐艦や潜水艦に近づくときはソナーを使おう。"
 ],
 "国家特色": [
 "National traits",
@@ -4325,23 +4325,23 @@
 ],
 "：选中法国战舰（和意大利的西北风）后，点武器栏里的「增压」短时间加速，默认快捷键 E。": [
 ": select a French ship (or Italy’s Maestrale) that has it and tap “Boost” in the weapons row for a short burst of speed. Default hotkey: E.",
-"：対応するフランス艦（とイタリアのマエストラーレ）を選び、兵装欄の「ブースト」を押すと短時間加速する。初期キーは E。"
+"：対応するフランス艦（とイタリアのマエストラーレ）を選び、武器欄の「ブースト」を押すと短時間加速する。初期キーは E。"
 ],
 "多段移动": [
 "Multi-leg route",
-"経路移動"
+"ルート移動"
 ],
 "航点": [
 "Waypoints",
-"経路"
+"ルート"
 ],
 "敌舰数与你相同": [
 "Same number of ships as you",
-"敵の隻数は自軍と同じ"
+"敵艦の数はあなたと同じ"
 ],
 "敌舰数 ×{0}": [
 "Enemy ships ×{0}",
-"敵の隻数 ×{0}"
+"敵艦の数 ×{0}"
 ],
 "敌方 {0} 点 · 银币 ×{1}": [
 "Enemy {0} pts · Silver ×{1}",
@@ -4361,31 +4361,31 @@
 ],
 "最多排 {0} 个航点": [
 "Up to {0} waypoints",
-"経由点は最大 {0} 個です"
+"通過点は最大 {0} 個です"
 ],
 "航点已开：依次点海面，按点击顺序航行": [
 "Waypoints on: tap the sea in order; ships sail in that order",
-"経路モード：海面を順にタップすると、その順に航行します"
+"ルートモード：海面を順にタップすると、その順に進みます"
 ],
 "航点已关：点海面直接移动": [
 "Waypoints off: tap the sea to move directly",
-"経路モード終了：海面をタップすると直接移動します"
+"ルートモード終了：海面をタップすると直接移動します"
 ],
 "可设为 500–30000 点。沙盒不限制舰艇数量，只受预算限制。普通难度下敌舰数量与你相同；简单更少，困难、极难、不可能依次更多。": [
 "Set 500–30000 points. The sandbox has no ship limit, only the budget. On Normal the enemy has as many ships as you; Easy has fewer, and Hard, Extreme and Impossible have more and more.",
-"500〜30000 点で設定。サンドボックスに隻数制限はなく、予算だけが上限です。「ノーマル」では敵の隻数が自軍と同じになり、「イージー」は少なく、「ハード」「エクストリーム」「インポッシブル」の順に多くなります。"
+"500〜30000 点で設定。サンドボックスに隻数制限はなく、予算だけが上限です。「ノーマル」では敵艦の数が自軍と同じになり、「イージー」は少なく、「ハード」「エクストリーム」「インポッシブル」の順に多くなります。"
 ],
 "：所有战舰和导弹免费使用，升级可直接用到 3 级（仍占用点数），预算可以自定义为 500–30000 点。不限制舰艇数量，商店里可以一次加入 5 艘或 10 艘；舰队超过 16 艘时，点「调整」展开单艘的设置。地图大小可选小型、标准、大型、超大型。普通难度下敌舰数量与你相同、总点数相当；简单约为 0.75 倍，困难 1.25 倍，极难 1.5 倍，不可能 2 倍。你带冷战舰船时，敌方也会出动冷战舰船。沙盒舰队单独保存，打完不发银币。": [
 ": Every ship and missile is free, upgrades go straight to level 3 (they still cost points), and the budget can be set from 500 to 30000 points. There is no ship limit, and the shop can add 5 or 10 at once; with more than 16 ships, tap “Adjust” to open one ship’s settings. Map size can be small, standard, large or extra large. On Normal the enemy has as many ships as you and about the same total points; Easy has about 0.75×, Hard 1.25×, Extreme 1.5× and Impossible 2× your number. If you bring Cold War ships, the enemy brings some too. On Normal the enemy has as many ships as you and about the same total points; Easy has about 0.75×, Hard 1.25×, Extreme 1.5× and Impossible 2× your number. If you bring Cold War ships, the enemy brings some too. The sandbox fleet is saved separately and earns no silver.",
-"：全艦艇とミサイルが無料。強化はレベル 3 まで使え（ポイントは消費）、予算は 500〜30000 点で自由に設定できる。隻数制限はなく、ショップで 5 隻・10 隻まとめて追加できる。16 隻を超えると「調整」で 1 隻ずつ設定を開く。マップの広さは小型・標準・大型・超大型から選べる。「普通」では敵の隻数が自軍と同じで、合計ポイントもほぼ同じ。「簡単」は約 0.75 倍、「困難」1.25 倍、「極難」1.5 倍、「不可能」2 倍の隻数になる。冷戦期の艦を使うと、敵も冷戦期の艦を出す。「ノーマル」では敵の隻数が自軍と同じで、合計ポイントもほぼ同じ。「イージー」は約 0.75 倍、「ハード」1.25 倍、「エクストリーム」1.5 倍、「インポッシブル」2 倍の隻数になる。冷戦期の艦を使うと、敵も冷戦期の艦を出す。サンドボックスの艦隊は別に保存され、銀貨はもらえない。"
+"：全艦艇とミサイルが無料。強化はレベル 3 まで使え（ポイントは消費）、予算は 500〜30000 点で自由に設定できる。隻数制限はなく、ショップで 5 隻・10 隻まとめて追加できる。16 隻を超えると「調整」で 1 隻ずつ設定を開く。マップの広さは小型・標準・大型・超大型から選べる。「普通」では敵艦の数が自軍と同じで、合計ポイントもほぼ同じ。「簡単」は約 0.75 倍、「困難」1.25 倍、「極難」1.5 倍、「不可能」2 倍の隻数になる。冷戦期の艦を使うと、敵も冷戦期の艦を出す。「ノーマル」では敵艦の数が自軍と同じで、合計ポイントもほぼ同じ。「イージー」は約 0.75 倍、「ハード」1.25 倍、「エクストリーム」1.5 倍、「インポッシブル」2 倍の隻数になる。冷戦期の艦を使うと、敵も冷戦期の艦を出す。サンドボックスの艦隊は別に保存され、銀貨はもらえない。"
 ],
 "：选中战舰后按住 Shift，依次左键点击海面，战舰按点击顺序航行，地图上用数字标出顺序，最多排 20 个航点。按住 Shift 点敌舰，会在走完前面的航点后再去攻击。手机上点武器栏的「航点」（电脑快捷键 H）代替 Shift，再点一次关闭。不按 Shift 直接点海面，或点「停船」，会取消整条航线。": [
 ": with ships selected, hold Shift and left-click several points on the sea; the ships sail to them in the order you clicked. Numbers on the map show the order, up to 20 waypoints. Shift-click an enemy ship to attack it after the earlier waypoints. On a phone, use the “Waypoints” button in the weapon row instead of Shift (hotkey H on a computer) and tap it again to turn it off. Clicking the sea without Shift, or pressing “Stop”, cancels the whole route.",
-"：艦を選んで Shift を押しながら海面を順に左クリックすると、クリックした順に航行する。マップに番号で順番が表示され、経由点は最大 20 個。Shift を押しながら敵艦をクリックすると、手前の経由点を回ったあとで攻撃に向かう。スマホでは Shift の代わりに兵装欄の「経路」を使い（PC のキーは H）、もう一度タップすると終了。Shift なしで海面をクリックするか「停止」を押すと、経路全体を取り消す。"
+"：艦を選んで Shift を押しながら海面を順に左クリックすると、クリックした順に航行する。マップに番号で順番が表示され、通過点は最大 20 個。Shift を押しながら敵艦をクリックすると、手前の通過点を回ったあとで攻撃に向かう。スマホでは Shift の代わりに武器欄の「ルート」を使い（PC のキーは H）、もう一度タップすると終了。Shift なしで海面をクリックするか「停止」を押すと、ルート全体を取り消す。"
 ],
 "：屏幕下方第一行是舰艇卡片，第二行是选中单位的武器系统（主炮弹种、鱼雷、导弹、雷达、烟幕、下潜等，点一下即可使用）；选中航母时第二行显示它的各个中队。单指拖动平移，双指缩放，点小地图跳转，点左上角状态栏定位。电脑：左键拖框，滚轮缩放，方向键或 WASD 平移；Q 全选、T 同类、R 雷达、C 烟幕、Z 潜航、V 弹种、G 手动鱼雷、M 手动导弹、X 停船、H 航点、B 游戏速度、空格暂停，这些按键都能在设置里改。": [
 ": the first row at the bottom holds your ship cards; the second row shows the weapon systems of the selection (ammo type, torpedoes, missiles, radar, smoke, dive and so on — tap to use). With a carrier selected, the second row lists its squadrons. Drag with one finger to pan, pinch to zoom, tap the minimap to jump, tap the status bar to centre. Computer: drag-select with the left button, wheel to zoom, arrows or WASD to pan; Q all, T same type, R radar, C smoke, Z dive, V ammo, G manual torpedo, M manual missile, X stop, H waypoints, B game speed, Space pause — all of these keys can be changed in settings.",
-"：画面下の1段目は艦カード、2段目は選択中ユニットの兵装（弾種、魚雷、ミサイル、レーダー、煙幕、潜航など。タップで使用）。空母を選ぶと2段目に各中隊が並ぶ。1本指ドラッグで移動、ピンチでズーム、ミニマップをタップでジャンプ、左上のステータスで選択中へ移動。PC：左ドラッグで範囲選択、ホイールでズーム、矢印キーかWASDで移動。Q 全選択、T 同種、R レーダー、C 煙幕、Z 潜航、V 弾種、G 手動魚雷、M 手動ミサイル、X 停止、H 経路、B ゲーム速度、Space 一時停止。これらのキーは設定で変更できる。"
+"：画面下の1段目は艦カード、2段目は選択中ユニットの武器（弾種、魚雷、ミサイル、レーダー、煙幕、潜航など。タップで使用）。空母を選ぶと2段目に各飛行隊が並ぶ。1本指ドラッグで移動、ピンチでズーム、ミニマップをタップでジャンプ、左上のステータスで選択中へ移動。PC：左ドラッグで範囲選択、ホイールでズーム、矢印キーかWASDで移動。Q 全選択、T 同種、R レーダー、C 煙幕、Z 潜航、V 弾種、G 手動魚雷、M 手動ミサイル、X 停止、H ルート、B ゲーム速度、Space 一時停止。これらのキーは設定で変更できる。"
 ],
 "敌方 {0} 艘": [
 "{0} enemy ships",
@@ -4397,7 +4397,7 @@
 ],
 "多段移动（开关）": [
 "Waypoints (toggle)",
-"経路移動（切替）"
+"ルート移動（切替）"
 ],
 "放大": [
 "Zoom in",
@@ -4421,11 +4421,11 @@
 ],
 "多段移动（按住）": [
 "Waypoints (hold)",
-"経路移動（長押し）"
+"ルート移動（長押し）"
 ],
 "存为编队（按住）": [
 "Save group (hold)",
-"編隊を保存（長押し）"
+"グループに登録（長押し）"
 ],
 "视角": [
 "Camera",
@@ -4441,11 +4441,11 @@
 ],
 "武器": [
 "Weapons",
-"兵装"
+"武器"
 ],
 "编队": [
-"Groups",
-"編隊"
+"Group",
+"グループ"
 ],
 "，移除了 {0} 艘超出上限、超出预算或不可用的舰艇": [
 "; removed {0} ships over the limit, over budget or unavailable",
@@ -4457,7 +4457,7 @@
 ],
 "选中 {0} 个中队": [
 "{0} squadrons selected",
-"{0} 個中隊を選択"
+"{0} 個飛行隊を選択"
 ],
 "这个键由浏览器或系统占用，请换一个键": [
 "The browser or system uses that key — pick another",
@@ -4477,11 +4477,11 @@
 ],
 "可设为 500–30000 点。双方各最多 40 艘。普通难度下敌舰数量与你相同；简单更少，困难、极难、不可能依次更多。敌方达到 40 艘后，多出的点数用来换更强的战舰和升级。": [
 "Set 500–30000 points. Each side can have up to 40 ships. On Normal the enemy has as many ships as you; Easy has fewer, and Hard, Extreme and Impossible have more and more. Once the enemy reaches 40 ships, its extra points go into stronger ships and upgrades.",
-"500〜30000 点で設定。両軍とも最大 40 隻です。「ノーマル」では敵の隻数が自軍と同じになり、「イージー」は少なく、「ハード」「エクストリーム」「インポッシブル」の順に多くなります。敵が 40 隻に達すると、余ったポイントはより強い艦と強化に使われます。"
+"500〜30000 点で設定。両軍とも最大 40 隻です。「ノーマル」では敵艦の数が自軍と同じになり、「イージー」は少なく、「ハード」「エクストリーム」「インポッシブル」の順に多くなります。敵が 40 隻に達すると、余ったポイントはより強い艦と強化に使われます。"
 ],
 "：所有战舰和导弹免费使用，升级可直接用到 3 级（仍占用点数），预算可以自定义为 500–30000 点。双方各最多 40 艘，商店里可以一次加入 5 艘或 10 艘；舰队超过 16 艘时，点「调整」展开单艘的设置。地图大小可选小型、标准、大型、超大型。普通难度下敌舰数量与你相同、总点数相当；简单约为 0.75 倍，困难 1.25 倍，极难 1.5 倍，不可能 2 倍。你带冷战舰船时，敌方也会出动冷战舰船。沙盒舰队单独保存，打完不发银币。": [
 ": Every ship and missile is free, upgrades go straight to level 3 (they still cost points), and the budget can be set from 500 to 30000 points. Each side can have up to 40 ships, and the shop can add 5 or 10 at once; with more than 16 ships, tap “Adjust” to open one ship’s settings. Map size can be small, standard, large or extra large. On Normal the enemy has as many ships as you and about the same total points; Easy has about 0.75×, Hard 1.25×, Extreme 1.5× and Impossible 2× your number. If you bring Cold War ships, the enemy brings some too. The sandbox fleet is saved separately and earns no silver.",
-"：全艦艇とミサイルが無料。強化はレベル 3 まで使え（ポイントは消費）、予算は 500〜30000 点で自由に設定できる。両軍とも最大 40 隻で、ショップで 5 隻・10 隻まとめて追加できる。16 隻を超えると「調整」で 1 隻ずつ設定を開く。マップの広さは小型・標準・大型・超大型から選べる。「ノーマル」では敵の隻数が自軍と同じで、合計ポイントもほぼ同じ。「イージー」は約 0.75 倍、「ハード」1.25 倍、「エクストリーム」1.5 倍、「インポッシブル」2 倍の隻数になる。冷戦期の艦を使うと、敵も冷戦期の艦を出す。サンドボックスの艦隊は別に保存され、銀貨はもらえない。"
+"：全艦艇とミサイルが無料。強化はレベル 3 まで使え（ポイントは消費）、予算は 500〜30000 点で自由に設定できる。両軍とも最大 40 隻で、ショップで 5 隻・10 隻まとめて追加できる。16 隻を超えると「調整」で 1 隻ずつ設定を開く。マップの広さは小型・標準・大型・超大型から選べる。「ノーマル」では敵艦の数が自軍と同じで、合計ポイントもほぼ同じ。「イージー」は約 0.75 倍、「ハード」1.25 倍、「エクストリーム」1.5 倍、「インポッシブル」2 倍の隻数になる。冷戦期の艦を使うと、敵も冷戦期の艦を出す。サンドボックスの艦隊は別に保存され、銀貨はもらえない。"
 ],
 "：右上角齿轮里可以切换语言，开启手动发射鱼雷、手动发射导弹、手动操控舰载机，并自定义全部键盘快捷键。电脑上点「自定义快捷键」，或在战斗中按暂停后点「设置与快捷键」，也能直接打开。": [
 ": the gear at the top right switches language, turns on manual torpedoes, manual missiles and manual aircraft control, and lets you customise every keyboard shortcut. On a computer, “Customise hotkeys” opens it directly, as does “Settings & hotkeys” in the pause menu during a battle.",
@@ -4489,11 +4489,11 @@
 ],
 "：选中战舰后按住 Shift（可在设置里换键），依次左键点击海面，战舰按点击顺序航行，地图上用数字标出顺序，最多排 20 个航点。按住 Shift 点敌舰，会在走完前面的航点后再去攻击。手机上点武器栏的「航点」（电脑快捷键 H）代替 Shift，再点一次关闭。不按 Shift 直接点海面，或点「停船」，会取消整条航线。": [
 ": with ships selected, hold Shift (you can change this key in settings) and left-click several points on the sea; the ships sail to them in the order you clicked. Numbers on the map show the order, up to 20 waypoints. Shift-click an enemy ship to attack it after the earlier waypoints. On a phone, use the “Waypoints” button in the weapon row instead of Shift (hotkey H on a computer) and tap it again to turn it off. Clicking the sea without Shift, or pressing “Stop”, cancels the whole route.",
-"：艦を選んで Shift（設定で変更可）を押しながら海面を順に左クリックすると、クリックした順に航行する。マップに番号で順番が表示され、経由点は最大 20 個。Shift を押しながら敵艦をクリックすると、手前の経由点を回ったあとで攻撃に向かう。スマホでは Shift の代わりに兵装欄の「経路」を使い（PC のキーは H）、もう一度タップすると終了。Shift なしで海面をクリックするか「停止」を押すと、経路全体を取り消す。"
+"：艦を選んで Shift（設定で変更可）を押しながら海面を順に左クリックすると、クリックした順に航行する。マップに番号で順番が表示され、通過点は最大 20 個。Shift を押しながら敵艦をクリックすると、手前の通過点を回ったあとで攻撃に向かう。スマホでは Shift の代わりに武器欄の「ルート」を使い（PC のキーは H）、もう一度タップすると終了。Shift なしで海面をクリックするか「停止」を押すと、ルート全体を取り消す。"
 ],
 "：屏幕下方第一行是舰艇卡片，第二行是选中单位的武器系统（主炮弹种、鱼雷、导弹、雷达、烟幕、下潜等，点一下即可使用）；选中航母时第二行显示它的各个中队。单指拖动平移，双指缩放，点小地图跳转，点左上角状态栏定位。电脑：左键拖框，滚轮缩放，方向键或 WASD 平移；Q 全选、T 同类、R 雷达、C 烟幕、Z 潜航、V 弹种、G 手动鱼雷、M 手动导弹、X 停船、H 航点、N 下一艘、Y 选舰载机、＋／－ 缩放、B 游戏速度、空格暂停，这些按键都能在设置里改。": [
 ": the first row at the bottom holds your ship cards; the second row shows the weapon systems of the selection (ammo type, torpedoes, missiles, radar, smoke, dive and so on — tap to use). With a carrier selected, the second row lists its squadrons. Drag with one finger to pan, pinch to zoom, tap the minimap to jump, tap the status bar to centre. Computer: drag-select with the left button, wheel to zoom, arrows or WASD to pan; Q all, T same type, R radar, C smoke, Z dive, V ammo, G manual torpedo, M manual missile, X stop, H waypoints, N next ship, Y aircraft, + / − zoom, B game speed, Space pause — all of these keys can be changed in settings.",
-"：画面下の1段目は艦カード、2段目は選択中ユニットの兵装（弾種、魚雷、ミサイル、レーダー、煙幕、潜航など。タップで使用）。空母を選ぶと2段目に各中隊が並ぶ。1本指ドラッグで移動、ピンチでズーム、ミニマップをタップでジャンプ、左上のステータスで選択中へ移動。PC：左ドラッグで範囲選択、ホイールでズーム、矢印キーかWASDで移動。Q 全選択、T 同種、R レーダー、C 煙幕、Z 潜航、V 弾種、G 手動魚雷、M 手動ミサイル、X 停止、H 経路、N 次の艦、Y 艦載機、＋／－ ズーム、B ゲーム速度、Space 一時停止。これらのキーは設定で変更できる。"
+"：画面下の1段目は艦カード、2段目は選択中ユニットの武器（弾種、魚雷、ミサイル、レーダー、煙幕、潜航など。タップで使用）。空母を選ぶと2段目に各飛行隊が並ぶ。1本指ドラッグで移動、ピンチでズーム、ミニマップをタップでジャンプ、左上のステータスで選択中へ移動。PC：左ドラッグで範囲選択、ホイールでズーム、矢印キーかWASDで移動。Q 全選択、T 同種、R レーダー、C 煙幕、Z 潜航、V 弾種、G 手動魚雷、M 手動ミサイル、X 停止、H ルート、N 次の艦、Y 艦載機、＋／－ ズーム、B ゲーム速度、Space 一時停止。これらのキーは設定で変更できる。"
 ],
 "点按键后直接按新键即可，字母、数字、符号、方向键和 F 键都能用。新键已被占用时，两个操作会互换按键。改过的按键显示为金色，自动保存在这台设备上。": [
 "Click a key, then press the new one: letters, digits, symbols, arrow keys and F keys all work. If the new key is already used, the two actions swap keys. Changed keys are shown in gold and saved automatically on this device.",
@@ -4521,15 +4521,15 @@
 ],
 "损管": [
 "Repair",
-"応急"
+"応急修理"
 ],
 "布雷": [
 "Lay mines",
-"機雷敷設"
+"機雷設置"
 ],
 "扫雷": [
 "Sweep",
-"掃海"
+"機雷除去"
 ],
 "静音": [
 "Mute",
@@ -4573,7 +4573,7 @@
 ],
 "{0}引擎受损！": [
 "{0}: engine damaged!",
-"{0}の機関が損傷！"
+"{0}のエンジンが損傷！"
 ],
 "{0}炮塔受损！": [
 "{0}: turrets damaged!",
@@ -4581,23 +4581,23 @@
 ],
 "{0} 艘完成损管，火灾、进水和部件损伤已排除": [
 "{0} ships repaired: fires, flooding and module damage cleared",
-"{0} 隻が応急処置完了。火災・浸水・部位損傷を復旧"
+"{0} 隻が応急修理を完了。火災・浸水・部位の損傷が直りました"
 ],
 "选中的舰艇没有需要处理的损伤": [
 "The selected ships have nothing to repair",
-"選択した艦に応急処置の必要はありません"
+"選択した艦に修理が必要な損傷はありません"
 ],
 "损管还在冷却": [
 "Repair is still on cooldown",
-"応急班はまだ準備中です"
+"応急修理はまだ使えません"
 ],
 "{0} 艘开始布雷，航行时沿航迹投放": [
 "{0} ships laying mines along their course",
-"{0} 隻が航跡に沿って機雷を敷設中"
+"{0} 隻が進みながら機雷を設置中"
 ],
 "选中的舰艇不能布雷": [
 "The selected ships cannot lay mines",
-"選択した艦は機雷を敷設できません"
+"選択した艦は機雷を設置できません"
 ],
 "水雷还在准备，或已经用完": [
 "Mines are being prepared or used up",
@@ -4609,7 +4609,7 @@
 ],
 "{0}触雷！": [
 "{0} hit a mine!",
-"{0}が触雷！"
+"{0}が機雷に接触！"
 ],
 "已清除 {0} 枚水雷": [
 "{0} mines cleared",
@@ -4617,15 +4617,15 @@
 ],
 "{0} 艘开始扫雷，航速降低": [
 "{0} ships sweeping at reduced speed",
-"{0} 隻が減速して掃海を開始"
+"{0} 隻が減速して機雷の除去を開始"
 ],
 "{0} 艘停止扫雷": [
 "{0} ships stopped sweeping",
-"{0} 隻が掃海を終了"
+"{0} 隻が機雷の除去を終了"
 ],
 "只有驱逐舰能扫雷": [
 "Only destroyers can sweep mines",
-"掃海できるのは駆逐艦だけです"
+"機雷を除去できるのは駆逐艦だけです"
 ],
 "天气转晴，视野恢复": [
 "The sky clears and visibility returns",
@@ -4641,11 +4641,11 @@
 ],
 "暴风雨来袭：舰载机无法起飞，炮火散布变大": [
 "Storm: aircraft cannot take off and gunfire scatters more",
-"嵐が到来：艦載機は発艦できず、砲撃の散布が拡大"
+"嵐が到来：艦載機は飛び立てず、砲弾がばらつきます"
 ],
 "暴风雨中舰载机无法起飞": [
 "Aircraft cannot take off in a storm",
-"嵐の間は艦載機を発艦できません"
+"嵐の間は艦載機が飛び立てません"
 ],
 "舵机": [
 "Rudder",
@@ -4653,7 +4653,7 @@
 ],
 "引擎": [
 "Engine",
-"機関"
+"エンジン"
 ],
 "炮塔": [
 "Turret",
@@ -4669,7 +4669,7 @@
 ],
 "引擎受损": [
 "Engine damaged",
-"機関損傷"
+"エンジン損傷"
 ],
 "炮塔受损": [
 "Turret damaged",
@@ -4693,11 +4693,11 @@
 ],
 "需处理 {0} 艘": [
 "{0} need it",
-"{0} 隻が必要"
+"{0} 隻が要修理"
 ],
 "布设中 · 剩 {0}": [
 "Laying · {0} left",
-"敷設中 · 残り {0}"
+"設置中 · 残り {0}"
 ],
 "就绪 {0} · 余 {1} 次": [
 "Ready {0} · {1} loads left",
@@ -4713,7 +4713,7 @@
 ],
 "清除附近水雷": [
 "Clears nearby mines",
-"付近の機雷を除去"
+"近くの機雷を除去"
 ],
 "{0}:{1} · {2} · 发现敌人 {3}": [
 "{0}:{1} · {2} · Spotted {3}",
@@ -4729,11 +4729,11 @@
 ],
 "视野正常": [
 "Normal visibility",
-"視界は通常"
+"見え方は通常どおり"
 ],
 "视距略短": [
 "Slightly shorter sight",
-"視界がやや短い"
+"見える範囲がやや狭い"
 ],
 "视距短，炮火散布大，着火的船很显眼": [
 "Short sight, wide gun scatter, burning ships stand out",
@@ -4745,11 +4745,11 @@
 ],
 "视距减半，近距离遭遇": [
 "Sight almost halved, close encounters",
-"視界がほぼ半減、近距離で遭遇"
+"見える範囲が約半分、近距離で出会う"
 ],
 "飞机停飞，散布更大": [
 "No take-offs, wide scatter",
-"発艦不可、散布が拡大"
+"艦載機は飛べず、砲弾もばらつく"
 ],
 "无": [
 "None",
@@ -4757,7 +4757,7 @@
 ],
 "只有战舰自己布的雷": [
 "Only mines laid by ships",
-"艦が敷設した機雷のみ"
+"艦が設置した機雷のみ"
 ],
 "少量": [
 "Few",
@@ -4817,7 +4817,7 @@
 ],
 "预设的水雷对双方都有危险，靠近后才能发现。水听、飞机能提早发现，驱逐舰可以扫雷。": [
 "Preset mines are dangerous to both sides and only show up when you get close. Hydrophones and aircraft find them earlier, and destroyers can sweep them.",
-"あらかじめ置かれた機雷は両軍に危険で、近づくまで見えません。聴音器と航空機は早く発見でき、駆逐艦は掃海できます。"
+"あらかじめ置かれた機雷は両軍に危険で、近づくまで見えません。ソナーと航空機は早く発見でき、駆逐艦は除去もできます。"
 ],
 "部件损伤": [
 "Module damage",
@@ -4825,15 +4825,15 @@
 ],
 "：命中位置决定损坏的部件。舰艉中弹容易卡住舵机，战舰几乎无法转向；舰体中部中弹会损坏引擎，航速减半；炮塔受损时主炮和鱼雷装填变慢。鱼雷和水雷还会造成进水，持续掉血并减速。损伤过一段时间会自行修复。": [
 ": where a hit lands decides what breaks. Stern hits often jam the rudder so the ship can barely turn; hits amidships damage the engine and halve its speed; damaged turrets slow the reload of main guns and torpedoes. Torpedoes and mines also cause flooding, which drains health and slows the ship. Damage repairs itself after a while.",
-"：命中した位置で壊れる部位が決まる。艦尾に当たると舵が故障してほとんど旋回できず、中央部に当たると機関が損傷して速力が半減する。砲塔が損傷すると主砲と魚雷の装填が遅くなる。魚雷と機雷は浸水も起こし、耐久が減り続けて減速する。損傷は時間がたつと自然に直る。"
+"：命中した位置で壊れる部位が決まる。艦尾に当たると舵が故障してほとんど旋回できず、中央部に当たるとエンジンが損傷して速度が半減する。砲塔が損傷すると主砲と魚雷の装填が遅くなる。魚雷と機雷は浸水も起こし、HPが減り続けて減速する。損傷は時間がたつと自然に直る。"
 ],
 "：点武器栏的「损管」（快捷键 P），立刻扑灭火灾、堵住进水、修好部件，之后 8 秒内不会再起火或进水，然后进入冷却。留给最危险的时候用；也可以在设置里打开「自动损管」。": [
 ": the “Repair” button in the weapon row (hotkey P) puts out fires, stops flooding and fixes modules at once. No new fire or flooding can start for 8 seconds, then it goes on cooldown. Save it for the worst moment, or turn on “Automatic repair” in settings.",
-"：兵装欄の「応急」（キー P）を使うと、火災の消火、浸水の停止、部位の修理をすぐに行う。その後 8 秒間は新たな火災も浸水も起きず、続いてクールダウンに入る。最も危険なときに使おう。設定で「自動応急」をオンにもできる。"
+"：武器欄の「応急修理」（キー P）を使うと、火災の消火、浸水の停止、部位の修理をすぐに行う。その後 8 秒間は新たな火災も浸水も起きず、続いてクールダウンに入る。最も危険なときに使おう。設定で「自動で応急修理」をオンにもできる。"
 ],
 "：夜间、大雾和雨天会缩短双方的侦察距离，也让炮火散布变大；雷达正在跟踪的目标不受散布影响，水听发现鱼雷的距离也不变。夜间着火的战舰更容易被发现。暴风雨中舰载机无法从航母起飞。": [
 ": night, fog and rain shorten spotting ranges for both sides and widen gun scatter. Targets tracked by radar are not affected by the extra scatter, and hydrophones spot torpedoes as far as ever. Burning ships are easier to see at night. Aircraft cannot take off from carriers in a storm.",
-"：夜、濃霧、雨は両軍の索敵距離を短くし、砲撃の散布も広げる。レーダーで追尾中の目標には散布の悪化がなく、聴音器で魚雷を発見できる距離も変わらない。夜は炎上中の艦が見つかりやすい。嵐の間は空母から発艦できない。"
+"：夜、濃霧、雨は両軍の索敵距離を短くし、砲弾もばらつきやすくする。レーダーで追尾中の目標を撃つときはばらつきが増えず、ソナーで魚雷を発見できる距離も変わらない。夜は炎上中の艦が見つかりやすい。嵐の間は空母から発艦できない。"
 ],
 "水雷": [
 "Mines",
@@ -4841,19 +4841,19 @@
 ],
 "：部分驱逐舰、巡洋舰和潜艇能布雷（快捷键 K），边航行边沿航迹投放，己方战舰不会触发。敌方水雷靠近后才会显示，显示后战舰会自动绕开。驱逐舰打开「扫雷」（快捷键 J）后会减速，并逐个清除附近的水雷，包括还没发现的。": [
 ": some destroyers, cruisers and submarines can lay mines (hotkey K), dropping them along their course; your own ships never set them off. Enemy mines only appear when you get close, and after that your ships steer around them. A destroyer with “Sweep” on (hotkey J) slows down and clears nearby mines one by one, including ones not yet found.",
-"：一部の駆逐艦、巡洋艦、潜水艦は機雷を敷設できる（キー K）。航行しながら航跡に沿って投下し、味方の艦には反応しない。敵の機雷は近づくと表示され、その後は艦が自動でよける。駆逐艦の「掃海」（キー J）をオンにすると減速し、未発見のものも含めて付近の機雷を 1 個ずつ除去する。"
+"：一部の駆逐艦、巡洋艦、潜水艦は機雷を設置できる（キー K）。航行しながら航跡に沿って投下し、味方の艦には反応しない。敵の機雷は近づくと表示され、その後は艦が自動でよける。駆逐艦の「機雷除去」（キー J）をオンにすると減速し、未発見のものも含めて付近の機雷を 1 個ずつ除去する。"
 ],
 "：屏幕下方第一行是舰艇卡片，第二行是选中单位的武器系统（主炮弹种、鱼雷、导弹、雷达、烟幕、下潜等，点一下即可使用）；选中航母时第二行显示它的各个中队。单指拖动平移，双指缩放，点小地图跳转，点左上角状态栏定位。电脑：左键拖框，滚轮缩放，方向键或 WASD 平移；Q 全选、T 同类、R 雷达、C 烟幕、Z 潜航、V 弹种、G 手动鱼雷、M 手动导弹、X 停船、P 损管、K 布雷、J 扫雷、H 航点、N 下一艘、Y 选舰载机、＋／－ 缩放、B 游戏速度、空格暂停，这些按键都能在设置里改。": [
 ": the first row at the bottom holds your ship cards; the second row shows the weapon systems of the selection (ammo type, torpedoes, missiles, radar, smoke, dive and so on — tap to use). With a carrier selected, the second row lists its squadrons. Drag with one finger to pan, pinch to zoom, tap the minimap to jump, tap the status bar to centre. Computer: drag-select with the left button, wheel to zoom, arrows or WASD to pan; Q all, T same type, R radar, C smoke, Z dive, V ammo, G manual torpedo, M manual missile, X stop, P repair, K lay mines, J sweep, H waypoints, N next ship, Y aircraft, + / − zoom, B game speed, Space pause — all of these keys can be changed in settings.",
-"：画面下の1段目は艦カード、2段目は選択中ユニットの兵装（弾種、魚雷、ミサイル、レーダー、煙幕、潜航など。タップで使用）。空母を選ぶと2段目に各中隊が並ぶ。1本指ドラッグで移動、ピンチでズーム、ミニマップをタップでジャンプ、左上のステータスで選択中へ移動。PC：左ドラッグで範囲選択、ホイールでズーム、矢印キーかWASDで移動。Q 全選択、T 同種、R レーダー、C 煙幕、Z 潜航、V 弾種、G 手動魚雷、M 手動ミサイル、X 停止、P 応急、K 機雷敷設、J 掃海、H 経路、N 次の艦、Y 艦載機、＋／－ ズーム、B ゲーム速度、Space 一時停止。これらのキーは設定で変更できる。"
+"：画面下の1段目は艦カード、2段目は選択中ユニットの武器（弾種、魚雷、ミサイル、レーダー、煙幕、潜航など。タップで使用）。空母を選ぶと2段目に各飛行隊が並ぶ。1本指ドラッグで移動、ピンチでズーム、ミニマップをタップでジャンプ、左上のステータスで選択中へ移動。PC：左ドラッグで範囲選択、ホイールでズーム、矢印キーかWASDで移動。Q 全選択、T 同種、R レーダー、C 煙幕、Z 潜航、V 弾種、G 手動魚雷、M 手動ミサイル、X 停止、P 応急、K 機雷設置、J 機雷除去、H ルート、N 次の艦、Y 艦載機、＋／－ ズーム、B ゲーム速度、Space 一時停止。これらのキーは設定で変更できる。"
 ],
 "自动损管": [
 "Automatic repair",
-"自動応急"
+"自動で応急修理"
 ],
 "战舰起火、进水或部件受损时，自动使用损管。关闭时需要自己点「损管」（快捷键 P）。": [
 "Ships use Repair by themselves when burning, flooding or damaged. When off, you press “Repair” yourself (hotkey P).",
-"火災、浸水、部位損傷が起きると自動で応急処置を行う。オフのときは自分で「応急」（キー P）を押す。"
+"火災、浸水、部位損傷が起きると自動で応急修理を行う。オフのときは自分で「応急修理」（キー P）を押す。"
 ],
 "战斗节奏": [
 "Battle pace",
@@ -4881,7 +4881,7 @@
 ],
 "视距短，炮火散布大": [
 "Short sight, wide gun scatter",
-"視界が短く、散布が大きい"
+"見える範囲が狭く、砲弾がばらつく"
 ],
 "我方占领了 {0} 点！": [
 "We captured point {0}!",
@@ -4909,7 +4909,7 @@
 ],
 "占点胜利": [
 "Victory on points",
-"拠点勝利"
+"拠点占領で勝利"
 ],
 "我方率先达到目标积分": [
 "We reached the target score first",
@@ -4961,7 +4961,7 @@
 ],
 "歼灭战": [
 "Annihilation",
-"殲滅戦"
+"全滅戦"
 ],
 "占点得分，先到目标积分获胜": [
 "Hold points to score; first to the target wins",
@@ -4981,7 +4981,7 @@
 ],
 "点「损管」可立刻修复": [
 "Press “Repair” to fix it at once",
-"「応急」ですぐに修理できます"
+"「応急修理」ですぐに修理できます"
 ],
 "房主没有响应，正在等待…": [
 "The host is not responding. Waiting…",
@@ -5001,7 +5001,7 @@
 ],
 "关闭房间并离开": [
 "Close room and leave",
-"部屋を閉じて退出"
+"ルームを閉じて退出"
 ],
 "投降": [
 "Surrender",
@@ -5077,7 +5077,7 @@
 ],
 "{0} 枚 × {1} 轮 · 单发 {2} · {3} km · 约 {4} 节": [
 "{0} × {1} salvos · {2} each · {3} km · ~{4} kn",
-"{0}発 × {1}斉射・1発 {2}・{3} km・約{4}ノット"
+"{0}発 × {1}回・1発 {2}・{3} km・約{4}ノット"
 ],
 "鱼雷伤害": [
 "Torpedo damage",
@@ -5113,7 +5113,7 @@
 ],
 "由战列巡洋舰改建的航母：巨大的扁平烟囱，飞行甲板很长，4 个中队位。": [
 "Carrier converted from a battlecruiser: a huge flat funnel, a long flight deck and 4 squadron slots.",
-"巡洋戦艦から改装した空母：巨大な扁平煙突と長い飛行甲板、飛行隊枠 4。"
+"巡洋戦艦から改装した空母：巨大で平たい煙突と長い飛行甲板、飛行隊枠 4。"
 ],
 "独立": [
 "Independence",
@@ -5153,7 +5153,7 @@
 ],
 "日本主力航母：由战列舰船体改建，血量较高，航速偏慢。": [
 "Japanese fleet carrier converted from a battleship hull: good HP but fairly slow.",
-"戦艦の船体から改装した日本の主力空母：耐久は高めだが、やや低速。"
+"戦艦の船体から改装した日本の主力空母：HPは高めだが、やや低速。"
 ],
 "飞龙": [
 "Hiryū",
@@ -5169,7 +5169,7 @@
 ],
 "由大和级船体改建的大型航母：血量高、装甲厚，但只有 3 个中队位。": [
 "Large carrier converted from a Yamato-class hull: high HP and thick armour, but only 3 squadron slots.",
-"大和型の船体から改装した大型空母：耐久が高く装甲も厚いが、飛行隊枠は 3。"
+"大和型の船体から改装した大型空母：HPが高く装甲も厚いが、飛行隊枠は 3。"
 ],
 "伊-58": [
 "I-58",
@@ -5185,7 +5185,7 @@
 ],
 "德国大型鱼雷艇：个头小、造价低、隐蔽好，带 6 枚鱼雷和水听。": [
 "German large torpedo boat: small, cheap and hard to spot, with 6 torpedoes and hydrophones.",
-"ドイツの大型水雷艇：小型で安価、見つかりにくい。魚雷6本と水中聴音器を持つ。"
+"ドイツの大型水雷艇：小型で安価、見つかりにくい。魚雷6本とソナーを持つ。"
 ],
 "柯尼斯堡": [
 "Königsberg",
@@ -5233,7 +5233,7 @@
 ],
 "英国重巡洋舰：3 座双联 203mm 炮，造价低；1939 年与两艘友舰一起迎战施佩伯爵海军上将号。": [
 "British heavy cruiser: three twin 203 mm turrets, low cost; fought Admiral Graf Spee with two other cruisers in 1939.",
-"英国の重巡洋艦：203mm連装砲3基で安価。1939年に僚艦2隻とアドミラル・グラーフ・シュペーに挑んだ。"
+"英国の重巡洋艦：203mm連装砲3基で安価。1939年に味方の巡洋艦2隻とアドミラル・グラーフ・シュペーに挑んだ。"
 ],
 "斐济": [
 "Fiji",
@@ -5289,7 +5289,7 @@
 ],
 "法国轻巡洋舰：航速很快，能布雷，但几乎没有装甲。": [
 "French light cruiser: very fast and able to lay mines, but almost unarmoured.",
-"フランスの軽巡洋艦：非常に高速で機雷も敷設できるが、装甲はほとんどない。"
+"フランスの軽巡洋艦：非常に高速で機雷も設置できるが、装甲はほとんどない。"
 ],
 "洛林": [
 "Lorraine",
@@ -5305,7 +5305,7 @@
 ],
 "法国二战前开工的航母（没有完工）：飞行甲板偏向左舷，航速快，3 个中队位。": [
 "French carrier laid down before WWII (never finished): flight deck offset to port, fast, 3 squadron slots.",
-"大戦前に起工されたフランス空母（未完成）：飛行甲板が左舷寄り、高速、飛行隊枠 3。"
+"大戦前に建造が始まったフランス空母（未完成）：飛行甲板が左舷寄り、高速、飛行隊枠 3。"
 ],
 "卡萨比安卡": [
 "Casabianca",
@@ -5369,7 +5369,7 @@
 ],
 "苏联驱逐领舰：5 门 130mm 炮、8 枚鱼雷，航速 41 节。": [
 "Soviet destroyer leader: five 130 mm guns, 8 torpedoes and 41 knots.",
-"ソ連の嚮導駆逐艦：130mm砲5門、魚雷8本、41ノット。"
+"ソ連の大型駆逐艦：130mm砲5門、魚雷8本、41ノット。"
 ],
 "恰巴耶夫": [
 "Chapayev",
@@ -5401,7 +5401,7 @@
 ],
 "苏联大型巡洋潜艇：水面航速快、鱼雷多，还能布雷；1942 年曾攻击提尔皮茨号所在的编队。": [
 "Large Soviet cruiser submarine: fast on the surface, many torpedoes, can lay mines; attacked Tirpitz's group in 1942.",
-"ソ連の大型巡洋潜水艦：水上で高速、魚雷が多く機雷も敷設できる。1942年にティルピッツの部隊を攻撃した。"
+"ソ連の大型巡洋潜水艦：水上で高速、魚雷が多く機雷も設置できる。1942年にティルピッツの部隊を攻撃した。"
 ],
 "丹阳": [
 "Tan Yang",
@@ -5617,7 +5617,7 @@
 ],
 "日本常规潜艇：泪滴形艇体，声呐性能好，能发射鱼叉导弹，电池有限。": [
 "Japanese conventional submarine: teardrop hull, good sonar and Harpoon missiles; limited battery.",
-"日本の通常動力潜水艦：涙滴型の船体、優れたソナー、ハープーンを発射できる。電池に限りがある。"
+"日本の通常動力潜水艦：しずく形の船体、優れたソナー、ハープーンを発射できる。電池に限りがある。"
 ],
 "济南（051 型）": [
 "Jinan (Type 051)",
@@ -5893,6 +5893,550 @@
 ],
 "房间里有人的游戏版本不同，无法一起对战。请大家刷新或更新到最新版本后重新加入（你的版本是 v{0}）。": [
 "Someone in this room has a different version of the game, so you cannot battle together. Everyone should refresh or update to the latest version and join again (your version is v{0}).",
-"この部屋にゲームのバージョンが異なる人がいるため、一緒に対戦できません。全員がページを更新するか最新版にしてから、入り直してください（あなたのバージョンは v{0}）。"
+"このルームにはゲームのバージョンが異なる人がいるため、一緒に対戦できません。全員がページを更新するか最新版にしてから、入り直してください（あなたのバージョンは v{0}）。"
+],
+"铁底湾": [
+"Ironbottom Sound",
+"アイアンボトム・サウンド"
+],
+"瓜达尔卡纳尔岛与佛罗里达群岛之间，萨沃岛守在西口": [
+"Between Guadalcanal and the Florida Islands; Savo Island guards the western entrance",
+"ガダルカナル島とフロリダ諸島の間。西の入口にサボ島がある"
+],
+"莱特岛与迪纳加特岛夹出的窄长水道": [
+"A long, narrow channel between Leyte and Dinagat",
+"レイテ島とディナガット島にはさまれた細長い水路"
+],
+"塞班岛": [
+"Saipan",
+"サイパン島"
+],
+"塞班岛和提尼安岛立在中央，四周开阔": [
+"Saipan and Tinian in the middle, open sea all around",
+"中央にサイパン島とテニアン島、周囲は開けた海"
+],
+"特鲁克环礁": [
+"Truk Lagoon",
+"トラック環礁"
+],
+"大环礁围住群岛，只有五处缺口": [
+"A great reef around a group of islands, with only five passes",
+"大きな環礁が島々を囲み、通れる切れ目は5か所だけ"
+],
+"中途岛环礁": [
+"Midway Atoll",
+"ミッドウェー環礁"
+],
+"大洋中央一圈小小的环礁，适合航母交战": [
+"A small atoll in the middle of the ocean, good for carrier battles",
+"大洋の真ん中に小さな環礁。空母戦に向く"
+],
+"冲绳岛": [
+"Okinawa",
+"沖縄本島"
+],
+"狭长的岛屿把海域分成东西两半": [
+"A long island splits the sea into an eastern and a western half",
+"細長い島が海を東西に分ける"
+],
+"对马海峡": [
+"Tsushima Strait",
+"対馬海峡"
+],
+"对马岛把海峡分成东、西两条水道": [
+"Tsushima divides the strait into an eastern and a western channel",
+"対馬が海峡を東西2本の水路に分ける"
+],
+"丹麦海峡": [
+"Denmark Strait",
+"デンマーク海峡"
+],
+"冰岛与格陵兰之间，西侧布满浮冰": [
+"Between Iceland and Greenland, with drift ice on the western side",
+"アイスランドとグリーンランドの間。西側は流氷が多い"
+],
+"多佛尔海峡": [
+"Strait of Dover",
+"ドーバー海峡"
+],
+"英吉利海峡最窄处，两岸近在咫尺": [
+"The narrowest part of the English Channel, both shores close by",
+"イギリス海峡で最も狭い所。両岸がすぐ近く"
+],
+"直布罗陀海峡": [
+"Strait of Gibraltar",
+"ジブラルタル海峡"
+],
+"大西洋进入地中海的狭窄门户": [
+"The narrow gateway from the Atlantic to the Mediterranean",
+"大西洋から地中海への狭い入口"
+],
+"西西里海峡": [
+"Strait of Sicily",
+"シチリア海峡"
+],
+"西西里岛与突尼斯之间，马耳他靠近东口": [
+"Between Sicily and Tunisia, with Malta near the eastern entrance",
+"シチリア島とチュニジアの間。東の入口近くにマルタ島"
+],
+"马塔潘角": [
+"Cape Matapan",
+"マタパン岬"
+],
+"伯罗奔尼撒三个半岛与克里特岛之间": [
+"Between the three capes of the Peloponnese and Crete",
+"ペロポネソス半島の3つの岬とクレタ島の間"
+],
+"苏联航空巡洋舰：舰首有 8 个「玄武岩」导弹发射筒，后部斜角甲板，3 个中队位的喷气式飞机。": [
+"Soviet aviation cruiser: 8 Bazalt missile launchers on the bow, an angled deck aft and 3 squadron slots of jets.",
+"ソ連の航空巡洋艦：艦首に「バザーリト」ミサイルの発射筒8本、後部に斜め飛行甲板、ジェット機の飛行隊枠3。"
+],
+"损管冷却 −{0}%，起火和进水时间 −{1}%": [
+"Damage control cooldown −{0}%, fire and flooding time −{1}%",
+"応急修理の再使用時間 −{0}%、火災と浸水の時間 −{1}%"
+],
+"技能冷却": [
+"Cooldowns",
+"再使用時間"
+],
+"雷达、水听、烟幕、引擎增压冷却 −{0}%": [
+"Radar, sonar, smoke and engine boost cooldown −{0}%",
+"レーダー・ソナー・煙幕・エンジンブーストの再使用時間 −{0}%"
+],
+"潜艇电池 +{0}%，水下航速 +{1}%": [
+"Submarine battery +{0}%, underwater speed +{1}%",
+"潜水艦の電池 +{0}%、水中速度 +{1}%"
+],
+"操舵": [
+"Steering",
+"操舵"
+],
+"转向速度 +{0}%，加速 +{1}%": [
+"Turning speed +{0}%, acceleration +{1}%",
+"旋回速度 +{0}%、加速 +{1}%"
+],
+"东乡平八郎": [
+"Tōgō Heihachirō",
+"東郷平八郎"
+],
+"1905 年对马海战的联合舰队司令长官，以大胆的敌前转向闻名。": [
+"Commander-in-chief of the Combined Fleet at Tsushima in 1905, famous for his bold turn in front of the enemy.",
+"1905年の日本海海戦の連合艦隊司令長官。敵前での大胆な回頭で知られる。"
+],
+"邓世昌": [
+"Deng Shichang",
+"鄧世昌"
+],
+"北洋水师致远号巡洋舰管带，1894 年黄海海战中率舰冲向敌舰，壮烈殉国。": [
+"Captain of the Beiyang Fleet cruiser Zhiyuan; died charging the enemy in the Battle of the Yalu River in 1894.",
+"北洋艦隊の巡洋艦「致遠」の艦長。1894年の黄海海戦で敵艦に突進し、艦と運命を共にした。"
+],
+"朗斯多夫": [
+"Hans Langsdorff",
+"ラングスドルフ"
+],
+"袖珍战列舰施佩伯爵海军上将号舰长，袭击商船时尽力保全船员性命。": [
+"Captain of the pocket battleship Admiral Graf Spee, who took care to spare the crews of the merchant ships he sank.",
+"ポケット戦艦アドミラル・グラーフ・シュペーの艦長。商船を襲うときも乗組員の命を守ろうとした。"
+],
+"维安": [
+"Philip Vian",
+"ヴァイアン"
+],
+"驱逐舰队指挥官，参加过追击俾斯麦号，擅长用烟幕掩护船队。": [
+"Destroyer flotilla commander who joined the hunt for Bismarck and was skilled at covering convoys with smoke.",
+"駆逐艦隊の指揮官。ビスマルク追撃に加わり、煙幕で船団を守るのがうまかった。"
+],
+"威利斯·李": [
+"Willis A. Lee",
+"ウィリス・リー"
+],
+"精通雷达射击，1942 年 11 月指挥华盛顿号在瓜岛夜战中重创雾岛号。": [
+"An expert in radar gunnery; in November 1942 his flagship Washington crippled Kirishima in a night battle off Guadalcanal.",
+"レーダー射撃の専門家。1942年11月、ガダルカナル沖の夜戦で旗艦ワシントンが霧島に大損害を与えた。"
+],
+"莱尔米尼耶": [
+"Jean L'Herminier",
+"レルミニエ"
+],
+"潜艇卡萨比安卡号艇长，1942 年带艇逃出土伦，继续作战。": [
+"Captain of the submarine Casabianca, who escaped from Toulon in 1942 and fought on.",
+"潜水艦カサビアンカの艦長。1942年にトゥーロンを脱出し、戦い続けた。"
+],
+"小泽治三郎": [
+"Ozawa Jisaburō",
+"小沢治三郎"
+],
+"机动部队指挥官，较早主张把航母集中编成一支舰队使用。": [
+"Carrier fleet commander and an early advocate of grouping carriers into one fleet.",
+"機動部隊の指揮官。空母を集めて一つの艦隊として使うことを早くから唱えた。"
+],
+"贝尔加米尼": [
+"Carlo Bergamini",
+"ベルガミーニ"
+],
+"意大利战斗舰队司令，1943 年随旗舰罗马号一同沉没。": [
+"Commander of the Italian battle fleet, lost with his flagship Roma in 1943.",
+"イタリア戦闘艦隊の司令官。1943年、旗艦ローマとともに沈んだ。"
+],
+"卢宁": [
+"Nikolai Lunin",
+"ルーニン"
+],
+"潜艇 K-21 号艇长，1942 年向提尔皮茨号所在的编队发起攻击。": [
+"Captain of the submarine K-21, which attacked Tirpitz's group in 1942.",
+"潜水艦K-21の艦長。1942年、ティルピッツのいる艦隊を攻撃した。"
+],
+"克雷奇默": [
+"Otto Kretschmer",
+"クレッチマー"
+],
+"U-99 号艇长，二战中击沉吨位最多的潜艇指挥官，战后在联邦德国海军任职。": [
+"Captain of U-99, the submarine commander who sank the most tonnage in WWII; he later served in the West German navy.",
+"U-99の艦長。第二次大戦で最も多くの船舶トン数を沈めた潜水艦長で、戦後は西ドイツ海軍に勤めた。"
+],
+"米切尔": [
+"Marc Mitscher",
+"ミッチャー"
+],
+"快速航母特混舰队指挥官，重视飞行员的安全。": [
+"Commander of the fast carrier task force who cared deeply about the safety of his pilots.",
+"高速空母部隊の指揮官。パイロットの安全を大切にした。"
+],
+"沃克": [
+"Frederic John Walker",
+"ウォーカー"
+],
+"大西洋之战中战果最多的英国反潜指挥官。": [
+"The most successful British anti-submarine commander of the Battle of the Atlantic.",
+"大西洋の戦いで最も多くのUボートを沈めたイギリスの指揮官。"
+],
+"穆瑟利耶": [
+"Émile Muselier",
+"ミュズリエ"
+],
+"自由法国海军的首任司令，把洛林十字定为自由法国的标志。": [
+"First commander of the Free French Navy; he gave Free France the Cross of Lorraine as its symbol.",
+"自由フランス海軍の初代司令官。ロレーヌ十字を自由フランスの印にした。"
+],
+"拉姆齐": [
+"Bertram Ramsay",
+"ラムゼー"
+],
+"组织敦刻尔克大撤退，后来负责诺曼底登陆的海上行动。": [
+"Organised the Dunkirk evacuation and later the naval side of the Normandy landings.",
+"ダンケルク撤退を取り仕切り、のちにノルマンディー上陸の海上作戦を担当した。"
+],
+"洛克伍德": [
+"Charles Lockwood",
+"ロックウッド"
+],
+"太平洋舰队潜艇部队司令，查出并解决了美军鱼雷的故障。": [
+"Commander of the Pacific Fleet submarines, who tracked down and fixed the faults of American torpedoes.",
+"太平洋艦隊の潜水艦部隊司令官。米軍魚雷の欠陥を突き止めて直した。"
+],
+"陈绍宽": [
+"Chen Shaokuan",
+"陳紹寛"
+],
+"民国海军部长，很早就主张中国建造航母，抗战期间指挥长江布雷作战。": [
+"Navy minister of the Republic of China; an early advocate of Chinese carriers who directed mine warfare on the Yangtze.",
+"中華民国の海軍部長。早くから中国の空母建造を唱え、日中戦争では長江の機雷戦を指揮した。"
+],
+"坎皮奥尼": [
+"Inigo Campioni",
+"カンピオーニ"
+],
+"1940 年蓬塔斯蒂洛海战中的意大利舰队司令。": [
+"Commander of the Italian fleet at the Battle of Punta Stilo in 1940.",
+"1940年のカラブリア沖海戦でイタリア艦隊を指揮した。"
+],
+"尼古拉·库兹涅佐夫": [
+"Nikolai Kuznetsov",
+"ニコライ・クズネツォフ"
+],
+"二战期间的苏联海军人民委员，1941 年 6 月及时让舰队进入战备。": [
+"People's Commissar of the Soviet Navy in WWII, who put the fleet on alert in time in June 1941.",
+"第二次大戦中のソ連海軍のトップ。1941年6月、いち早く艦隊を戦闘態勢に入れた。"
+],
+"点一下巡洋舰得梅因选中它，也可以点下方的卡片。": [
+"Tap the cruiser Des Moines to select her. You can also tap her card below.",
+"巡洋艦デ・モインをタップして選択しよう。下のカードをタップしてもいい。"
+],
+"给舰队编号：保持选中，点武器栏里的「编队」，再点上方的数字。以后点这个数字，就能一下选中整个编队（电脑上按住 Ctrl 再按数字键编队，按数字键选中）。": [
+"Give the fleet a number: keep the ships selected, tap “Group” in the weapon row, then a number above it. From now on tapping that number selects the whole group (on a computer, hold Ctrl and press a number key to set a group, press the number to select it).",
+"艦隊に番号を付けよう：選択したまま武器欄の「グループ」をタップし、上の数字をタップ。次からはその数字をタップするだけでグループ全体を選べる（PCではCtrlを押しながら数字キーで登録、数字キーで選択）。"
+],
+"选中航母埃塞克斯，再点敌舰，派出攻击机。选中航母后，下方第二行会列出它的中队，也可以点中队卡片单独指挥。": [
+"Select the carrier Essex, then tap an enemy ship to launch attack planes. While the carrier is selected, the second row lists her squadrons; tap a squadron card to command it alone.",
+"空母エセックスを選択して敵艦をタップし、攻撃機を出そう。空母を選ぶと下の2段目に飛行隊が並び、カードをタップして1隊ずつ指揮することもできる。"
+],
+"选中驱逐舰弗莱彻，点下方武器栏里的「烟幕」，放出烟幕隐藏自己。": [
+"Select the destroyer Fletcher and tap “Smoke” in the weapon row to hide in a smoke screen.",
+"駆逐艦フレッチャーを選択し、下の武器欄の「煙幕」をタップして煙幕に隠れよう。"
+],
+"房主规则：鱼雷只能自动发射": [
+"Host rule: torpedoes launch automatically only",
+"ホストのルール：魚雷は自動発射のみ"
+],
+"房主规则：反舰导弹只能自动发射": [
+"Host rule: anti-ship missiles launch automatically only",
+"ホストのルール：対艦ミサイルは自動発射のみ"
+],
+"房主规则：不能布雷": [
+"Host rule: no minelaying",
+"ホストのルール：機雷は設置できません"
+],
+"发射鱼雷": [
+"Torpedo launch",
+"魚雷の発射"
+],
+"玩家自定": [
+"Each player's choice",
+"各自の設定"
+],
+"只能手动": [
+"Manual only",
+"手動のみ"
+],
+"只能自动": [
+"Automatic only",
+"自動のみ"
+],
+"发射反舰导弹": [
+"Anti-ship missile launch",
+"対艦ミサイルの発射"
+],
+"全部手动指挥": [
+"Manual for everyone",
+"全員手動"
+],
+"自动出击和拦截": [
+"Automatic launch and interception",
+"自動で出撃と迎撃"
+],
+"全部自动": [
+"Automatic for everyone",
+"全員自動"
+],
+"全部手动": [
+"Manual for everyone",
+"全員手動"
+],
+"允许潜艇": [
+"Submarines",
+"潜水艦"
+],
+"允许航母": [
+"Carriers",
+"空母"
+],
+"允许布雷": [
+"Minelaying",
+"機雷設置"
+],
+"允许加装导弹": [
+"Fitting extra missiles",
+"ミサイルの追加装備"
+],
+"允许舰长": [
+"Captains",
+"艦長"
+],
+"允许升级": [
+"Upgrades",
+"強化"
+],
+"允许房主加速": [
+"Host may speed up",
+"ホストの早送り"
+],
+"舰船时代": [
+"Ship era",
+"艦の時代"
+],
+"不限": [
+"Any",
+"制限なし"
+],
+"二战和冷战": [
+"WWII and Cold War",
+"第二次大戦と冷戦期"
+],
+"仅二战": [
+"WWII only",
+"第二次大戦のみ"
+],
+"每人最多舰船": [
+"Ships per player, at most",
+"1人あたりの最大隻数"
+],
+"按房主设置": [
+"Host's setting",
+"ホストの設定どおり"
+],
+"已改 {0} 项": [
+"{0} changed",
+"{0} 件変更"
+],
+"全部默认": [
+"All default",
+"すべて初期設定"
+],
+"是": [
+"Yes",
+"可"
+],
+"否": [
+"No",
+"不可"
+],
+"恢复默认规则": [
+"Restore default rules",
+"ルールを初期設定に戻す"
+],
+"余 {0} 轮 · 自动发射": [
+"{0} left · automatic",
+"残り{0}回・自動"
+],
+"自动发射": [
+"Automatic",
+"自動発射"
+],
+"点上方的编号": [
+"Tap a number above",
+"上の番号をタップ"
+],
+"给选中单位编号": [
+"Number the selection",
+"選択中に番号を付ける"
+],
+"房主规则不允许使用": [
+"Not allowed by the host's rules",
+"ホストのルールで使用不可"
+],
+"这张海图只支持 2 人，开始时会随机换一张。": [
+"This map supports 2 players only; a random one will be used instead.",
+"このマップは2人専用です。開始時に別のマップがランダムで選ばれます。"
+],
+"3–4 人对战使用大型地图、四角出生；两岸夹海的海图只用于 2 人对战。": [
+"Battles with 3–4 players use large maps and start in the four corners; maps with land on both sides are for 2 players only.",
+"3〜4人では大型マップで四隅から開始します。両岸に陸地があるマップは2人専用です。"
+],
+" · {0} 艘不符合规则": [
+" · {0} against the rules",
+" · {0} 隻がルール違反"
+],
+"{0} 艘 · {1} / {2} 点{3}{4}": [
+"{0} ships · {1} / {2} pts{3}{4}",
+"{0} 隻 · {1} / {2} 点{3}{4}"
+],
+"有舰队不符合房主规则": [
+"A fleet breaks the host's rules",
+"ルールに合わない艦隊があります"
+],
+"{0} 个单位已取消编号": [
+"{0} units no longer numbered",
+"{0}ユニットの番号を外しました"
+],
+"把选中的单位编入编队 {0}": [
+"Put the selected units into group {0}",
+"選択中のユニットをグループ {0} に登録"
+],
+"选中编队 {0}，{1} 个单位": [
+"Select group {0}, {1} units",
+"グループ {0} を選択、{1}ユニット"
+],
+"编队 {0} 是空的：选中战舰后，按住 {1} 再按 {2} 编队": [
+"Group {0} is empty: select ships, then hold {1} and press {2}",
+"グループ {0} は空です。艦を選び、{1} を押しながら {2} で登録できます"
+],
+"舰长指挥「我方」名单里的第一艘舰，作战后获得经验、提升等级。": [
+"The captain commands the first ship in the “Your side” list and gains experience and levels from the mission.",
+"艦長は「味方」の一覧の最初の艦を指揮し、戦闘後に経験値を得てレベルが上がります。"
+],
+"历史海域": [
+"Historic waters",
+"歴史の海域"
+],
+"按真实海岸线绘制": [
+"Drawn from real coastlines",
+"実際の海岸線をもとに作成"
+],
+"房间规则": [
+"Room rules",
+"ルームのルール"
+],
+"编入编队": [
+"Assign to",
+"登録先"
+],
+"取消编号": [
+"Remove number",
+"番号を外す"
+],
+"关闭": [
+"Close",
+"閉じる"
+],
+"编队编号": [
+"Group numbers",
+"グループ番号"
+],
+"方案 {0}": [
+"Fleet {0}",
+"編成 {0}"
+],
+"：战舰一开始没有编号。选中几艘战舰后点武器栏的「编队」，再点数字，这些战舰就会显示对应的编号；以后点屏幕下方的数字就能一下选中它们，连点两次镜头跳过去。电脑上按住 Ctrl 再按 1–9 编队，按 1–9 选中。飞机中队也能编队，一个单位可以属于几个编队。": [
+": ships have no numbers at first. Select some ships, tap “Group” in the weapon row and then a number, and those ships show that number. Later, tapping the number at the bottom of the screen selects them all at once; tapping it twice moves the camera there. On a computer, hold Ctrl and press 1–9 to set a group and press 1–9 to select it. Squadrons can be grouped too, and a unit can belong to several groups.",
+"：艦には最初は番号がない。艦をいくつか選んで武器欄の「グループ」をタップし、数字を選ぶと、その艦に番号が表示される。次からは画面下の数字をタップするだけでまとめて選択でき、2回続けてタップするとカメラが移動する。PCではCtrlを押しながら1〜9で登録、1〜9で選択。飛行隊も登録でき、1つのユニットを複数のグループに入れることもできる。"
+],
+"：房主可以在房间里打开「房间规则」，统一规定鱼雷和反舰导弹是手动还是自动发射、舰载机和损管由谁操作，限定舰船时代，设置每人最多舰船、地图大小和战斗节奏，以及是否允许潜艇、航母、布雷、加装导弹、舰长、升级和加速。其他玩家能看到全部规则；不符合规则的舰船会标红，换掉以后才能开始。规则会保存在房主的设备上，下次建房自动沿用。": [
+": the host can open “Room rules” in the room to decide for everyone whether torpedoes and anti-ship missiles are launched by hand or automatically and how aircraft and damage control work, to limit the era of the ships, to set the maximum number of ships per player, the map size and the pace, and to allow or forbid submarines, carriers, minelaying, extra missiles, captains, upgrades and speeding up. The other players see all the rules; ships that break them are marked in red and must be replaced before the battle can start. The rules are saved on the host's device and used again next time.",
+"：ホストはルームで「ルームのルール」を開き、魚雷と対艦ミサイルを手動にするか自動にするか、艦載機と応急修理の扱い、艦の時代、1人あたりの最大隻数、マップの広さ、戦闘のテンポを決められる。潜水艦、空母、機雷設置、ミサイルの追加装備、艦長、強化、早送りを許可するかどうかも選べる。ほかのプレイヤーもすべてのルールを確認でき、ルールに合わない艦は赤で表示され、入れ替えるまで開始できない。ルールはホストの端末に保存され、次回も使われる。"
+],
+"：2–4 人，使用全部舰船和导弹，由房主选择海图、胜利条件、时间与天气、水雷区，并分别设置每个人的预算。3–4 人时使用大型地图、从四个角出发，混战到只剩一方；先被全歼的房主会进入观战。两岸夹海的海图只用于 2 人对战。联机对战不发银币。": [
+": 2–4 players with every ship and missile. The host chooses the map, victory condition, time and weather and minefields, and sets a budget for each player. With 3–4 players the map is large, everyone starts in a corner and fights until one side is left; a host who is sunk first watches the rest. Maps with land on both sides are for 2 players only. Online battles give no silver.",
+"：2〜4人。すべての艦とミサイルを使える。ホストがマップ、勝利条件、時間と天候、機雷原を選び、プレイヤーごとに予算を設定する。3〜4人では大型マップの四隅から始まり、最後の1人になるまで戦う。先に全滅したホストは観戦になる。両岸に陸地があるマップは2人専用。オンライン対戦では銀貨は得られない。"
+],
+"房主规则已经固定了其中一些设置，本场对战不能更改。": [
+"The host's rules fix some of these settings; they cannot be changed in this battle.",
+"一部の設定はホストのルールで固定されており、この対戦では変更できません。"
+],
+"编队：选中单位后，按住「存为编队」键再按编队键保存；之后按编队键选中该编队，连按两次镜头跳过去。战舰和卡片上会显示所属编队的编号，没编队的战舰没有编号。部分浏览器把 Ctrl＋数字留给切换标签页，这时可用 Alt＋编队键，或把「存为编队」改成别的键。": [
+"Groups: with units selected, hold the “save group” key and press a group key. After that the group key selects the group; pressing it twice moves the camera there. Ships and cards show the number of their group; ships without a group have no number. Some browsers keep Ctrl+number for switching tabs: use Alt+group key instead, or change the “save group” key.",
+"グループ：ユニットを選び、「グループに登録」キーを押しながらグループキーを押すと保存される。その後グループキーで選択、2回続けて押すとカメラが移動する。艦とカードには所属グループの番号が表示され、登録していない艦に番号はない。ブラウザによってはCtrl＋数字がタブの切り替えに使われるので、その場合はAlt＋グループキーを使うか、「グループに登録」を別のキーに変える。"
+],
+"：24 艘冷战后期和现代战舰，八个国家都有（例如朱姆沃尔特、杰拉尔德·R·福特、福建、昆明、摩耶、苍龙级、勇敢（45 型）、夏尔·戴高乐、纳希莫夫海军上将），每次作战只能带一艘。晋升到对应军衔后解锁，沙盒和联机对战可以直接使用。": [
+": 24 late Cold War and modern warships from all eight nations (for example Zumwalt, Gerald R. Ford, Fujian, Kunming, Maya, Sōryū class, Daring, Charles de Gaulle, Admiral Nakhimov). Only one per battle. They unlock as you reach the matching rank and are available right away in sandbox and online battles.",
+"：冷戦後期と現代の艦24隻。8か国すべてにある（ズムウォルト、ジェラルド・R・フォード、福建、昆明、まや、そうりゅう型、デアリング、シャルル・ド・ゴール、アドミラル・ナヒーモフなど）。1回の出撃に1隻まで。対応する階級に昇進すると解放され、サンドボックスとオンライン対戦ではすぐに使える。"
+],
+"：山本五十六、尼米兹、东乡平八郎、邓世昌等 29 位历史人物，来自八个国家，各有两项专长（例如航空、鱼雷、主炮、损管、潜航、操舵）。在「我的舰队」里给舰艇指派舰长（每名舰长每场只能指挥一艘），剧情任务可以选带队舰长。参加人机对战或剧情任务后舰长获得经验，最高 10 级，等级越高加成越大。沙盒和联机对战可以使用全部舰长，按 10 级计算。": [
+": 29 historical figures from eight nations, such as Yamamoto Isoroku, Nimitz, Tōgō Heihachirō and Deng Shichang. Each has two specialities (for example aviation, torpedoes, main guns, damage control, diving or steering). Assign captains to ships in “My fleet” (each captain commands one ship per battle); in the campaign you pick a captain to lead the mission. Captains gain experience in battles against the AI and in campaign missions, up to level 10, and their bonuses grow with the level. Sandbox and online battles can use every captain at level 10.",
+"：山本五十六、ニミッツ、東郷平八郎、鄧世昌など、8か国の歴史上の人物29人。それぞれ得意分野が2つある（航空、魚雷、主砲、応急修理、潜航、操舵など）。「マイ艦隊」で艦に配属し（1戦につき1人1隻）、キャンペーンでは任務を率いる艦長を選ぶ。AI戦とキャンペーンで経験値を得て最大レベル10まで上がり、レベルが高いほど効果も大きい。サンドボックスとオンライン対戦では全員をレベル10で使える。"
+],
+"：屏幕下方第一行是舰艇卡片，第二行是选中单位的武器系统（主炮弹种、鱼雷、导弹、雷达、烟幕、下潜、编队等，点一下即可使用）；选中航母时第二行显示它的各个中队。单指拖动平移，双指缩放，点小地图跳转，点左上角状态栏定位。电脑：左键拖框，滚轮缩放，方向键或 WASD 平移；Q 全选、T 同类、R 雷达、C 烟幕、Z 潜航、V 弹种、G 手动鱼雷、M 手动导弹、X 停船、1–9 选中编队、P 损管、K 布雷、J 扫雷、H 航点、N 下一艘、Y 选舰载机、＋／－ 缩放、B 游戏速度、空格暂停，这些按键都能在设置里改。": [
+": the first row at the bottom holds your ship cards; the second row shows the weapon systems of the selection (ammo type, torpedoes, missiles, radar, smoke, dive, groups and so on — tap to use). With a carrier selected, the second row lists its squadrons. Drag with one finger to pan, pinch to zoom, tap the minimap to jump, tap the status bar to centre. Computer: drag-select with the left button, wheel to zoom, arrows or WASD to pan; Q all, T same type, R radar, C smoke, Z dive, V ammo, G manual torpedo, M manual missile, X stop, 1–9 select a group, P damage control, K lay mines, J sweep, H waypoints, N next ship, Y aircraft, + / − zoom, B game speed, Space pause — all of these keys can be changed in settings.",
+"：画面下の1段目は艦カード、2段目は選択中ユニットの武器（弾種、魚雷、ミサイル、レーダー、煙幕、潜航、グループなど。タップで使用）。空母を選ぶと2段目に各飛行隊が並ぶ。1本指ドラッグで移動、ピンチでズーム、ミニマップをタップでジャンプ、左上のステータスで選択中へ移動。PC：左ドラッグで範囲選択、ホイールでズーム、矢印キーかWASDで移動。Q 全選択、T 同種、R レーダー、C 煙幕、Z 潜航、V 弾種、G 手動魚雷、M 手動ミサイル、X 停止、1〜9 グループを選択、P 応急修理、K 機雷設置、J 機雷除去、H ルート、N 次の艦、Y 艦載機、＋／－ ズーム、B ゲーム速度、Space 一時停止。これらのキーは設定で変更できる。"
+],
+"最多 4 人。先用分享按钮，以好友的 Claude 账号邀请对方（通过公开链接打开的访客连不上房间）。然后大家同时打开本页，一人创建房间，把房间号发给其他人加入。联机对战可以使用全部舰船和导弹，升级可直接用到 3 级（仍占用点数）；房主可以分别设置每个人的预算，也可以在「房间规则」里规定手动或自动发射鱼雷、允许使用的舰船等。3–4 人时使用大型地图，各自从一个角出发，混战到只剩一方。联机对战不发银币。对战由房主的设备计算，房主请保持本页在前台。": [
+"Up to 4 players. Use the Share button to invite friends with their Claude accounts (visitors via a public link can't join rooms). Then everyone opens this page, one person creates a room and sends the room number to the others. Online battles allow every ship and missile, and upgrades go straight to level 3 (they still cost points); the host can set each player's budget separately and, under “Room rules”, decide whether torpedoes are launched by hand or automatically, which ships are allowed and more. With 3–4 players the map is large and everyone starts from a corner, fighting until one side is left. Online battles give no silver. The battle runs on the host's device, so the host should keep this page in the foreground.",
+"最大4人。共有ボタンで友だちのClaudeアカウントを招待します（公開リンクの訪問者はルームに入れません）。全員がこのページを開き、1人がルームを作って番号を他の人に伝えます。オンライン対戦では全艦・全ミサイルを使え、強化はレベル3まで使えます（ポイントは消費）。ホストは各プレイヤーの予算を個別に設定でき、「ルームのルール」で魚雷の手動・自動発射や使える艦なども決められます。3〜4人では大型マップになり、各自が四隅から出撃して最後の1勢力になるまで戦います。オンライン対戦では銀貨は得られません。対戦はホストの端末で計算されるので、ホストはこのページを前面に表示したままにしてください。"
+],
+"：共 20 张。通用海图 8 张：热带群岛岛屿多、适合伏击；珊瑚环礁的潟湖缺口适合埋伏；海峡是两岸大陆夹出的水道；峡湾中央横着山地，只有几条窄水道能穿过（3–4 人时变成十字形山地）；沙漠海湾的两道半岛之间是宽阔的中央水道；北极冰海散布冰岛和浮冰；开阔大洋几乎没有掩护；火山列岛中央的火山岛挡住直线航路。历史海域 12 张：铁底湾、苏里高海峡、塞班岛、特鲁克环礁、中途岛环礁、冲绳岛、对马海峡、丹麦海峡、多佛尔海峡、直布罗陀海峡、西西里海峡、马塔潘角，按真实海岸线绘制，其中几张旋转过方向，让双方都从开阔水面出发；剧情模式里对应的海战也在这些海图上进行。舰艇会自动绕开陆地寻路。": [
+": 20 maps. Eight general maps: Tropical Archipelago has many islands for ambushes; Coral Atolls hide ambushes at the lagoon gaps; Strait is a channel between two coasts; Fjords has a mountain barrier crossed by only a few narrow channels (a cross-shaped barrier with 3–4 players); Desert Gulf has a wide central channel between two peninsulas; Arctic is dotted with ice islands and floes; Open Ocean has almost no cover; Volcanic Islands puts a volcano in the way of the direct route. Twelve historic waters: Ironbottom Sound, Surigao Strait, Saipan, Truk Lagoon, Midway Atoll, Okinawa, Tsushima Strait, Denmark Strait, Strait of Dover, Strait of Gibraltar, Strait of Sicily and Cape Matapan. They are drawn from real coastlines, and some are rotated so that both sides start in open water. The matching battles of the campaign are fought on these maps too. Ships find their way around land automatically.",
+"：全20マップ。通常マップは8つ：熱帯群島は島が多く待ち伏せ向き。サンゴ環礁はラグーンの切れ目が待ち伏せ場所。海峡は両岸の大陸にはさまれた水路。フィヨルドは中央を山地が横切り、狭い水路が数本あるだけ（3〜4人では十字形の山地）。砂漠の湾は2本の半島の間に広い中央水路。北極海は氷の島と流氷が点在。外洋は隠れる場所がほぼない。火山列島は中央の火山島が直進ルートをふさぐ。歴史の海域は12：アイアンボトム・サウンド、スリガオ海峡、サイパン島、トラック環礁、ミッドウェー環礁、沖縄本島、対馬海峡、デンマーク海峡、ドーバー海峡、ジブラルタル海峡、シチリア海峡、マタパン岬。実際の海岸線をもとに作り、両軍が開けた海から始められるように一部は向きを回転させてある。キャンペーンの対応する海戦もこれらのマップで行われる。艦は陸地を自動で避けて進む。"
+],
+"最多 4 人。所有人使用同一个联机服务器（上方已经填好，一般不用改），一人创建房间，把房间号发给其他人加入。联机对战可以使用全部舰船和导弹，升级可直接用到 3 级（仍占用点数）；房主可以分别设置每个人的预算，也可以在「房间规则」里规定手动或自动发射鱼雷、允许使用的舰船等。3–4 人时使用大型地图，各自从一个角出发，混战到只剩一方。联机对战不发银币。对战由房主的设备计算，房主请保持游戏在前台。": [
+"Up to 4 players. Everyone uses the same online server (already filled in above, usually no need to change it); one player creates a room and sends the room number to the others. Online battles allow every ship and missile, and upgrades up to level 3 (they still cost points); the host can set each player’s budget and, under “Room rules”, decide whether torpedoes are launched by hand or automatically, which ships are allowed and more. With 3–4 players the large map is used, each player starts in a corner, and the battle continues until one side remains. Online battles give no silver. The battle runs on the host’s device, so the host should keep the game in the foreground.",
+"最大 4 人。全員が同じオンラインサーバーを使い（上に入力済みで、通常は変更不要です）、1 人がルームを作ってルーム番号を他の人に送ります。オンライン対戦では全艦艇とミサイルが使え、強化はレベル 3 まで可能（ポイントは消費）。ホストは各プレイヤーの予算を個別に設定でき、「ルームのルール」で魚雷の手動・自動発射や使える艦なども決められます。3〜4 人では大型マップを使い、四隅から出撃して最後の 1 陣営になるまで戦います。オンライン対戦では銀貨はもらえません。対戦はホストの端末で計算されるので、ホストはゲームを前面に表示したままにしてください。"
+],
+"（对此舰无效）": [
+" (no effect on this ship)",
+"（この艦には効果なし）"
+],
+"起火": [
+"Fire",
+"火災"
 ]
 }

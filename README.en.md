@@ -13,7 +13,9 @@ The whole game is one HTML file. It runs in a desktop or phone browser, in Chine
 - **193 warships**: 118 from WWII, 51 from the Cold War and 24 flagships, from the US, Japan, Germany, the UK, the USSR, France, Italy, China and Russia.
 - **Four modes**: battles against the AI (5 difficulty levels), a campaign (4 fronts, 38 missions), a sandbox (up to 40 v 40) and online battles for 2–4 players.
 - **Weapons and detection**: guns, torpedoes, missiles, depth charges, mines, carrier squadrons, submarines, smoke, radar and sonar.
-- **Capture points**, module damage and damage control, day/night and weather, captains, ranks and national traits.
+- **20 maps**: 12 of them follow the shape of real waters, such as Ironbottom Sound, Surigao Strait, Saipan, the Denmark Strait and the Strait of Gibraltar.
+- **Capture points**, module damage and damage control, day/night and weather, 29 captains, ranks and national traits.
+- **Room rules**: online, the host can decide how torpedoes, missiles and aircraft are controlled, and limit ship types, eras, fleet size, map size and more.
 - Every hotkey can be changed. All sound and music is synthesised at run time.
 
 ## Play
