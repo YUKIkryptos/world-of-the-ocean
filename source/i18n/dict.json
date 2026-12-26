@@ -373,7 +373,7 @@
 ],
 "美国海军": [
 "US Navy",
-"アメリカ海軍"
+"アメリカ​海軍"
 ],
 "东京快车": [
 "Tokyo Express",
@@ -1513,11 +1513,11 @@
 ],
 "剧情模式": [
 "Campaign",
-"キャンペーン"
+"キャン​ペーン"
 ],
 "沙盒模式": [
 "Sandbox",
-"サンドボックス"
+"サンド​ボックス"
 ],
 "双人对战": [
 "2-player",
@@ -2649,7 +2649,7 @@
 ],
 "联机对战": [
 "Online",
-"オンライン対戦"
+"オンライン​対戦"
 ],
 "沙盒": [
 "Sandbox",
@@ -4013,7 +4013,7 @@
 ],
 "皇家海军": [
 "Royal Navy",
-"イギリス海軍"
+"イギリス​海軍"
 ],
 "拉普拉塔河口海战": [
 "Battle of the River Plate",
@@ -6526,5 +6526,141 @@
 "版本不同": [
 "Different versions",
 "バージョンが違います"
+],
+"：火力、装甲、机动都可直接用到 3 级，在「当前编队」里逐艘开启（每级": [
+": firepower, armour and mobility can all go straight to level 3 — switch them on per ship under \"Line-up\" (",
+"：火力・装甲・機動はすべてレベル3まで使える。「編成」で艦ごとに設定（1レベル"
+],
+"银币解锁等级；再到「当前编队」里逐艘开启，每级": [
+"Silver unlocks the levels; then switch them on per ship under \"Line-up\" for",
+"銀貨でレベルを解放し、「編成」で艦ごとに設定。1レベル"
+],
+"沙盒和联机对战可直接装备：在「当前编队」里给舰艇装上": [
+"Free to equip in sandbox and online battles: fit it to ships under \"Line-up\"",
+"サンドボックスとオンライン対戦ではそのまま装備可能：「編成」で艦に搭載"
+],
+"已解锁：在「当前编队」里给舰艇装上": [
+"Unlocked: equip it on ships under \"Line-up\"",
+"解放済み：「編成」で艦に搭載できます"
+],
+"在「当前编队」里给舰艇指派；参加人机对战或剧情任务获得经验。": [
+"Assign to a ship under \"Line-up\"; earns XP in AI battles and campaign missions.",
+"「編成」で艦に配属。AI戦とキャンペーンで経験値を得る。"
+],
+"：所有战舰和导弹免费使用，升级可直接用到 3 级（仍占用点数），预算可以自定义为 500–30000 点。双方各最多 40 艘，船坞里可以一次加入 5 艘或 10 艘；点「调整」展开单艘的设置。地图大小可选小型、标准、大型、超大型。普通难度下敌舰数量与你相同、总点数相当；简单约为 0.75 倍，困难 1.25 倍，极难 1.5 倍，不可能 2 倍。你带冷战舰船时，敌方也会出动冷战舰船。沙盒舰队单独保存，打完不发银币。": [
+": Every ship and missile is free, upgrades go straight to level 3 (they still cost points), and the budget can be set from 500 to 30000 points. Each side can have up to 40 ships, and the Dockyard can add 5 or 10 at once; tap “Adjust” to open one ship’s settings. Map size can be small, standard, large or extra large. On Normal the enemy has as many ships as you and about the same total points; Easy has about 0.75×, Hard 1.25×, Extreme 1.5× and Impossible 2× your number. If you bring Cold War ships, the enemy brings some too. The sandbox fleet is saved separately and earns no silver.",
+"：全艦艇とミサイルが無料。強化はレベル 3 まで使え（ポイントは消費）、予算は 500〜30000 点で自由に設定できる。両軍とも最大 40 隻で、ドックで 5 隻・10 隻まとめて追加できる。「調整」をタップすると 1 隻ずつ設定を開く。マップの広さは小型・標準・大型・超大型から選べる。「ノーマル」では敵艦の数が自軍と同じで、合計ポイントもほぼ同じ。「イージー」は約 0.75 倍、「ハード」1.25 倍、「エクストリーム」1.5 倍、「インポッシブル」2 倍の隻数になる。冷戦期の艦を使うと、敵も冷戦期の艦を出す。サンドボックスの艦隊は別に保存され、銀貨はもらえない。"
+],
+"：船坞按国家（美国、日本、英国、德国、苏联/俄罗斯、中国、法国、意大利）分组显示，也可以点上方的国家按钮只看一个国家。舰长也按国家分组。": [
+": The Dockyard groups ships by nation (US, Japan, UK, Germany, USSR/Russia, China, France, Italy); tap a nation button above to show only that nation. Captains are grouped by nation too.",
+"：ドックは国別（米国、日本、英国、ドイツ、ソ連/ロシア、中国、フランス、イタリア）に表示され、上の国ボタンで 1 か国だけに絞れる。艦長も国別に表示される。"
+],
+"加入{0}": [
+"Add {0}",
+"{0}を追加"
+],
+"收起": [
+"Close",
+"閉じる"
+],
+"<p class=\"empty\">舰队还是空的，去「船坞」加入战舰。</p>": [
+"<p class=\"empty\">Your fleet is empty. Add ships in the Dockyard.</p>",
+"<p class=\"empty\">艦隊はまだ空です。「ドック」で艦を追加してください。</p>"
+],
+"双方兵力和环境": [
+"Forces and conditions",
+"両軍の戦力と環境"
+],
+"舰队还是空的，点这里编组": [
+"Your fleet is empty. Tap here to build one",
+"艦隊はまだ空です。タップして編成"
+],
+"{0} / {1} 艘 · {2} / {3} 点": [
+"{0} / {1} ships · {2} / {3} pts",
+"{0} / {1}隻・{2} / {3} pt"
+],
+"超出预算": [
+"Over budget",
+"予算オーバー"
+],
+"{0} 艘不符合规则": [
+"{0} ship(s) break the rules",
+"{0}隻がルール違反"
+],
+"战斗设置由房主选择。": [
+"The host chooses the battle settings.",
+"戦闘設定はホストが選びます。"
+],
+"沙盒：战舰和导弹全部免费，不发银币。": [
+"Sandbox: all ships and missiles are free. No silver is earned.",
+"サンドボックス：全ての艦とミサイルが無料。銀貨はもらえません。"
+],
+"主界面": [
+"Main menu",
+"メインメニュー"
+],
+"第一次玩？先玩新手教程，首次完成奖励 300 银币。": [
+"First time? Play the tutorial. Finishing it once earns 300 silver.",
+"初めての方へ：チュートリアルを初回クリアすると銀貨300枚。"
+],
+"关卡": [
+"Missions",
+"ミッション"
+],
+"联机说明": [
+"How online play works",
+"オンライン対戦の説明"
+],
+"编辑": [
+"Edit",
+"編集"
+],
+"战斗设置": [
+"Battle settings",
+"戦闘設定"
+],
+"游戏说明": [
+"How to play",
+"遊び方"
+],
+"返回主界面": [
+"Back to the main menu",
+"メインメニューに戻る"
+],
+"当前编队": [
+"Line-up",
+"編成"
+],
+"船坞": [
+"Dockyard",
+"ドック"
+],
+"入门与操作": [
+"Basics and controls",
+"基本と操作"
+],
+"模式与规则": [
+"Modes and rules",
+"モードとルール"
+],
+"舰队与成长": [
+"Fleet and progress",
+"艦隊と成長"
+],
+"武器与舰载机": [
+"Weapons and aircraft",
+"武器と艦載機"
+],
+"损伤与环境": [
+"Damage and conditions",
+"損傷と環境"
+],
+"还有 {0} 个空位，等待加入…": [
+"{0} free place(s), waiting for players…",
+"あと{0}人参加できます。待機中…"
+],
+"：山本五十六、尼米兹、东乡平八郎、邓世昌等 29 位历史人物，来自八个国家，各有两项专长（例如航空、鱼雷、主炮、损管、潜航、操舵）。在「我的舰队」里给舰艇指派舰长（每名舰长每场只能指挥一艘），剧情任务可以选带队舰长，由他指挥「我方」名单里的第一艘舰。参加人机对战或剧情任务后舰长获得经验，最高 10 级，等级越高加成越大。沙盒和联机对战可以使用全部舰长，按 10 级计算。": [
+": 29 historical figures from eight nations, such as Yamamoto Isoroku, Nimitz, Tōgō Heihachirō and Deng Shichang. Each has two specialities (for example aviation, torpedoes, main guns, damage control, diving or steering). Assign captains to ships in “My fleet” (each captain commands one ship per battle); in the campaign you pick one captain, who commands the first ship in the “Your side” list. Captains gain experience in battles against the AI and in campaign missions, up to level 10, and their bonuses grow with the level. Sandbox and online battles can use every captain at level 10.",
+"：山本五十六、ニミッツ、東郷平八郎、鄧世昌など、8か国の歴史上の人物29人。それぞれ得意分野が2つある（航空、魚雷、主砲、応急修理、潜航、操舵など）。「マイ艦隊」で艦に配属し（1戦につき1人1隻）、キャンペーンでは艦長を1人選び、その艦長が「味方」の一覧の最初の艦を指揮する。AI戦とキャンペーンで経験値を得て最大レベル10まで上がり、レベルが高いほど効果も大きい。サンドボックスとオンライン対戦では全員をレベル10で使える。"
 ]
 }

@@ -103,43 +103,76 @@ body.battle .hud{display:block}
 <div class="toast" id="toast" aria-live="polite"></div>
 
 <style>
-#hangar{position:fixed;inset:0;overflow-y:auto;z-index:5;background:linear-gradient(rgba(5,25,41,0) 0,rgba(5,25,41,.5) 150px,rgba(5,25,41,.95) 300px);touch-action:pan-y}
-.hin{max-width:920px;margin:0 auto;padding:130px 16px 0}
-.hin h1{white-space:nowrap;font:400 clamp(46px,9vw,64px)/1 var(--disp);color:#fff;text-shadow:0 3px 0 rgba(0,0,0,.35)}
-.hin header p{margin:10px 0 0;color:#d5e3ee;max-width:34em;text-shadow:0 1px 3px rgba(0,0,0,.6)}
-.hin h2{font-size:20px;font-weight:700;margin:26px 0 10px;display:flex;justify-content:space-between;align-items:baseline;gap:10px}
+#hangar{position:fixed;inset:0;overflow-y:auto;z-index:5;background:linear-gradient(rgba(5,25,41,.1) 0,rgba(5,25,41,.55) 120px,rgba(5,25,41,.9) 260px);touch-action:pan-y}
+.hin{max-width:760px;margin:0 auto;padding:62px 16px 0;min-height:100%;display:flex;flex-direction:column}
+.hin>.go{margin-top:auto}
+.hin h1{white-space:nowrap;font:400 clamp(42px,9vw,60px)/1 var(--disp);color:#fff;text-shadow:0 3px 0 rgba(0,0,0,.35)}
+.hin h2{font-size:18px;font-weight:700;margin:14px 0 8px;display:flex;justify-content:space-between;align-items:baseline;gap:10px}
 .hin h2 small{font-size:14px;font-weight:400;color:var(--soft)}
 .seg3{display:grid;grid-template-columns:repeat(var(--n,3),minmax(0,1fr));gap:4px;background:rgba(0,0,0,.3);padding:4px;border-radius:14px}
 .seg3 button{border:0;background:none;color:var(--soft);border-radius:10px;min-height:48px;font-weight:700;line-height:1.25;padding:4px}
 .seg3 small{display:block;font-size:13px;font-weight:400}
 .seg3 button[aria-pressed=true]{background:#fff;color:#0b2b44}
-.modes{margin-top:18px;--n:4}
+.modes{margin-top:12px;--n:4}.modes button,.cside button{word-break:keep-all;overflow-wrap:normal}
 .modes button{font-size:15px}
 .hin{position:relative}
 .gear{position:absolute;top:18px;right:16px;width:48px;height:48px;border-radius:14px;border:0;background:rgba(0,0,0,.38);color:#fff;display:grid;place-items:center}
 .gear svg{width:26px;height:26px}
 .seg3.two{grid-template-columns:repeat(2,minmax(0,1fr))}@media(min-width:720px){.seg3.two{grid-template-columns:repeat(4,minmax(0,1fr))}}
-.tutrow{display:flex;align-items:center;gap:12px;margin-top:14px;flex-wrap:wrap}.tutrow small{color:var(--soft);font-size:13px;flex:1;min-width:12em}
-.kbtn{display:none}@media(hover:hover) and (pointer:fine){.kbtn{display:inline-block}}
-.tutrow .btn.new{border-color:#ffd27a;color:#ffd27a}
-.mis{display:grid;gap:6px;margin-top:10px}
+#rankBtn{position:absolute;left:16px;top:18px;margin:0;background:rgba(0,0,0,.38);min-height:36px}
+.kbtn{display:none!important}@media(hover:hover) and (pointer:fine){.kbtn{display:inline-block!important}}
+.tutn{margin-top:10px;width:100%;min-height:46px;border-radius:12px;border:2px solid #ffd27a;background:rgba(255,210,122,.12);color:#ffd27a;font-weight:700;font-size:14px;line-height:1.35;padding:6px 12px;text-align:left}
+.fcard{margin-top:12px;width:100%;border:2px solid rgba(255,255,255,.2);border-radius:16px;background:rgba(255,255,255,.07);color:#fff;text-align:left;padding:10px 14px 11px;display:grid;gap:5px}
+.fch{display:flex;align-items:baseline;gap:8px}.fch b{font-size:18px;flex:none}.fch small{color:var(--soft);font-size:13px;flex:1;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.fch i{flex:none;font-style:normal;font-weight:700;font-size:14px;color:#0b2b44;background:#fff;border-radius:999px;padding:4px 14px}
+.fcl{font-size:14px;line-height:1.45;color:#d5e3ee;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.fcard .budget{display:block;height:6px;margin:2px 0 0}.fct{display:flex;justify-content:space-between;gap:10px;font-size:13px;color:var(--soft);font-variant-numeric:tabular-nums}.fct .bad,.fc.bad b{color:#ff9a8f;font-weight:700}
+.tiles{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-top:10px}@media(min-width:640px){.tiles{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.tiles button{position:relative;min-height:52px;border-radius:13px;border:2px solid rgba(255,255,255,.12);background:rgba(0,0,0,.3);color:#fff;text-align:left;padding:5px 26px 6px 12px;display:grid;gap:0;align-content:center;line-height:1.25}
+.tiles button::after{content:'';position:absolute;right:13px;top:50%;width:7px;height:7px;border:solid var(--soft);border-width:0 2px 2px 0;transform:translateY(-70%) rotate(45deg)}.tiles button:disabled{opacity:.75}.tiles button:disabled::after{display:none}
+.tiles small{font-size:12px;color:var(--soft)}.tiles b{font-size:15px;overflow-wrap:anywhere}
+.links{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}.links button{flex:1 1 auto;min-height:44px;border-radius:12px;border:2px solid rgba(255,255,255,.2);background:none;color:#fff;font-weight:700;font-size:14px;padding:0 12px}
+.foot{margin:8px 0 0;display:flex;gap:10px;font-size:12px;line-height:1.45;color:var(--soft)}.foot .ver{flex:none}
+.cside{--n:4}.cside button{font-size:14px;min-height:46px}@media(max-width:560px){.cside small{display:none}}@media(max-width:350px){.cside button{font-size:12.5px;padding:2px}}
+.more summary{min-height:40px;display:flex;align-items:center;gap:7px;font-weight:700;font-size:14px;color:#ffd27a;cursor:pointer}.more summary::before{content:'▸'}.more[open] summary::before{content:'▾'}.more>.kv{margin:0 0 4px}
+.pg{position:fixed;inset:0;z-index:6;background:#0a2a41;display:flex;flex-direction:column;padding:0 max(14px,calc(50vw - 560px)) 0}
+.pgh{display:flex;align-items:center;gap:8px;padding:8px 0}.pgh h2{font-size:20px;font-weight:700;flex:1}.fw{display:flex;align-items:center;gap:5px;font:600 18px/1 var(--num)}.fw .coin{width:15px;height:15px}.fw .coin.au{margin-left:7px}.fw b{font-weight:600}
+.bk{flex:none;width:44px;height:44px;border:0;border-radius:12px;background:rgba(255,255,255,.1);color:#fff;display:grid;place-items:center;padding:0}.bk svg{width:24px;height:24px}
+.ftabs{--n:2;margin-bottom:8px}.ftabs button{min-height:44px;font-size:16px}
+.pgb{flex:1;min-height:0;display:flex;gap:22px}.pgc{flex:1;min-width:0;overflow-y:auto;overscroll-behavior:contain;padding:2px 2px 14px;scrollbar-width:thin;scrollbar-color:rgba(255,255,255,.25) transparent}
+@media(max-width:899px){.pgb[data-v=f] #colS,.pgb[data-v=s] #colF{display:none}}@media(min-width:900px){.ftabs{display:none}#colF{flex:0 0 44%}}
+.pgf{padding:9px 0 calc(12px + env(safe-area-inset-bottom,0px));border-top:1px solid rgba(255,255,255,.12)}.pgi{display:flex;justify-content:space-between;font-size:14px;font-variant-numeric:tabular-nums}.pgf .budget{margin:5px 0 9px}.pgf .cta{min-height:48px;background:#fff;color:#0b2b44;box-shadow:none;font-size:18px}
+@media(max-height:520px){.pgh{padding:4px 0}.pgf{display:grid;grid-template-columns:minmax(0,1fr) 150px;gap:0 14px;align-items:center;padding:6px 0 calc(6px + env(safe-area-inset-bottom,0px))}.pgf .budget{margin:5px 0 0;grid-column:1}.pgf .cta{grid-column:2;grid-row:1/3;min-height:44px}.hin{padding-top:58px}}
+@media(max-height:520px) and (min-width:640px){.ftabs{display:none}.pgb[data-v] #colF,.pgb[data-v] #colS{display:block;flex:1}}
+.prow{display:flex;gap:8px;align-items:center;margin:0 0 10px}.prow .pname{flex:1;margin:0}.prow .clr{float:none;flex:none}
+.sr{border-radius:14px;background:rgba(255,255,255,.06);border:2px solid transparent;display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center}.sr.op{border-color:rgba(255,255,255,.22)}
+.sh{border:0;background:none;color:#fff;text-align:left;display:flex;align-items:center;gap:10px;padding:6px 6px 6px 8px;min-height:58px;border-radius:12px;min-width:0}.sh>span:not(.cav){flex:1;min-width:0;display:grid;line-height:1.3}.sh b{font-size:16px}.sh small{font-size:13px;color:var(--soft)}.sh small i{font-style:normal}.sh .lk{color:#ffd27a}.sh .no{color:#ff9a8f}
+.sh u{flex:none;text-decoration:none;font:600 17px/1 var(--num);color:#9fe6b4}.pv.th{flex:none;width:88px;height:44px;border-radius:9px}.locked .pv.th{opacity:.45;filter:grayscale(.6)}.locked .cav{opacity:.5}
+.cav{flex:none;width:44px;height:44px;border-radius:50%;display:grid;place-items:center;font-size:20px;font-weight:800;color:#fff;background:var(--c);border:2px solid rgba(255,255,255,.35)}
+.qa{width:46px;height:46px;margin-right:6px;border-radius:12px;border:2px solid rgba(255,255,255,.3);background:none;color:#fff;font-size:22px;font-weight:700;line-height:1;padding:0}
+.sr>.ac,.sr>.capc{grid-column:1/-1;border:0;background:none;border-radius:0;padding:2px 10px 12px}.sr>.capc{grid-template-columns:minmax(0,1fr)}.sr>.capc>.cav,.sr>.capc>div>b:first-child{display:none}
+#optp,#helpp{z-index:8;padding:12px}.box.optb{max-width:600px;text-align:left;max-height:calc(100dvh - 24px);overflow-y:auto;overscroll-behavior:contain;padding:12px 14px 18px;gap:10px;align-content:start;border-radius:18px}.box.optb h2{font-family:inherit;font-weight:700;font-size:20px;line-height:1.2}.opth{display:flex;justify-content:space-between;align-items:center;gap:10px}
+.optb p{font-size:14px;line-height:1.55}.optb p.hint2,.optb .note{font-size:13px;margin-top:8px}.optb .hint2{color:var(--soft)}
+.hg{background:rgba(255,255,255,.06);border-radius:12px}.hg summary{min-height:48px;padding:0 14px;display:flex;align-items:center;justify-content:space-between;font-weight:700;cursor:pointer;list-style:none}.hg summary::-webkit-details-marker{display:none}.hg summary::after{content:'▸';color:#ffd27a}.hg[open] summary::after{content:'▾'}.hg .keys{margin:0;padding:0 14px 14px}
+.optb .credit{margin:4px 0 0}
+.mis{display:grid;gap:6px;margin-top:8px;grid-template-columns:repeat(2,minmax(0,1fr))}@media(min-width:760px){.mis{grid-template-columns:repeat(3,minmax(0,1fr))}.mis button{min-height:50px;padding:5px 12px}}@media(max-width:560px){.mis{grid-template-columns:repeat(7,minmax(0,1fr));gap:5px}.mis button span{display:none}.mis button{justify-content:center;padding:0!important;min-height:44px!important;border-radius:11px!important}}
 .mis button{display:flex;align-items:center;gap:12px;text-align:left;border:2px solid rgba(255,255,255,.14);background:rgba(0,0,0,.28);color:#fff;border-radius:14px;padding:8px 12px;min-height:56px}
 .mis button b{font:600 22px/1 var(--num);width:26px;text-align:center;color:#8ce6ff;flex:none}
 .mis button span{font-weight:700}.mis button small{display:block;font-weight:400;font-size:13px;color:var(--soft)}
 .mis button[aria-pressed=true]{border-color:#ffd27a;background:rgba(255,210,122,.1)}
 .mis button.done b{color:#9fe6b4}.mis button:disabled{opacity:.45}
-.brief{margin-top:12px;background:rgba(0,0,0,.3);border-radius:16px;padding:14px}
-.brief h3{margin:0;font-size:20px}.brief>p{margin:8px 0;color:#d5e3ee;line-height:1.55}.brief .kv{margin-top:8px}
+.brief{margin-top:8px;background:rgba(0,0,0,.3);border-radius:16px;padding:12px 14px 6px}
+.brief h3{margin:0;font-size:19px}.brief>p{margin:6px 0;font-size:15px;color:#d5e3ee;line-height:1.55}.brief .kv{margin-top:8px}
 .maps.sizes{--n:4}@media(max-width:560px){.maps.sizes{--n:2}}.maps{--n:3}.maps button{min-height:58px}.mh{font-size:15px;font-weight:700;margin:14px 0 8px}.mh small{font-weight:400;color:var(--soft);font-size:13px;margin-left:6px}@media(max-width:560px){#maps,#mapsR{--n:2}}
 .note{margin:10px 0 0;font-size:14px;color:#ffd27a}
 .budin{display:flex;gap:6px;align-items:stretch;flex-wrap:wrap}
 .budin button{min-height:44px;min-width:50px;padding:0 4px;border-radius:12px;border:2px solid rgba(255,255,255,.22);background:rgba(0,0,0,.25);color:#fff;font:600 15px var(--num)}
 .budin input{width:5.6em;min-height:44px;border-radius:12px;border:2px solid rgba(255,255,255,.35);background:rgba(0,0,0,.3);color:#fff;font:600 20px var(--num);text-align:center}
 .hint2{margin:6px 0 0;font-size:13px;color:var(--soft)}
-.modes button{min-height:56px;font-size:17px}@media(max-width:430px){.modes button{font-size:15px;padding:4px 1px;letter-spacing:-.01em}}@media(max-width:350px){.modes button{font-size:13.5px}.maps button{font-size:14px;padding:4px 1px}.seg3.tabs button{font-size:13px;padding:2px 0}}
+.modes button{min-height:50px;font-size:17px}@media(max-width:430px){.modes button{font-size:15px;padding:4px 1px;letter-spacing:-.01em}}@media(max-width:350px){.modes button{font-size:13.5px}.maps button{font-size:14px;padding:4px 1px}.seg3.tabs button{font-size:13px;padding:2px 0}}
 .pvp{margin-top:12px;background:rgba(255,255,255,.06);border-radius:16px;padding:14px;display:grid;gap:10px}
 .pvp p{margin:0;font-size:14px;color:#d5e3ee}
 .pvp .row{display:flex;gap:8px;flex-wrap:wrap}
+.rmh{display:flex;align-items:center;justify-content:space-between;gap:10px}.rmh .btn{min-height:44px;font-size:14px;padding:0 12px}#pvpRoom{display:grid;gap:8px}#pvpRoom .rules{margin:0}#pvpJoin{flex-wrap:nowrap}#pvpJoin input{flex:1;width:0}#code::placeholder{letter-spacing:0;font-size:14px;font-family:'Noto Sans SC',sans-serif}#pvpJoin .btn{flex:none;padding:0 14px}
 .pvp input{width:8em;min-height:48px;border-radius:12px;border:2px solid rgba(255,255,255,.3);background:rgba(0,0,0,.3);padding:0 12px;font:600 20px var(--num);letter-spacing:.2em;color:#fff}
 .btn{min-height:48px;border-radius:12px;border:2px solid rgba(255,255,255,.35);background:none;color:#fff;font-weight:700;padding:0 16px}
 .btn.solid{background:#fff;color:#0b2b44;border-color:#fff}
@@ -149,13 +182,13 @@ body.battle .hud{display:block}
 .rt{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:6px 16px;padding:6px 0}.rt label{display:flex;align-items:center;gap:7px;min-height:40px;font-size:14px;cursor:pointer}.rt input{width:22px;height:22px;min-height:0;accent-color:#ffd27a;margin:0}.rt span{font-size:14px;color:#d5e3ee}.rt .off{color:#ffd27a}.rules .btn{grid-column:1/-1;justify-self:start}
 .rno{color:#ff9a8f;font-size:13px;margin:0}.who{display:grid;gap:6px}
 .who .pl{display:flex;align-items:center;gap:10px;background:rgba(0,0,0,.25);border-radius:10px;padding:8px 10px;font-size:14px;min-height:52px}
-.who .pl.empty{opacity:.55}.who .pl>i{flex:none;width:12px;height:12px;border-radius:50%}
+.who .vac{font-size:13px;color:var(--soft);padding:2px 10px}.who .pl>i{flex:none;width:12px;height:12px;border-radius:50%}
 .who .pn{flex:1;min-width:0;display:grid}.who .pn b{font-weight:700}.who .pn small{color:var(--soft);font-size:13px}.who .pn small.bad{color:#ff8a7e}
 .who .pb{display:flex;align-items:center;gap:4px}.who .pb input{width:6em;min-height:40px;border-radius:10px;border:2px solid rgba(255,255,255,.3);background:rgba(0,0,0,.3);color:#fff;font:600 16px var(--num);text-align:center;letter-spacing:0;padding:0 4px}
 .who .pb small{color:var(--soft)}.who .pbv{font:600 15px var(--num)}
 .budget{height:8px;border-radius:4px;background:rgba(255,255,255,.12);overflow:hidden;margin:-2px 0 12px}
 .budget b{display:block;height:100%;background:#fff;border-radius:4px;transition:width .2s}
-.tabs{--n:7;margin-bottom:10px}@media(max-width:700px){.tabs{--n:4}}
+.seg3.tabs{grid-template-columns:repeat(auto-fit,minmax(74px,1fr));margin-bottom:10px}.seg3.tabs button{font-size:14px;padding:2px}
 .pres{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:6px;margin:0 0 8px}
 .pres button{min-height:60px;border-radius:12px;border:2px solid rgba(255,255,255,.14);background:rgba(0,0,0,.22);color:#fff;padding:4px;display:grid;gap:1px;align-content:center;line-height:1.15;min-width:0}
 .pres button[aria-pressed="true"]{border-color:#ffd27a;background:rgba(255,210,122,.14)}
@@ -165,7 +198,7 @@ body.battle .hud{display:block}
 .natf button{flex:none;min-height:40px;border-radius:999px;border:2px solid rgba(255,255,255,.18);background:rgba(0,0,0,.22);color:#fff;font-size:14px;padding:0 12px;white-space:nowrap}
 .natf button[aria-pressed="true"]{background:#fff;color:#0b2233;border-color:#fff}.natf button:disabled{opacity:.35}.natf small{opacity:.7;margin-left:3px;font-variant-numeric:tabular-nums}
 .natH{grid-column:1/-1;margin:6px 0 0;font-size:16px;display:flex;align-items:center;gap:8px}.natH i{width:10px;height:10px;border-radius:50%;background:var(--c)}.natH small{color:var(--soft);font-weight:500}
-.adds{display:grid;gap:10px;grid-template-columns:repeat(auto-fill,minmax(270px,1fr))}
+.adds{display:grid;gap:7px;grid-template-columns:minmax(0,1fr)}
 .rankb{display:inline-flex;align-items:center;gap:6px;margin-left:6px;padding:3px 10px 3px 6px;border-radius:999px;border:1px solid rgba(255,255,255,.25);background:rgba(0,0,0,.25);color:#fff;font-size:13px;font-weight:700;cursor:pointer;min-height:34px}
 .rankb span{display:grid;line-height:1.15;text-align:left}.rankb small{font-weight:500;color:var(--soft);font-size:11px;font-variant-numeric:tabular-nums}
 .rankb i,.xpb i,.capc i{display:block;height:4px;border-radius:2px;background:rgba(255,255,255,.15);overflow:hidden}.rankb i u,.xpb i u,.capc i u{display:block;height:100%;background:#ffd27a}
@@ -182,7 +215,7 @@ body.battle .hud{display:block}
 .capc b{font-size:16px}.capc small{color:var(--soft);font-size:12px}.capc p{margin:4px 0;font-size:13px;line-height:1.5}
 .capc ul{margin:2px 0 4px;padding-left:18px;font-size:13px;line-height:1.5}.capc .clv{font-size:13px;display:grid;gap:3px}.capc .lockt{color:#ffd27a}
 .cpk{display:flex;align-items:center;gap:8px;font-size:14px;width:100%;max-width:460px;min-width:0}.cpk select{flex:1;min-width:0;width:0;text-overflow:ellipsis;min-height:44px;border-radius:10px;border:2px solid rgba(255,255,255,.25);background:#13324a;color:#fff;font-size:14px;padding:0 8px}
-.cpk.camp{margin-top:10px}
+.cpk.camp{margin-top:8px}
 .lockt{color:#ffd27a;font-size:13px;margin:4px 0}
 .ac{display:grid;gap:6px;align-content:start;padding:10px;border-radius:16px;background:rgba(255,255,255,.06);border:2px solid rgba(255,255,255,.1)}
 .pv{width:100%;height:100px;border-radius:10px;background:#0e4c6e;display:block}
@@ -206,24 +239,23 @@ body.battle .hud{display:block}
 .fxb{min-height:40px;border-radius:10px;border:2px solid rgba(255,255,255,.2);background:none;color:#fff;font-size:14px;padding:0 12px}
 .rm{min-height:44px;border:0;border-radius:10px;background:none;color:var(--soft);font-size:22px}
 .empty{color:var(--soft);margin:0;font-size:14px}
-.go{position:sticky;bottom:0;padding:16px 0 calc(14px + env(safe-area-inset-bottom,0px));margin-top:14px;background:linear-gradient(rgba(5,25,41,0),rgba(5,25,41,.96) 45%)}
+.go{position:sticky;bottom:0;padding:14px 0 calc(14px + env(safe-area-inset-bottom,0px));background:linear-gradient(rgba(5,25,41,0),rgba(5,25,41,.96) 45%)}
 .cta{width:100%;min-height:56px;border:0;border-radius:16px;background:var(--red);color:#fff;font-size:20px;font-weight:700;letter-spacing:.08em;box-shadow:0 8px 20px rgba(255,77,61,.3)}
+.cta:disabled{font-size:17px;letter-spacing:.03em;opacity:1;background:#4b3f4b;color:#b9b3bd;box-shadow:none}
 .keys{margin:6px 0 0;padding:0;list-style:none;display:grid;gap:8px;color:var(--soft);font-size:14px}
 .keys b{color:#fff}
-.credit{font-size:13px;color:var(--soft);margin:16px 0 30px}.credit.ver{margin-top:-20px}
-.wallet{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-top:18px}
+.credit{font-size:13px;color:var(--soft)}
+.wallet{display:flex;align-items:center;gap:6px;flex-wrap:wrap;margin-top:12px}
 .coin{width:20px;height:20px;border-radius:50%;background:radial-gradient(circle at 35% 35%,#ffffff,#c9d2db 55%,#6f7b87);box-shadow:0 1px 3px rgba(0,0,0,.4)}
 .coin.au{background:radial-gradient(circle at 35% 35%,#fff3c4,#ffc94a 55%,#b97c10);margin-left:10px}
-.wallet b{font:600 32px/1 var(--num);color:#e3e9ef}
+.wallet b{font:600 24px/1 var(--num);color:#e3e9ef}
 .wallet b#gold{color:#ffd27a}
 .wallet .gbtn{font:inherit;font-size:13px;font-weight:700;padding:6px 12px;border-radius:999px;border:1px solid #b98a2a;background:rgba(255,201,74,.12);color:#ffd27a;cursor:pointer;margin-left:4px}
 .add.buy.gd{border-color:#b98a2a;color:#ffd27a}
 i.cw{font-style:normal;color:#ffd27a;font-weight:700}
 #diffs{--n:6}#diffs button{grid-column:span 2}#diffs button:nth-child(n+4){grid-column:span 3}
 .goldb p{line-height:1.6;margin:8px 0}
-.wallet span{font-weight:700}
-.wallet small{flex-basis:100%;font-size:13px;color:var(--soft)}
-.ac.locked .pv{opacity:.45;filter:grayscale(.6)}
+.wallet>span:not(.coin){font-size:14px;color:#d5e3ee}
 .buy{border-color:#ffd27a;color:#ffd27a}
 .ok{margin:0;font-size:14px;color:#9fe6b4;font-weight:700}
 .up{color:#ffd27a}
@@ -231,7 +263,6 @@ i.cw{font-style:normal;color:#ffd27a;font-weight:700}
 .upg button{min-height:52px;border-radius:12px;border:2px solid rgba(255,210,122,.4);background:rgba(255,210,122,.07);color:#fff;padding:4px 2px;line-height:1.25;display:grid;gap:1px;align-content:center}
 .upg b{font-size:14px}.upg i{font-style:normal;color:#ffd27a;letter-spacing:2px;font-size:11px}
 .upg small{font-size:12px;color:var(--soft)}
-.fr{grid-template-columns:28px minmax(0,1fr) 44px}.fr.fold{grid-template-columns:28px minmax(0,1fr) auto 44px}
 .fx{grid-column:2/-1;display:grid;grid-template-columns:minmax(0,1fr);gap:6px;padding:0 6px 6px 0;justify-items:start}
 .fx .seg{flex-wrap:wrap}
 .wg{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
@@ -250,56 +281,25 @@ i.cw{font-style:normal;color:#ffd27a;font-weight:700}
  .tabs{gap:2px}
 }
 </style>
-<section id="hangar" aria-label="编组舰队">
+<section id="hangar" aria-label="主界面">
   <div class="hin">
     <button class="gear" id="setBtn" aria-label="设置"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M19.14 12.94c.04-.3.06-.61.06-.94s-.02-.64-.07-.94l2.03-1.58a.49.49 0 0 0 .12-.61l-1.92-3.32a.49.49 0 0 0-.59-.22l-2.39.96a7 7 0 0 0-1.62-.94l-.36-2.54a.48.48 0 0 0-.48-.41h-3.84a.47.47 0 0 0-.47.41l-.36 2.54c-.59.24-1.13.57-1.62.94l-2.39-.96a.48.48 0 0 0-.59.22L2.74 8.87a.47.47 0 0 0 .12.61l2.03 1.58c-.05.3-.09.63-.09.94s.02.64.07.94l-2.03 1.58a.49.49 0 0 0-.12.61l1.92 3.32c.12.22.37.29.59.22l2.39-.96c.5.38 1.03.7 1.62.94l.36 2.54c.05.24.24.41.48.41h3.84c.24 0 .44-.17.47-.41l.36-2.54c.59-.24 1.13-.56 1.62-.94l2.39.96c.22.08.47 0 .59-.22l1.92-3.32a.48.48 0 0 0-.12-.61zM12 15.6A3.6 3.6 0 1 1 12 8.4a3.6 3.6 0 0 1 0 7.2z"/></svg></button>
-    <header>
-      <h1>海战世界</h1>
-      <p>二战与冷战名舰即时战略海战。编组舰队，按隐蔽性互相侦测，用雷达、水听、舰载机找出藏在迷雾里的敌人；打赢战斗赚银币，解锁更多战舰、升级和导弹。</p>
-    </header>
-    <div class="wallet"><span class="coin" aria-hidden="true"></span><b id="coins">0</b><span>银币</span><span class="coin au" aria-hidden="true"></span><b id="gold">0</b><span>黄金</span><button id="goldBtn" class="gbtn">获取黄金</button><button id="rankBtn" class="rankb" aria-label="军衔与经验"></button><small id="sync">正在读取存档…</small></div>
+    <button id="rankBtn" class="rankb" aria-label="军衔与经验"></button>
+    <header><h1>海战世界</h1></header>
+    <div class="wallet"><span class="coin" aria-hidden="true"></span><b id="coins">0</b><span>银币</span><span class="coin au" aria-hidden="true"></span><b id="gold">0</b><span>黄金</span><button id="goldBtn" class="gbtn">获取黄金</button></div>
     <div class="seg3 modes" id="modes" role="group" aria-label="模式">
       <button data-mode="ai" aria-pressed="true">人机对战</button>
       <button data-mode="camp" aria-pressed="false">剧情模式</button>
       <button data-mode="sb" aria-pressed="false">沙盒模式</button>
       <button data-mode="pvp" aria-pressed="false">联机对战</button>
     </div>
-    <div class="tutrow"><button class="btn" id="tutBtn">新手教程</button><small id="tutNote">第一次玩？跟着教程熟悉操作，首次完成奖励 300 银币。</small><button class="btn kbtn" id="keyBtn">自定义快捷键</button></div>
+    <button class="tutn" id="tutNote">第一次玩？先玩新手教程，首次完成奖励 300 银币。</button>
     <div id="campBox" hidden>
       <h2>剧情战役 <small id="campProg"></small></h2>
-      <div class="seg3 maps sizes" id="campSide" role="group" aria-label="战役阵营"><button data-cs="us" aria-pressed="true">美国海军<small>太平洋</small></button><button data-cs="jp" aria-pressed="false">日本海军<small>太平洋</small></button><button data-cs="uk" aria-pressed="false">皇家海军<small>大西洋、地中海</small></button><button data-cs="ax" aria-pressed="false">德意海军<small>大西洋、地中海</small></button></div>
-      <div class="mis" id="misList"></div>
+      <div class="seg3 cside" id="campSide" role="group" aria-label="战役阵营"><button data-cs="us" aria-pressed="true">美国海军<small>太平洋</small></button><button data-cs="jp" aria-pressed="false">日本海军<small>太平洋</small></button><button data-cs="uk" aria-pressed="false">皇家海军<small>大西洋、地中海</small></button><button data-cs="ax" aria-pressed="false">德意海军<small>大西洋、地中海</small></button></div>
+      <div class="mis" id="misList" role="group" aria-label="关卡"></div>
       <div class="brief" id="brief"></div>
       <label class="cpk camp">带队舰长<select id="campCap" aria-label="带队舰长"></select></label>
-      <p class="hint2">舰长指挥「我方」名单里的第一艘舰，作战后获得经验、提升等级。</p>
-    </div>
-    <p class="note" id="sbNote" hidden>沙盒模式：全部战舰和导弹免费使用，升级可以随意调整。沙盒的舰队和升级单独保存，不影响正式进度；沙盒战斗不发银币。</p>
-    <div id="aiBox">
-      <h2>难度</h2>
-      <div class="seg3" id="diffs" role="group" aria-label="难度"></div>
-    </div>
-    <div id="sbBox" hidden>
-      <h2>沙盒预算</h2>
-      <div class="budin" role="group" aria-label="沙盒预算"><button data-sbd="-1000">−1000</button><button data-sbd="-100">−100</button><input id="sbIn" type="number" inputmode="numeric" min="500" max="30000" step="100" aria-label="沙盒预算点数"><button data-sbd="100">＋100</button><button data-sbd="1000">＋1000</button></div>
-      <p class="hint2">可设为 500–30000 点。双方各最多 40 艘。普通难度下敌舰数量与你相同；简单更少，困难、极难、不可能依次更多。敌方达到 40 艘后，多出的点数用来换更强的战舰和升级。</p>
-    </div>
-    <div id="mapBox">
-      <h2>胜利条件</h2>
-      <div class="seg3" id="capMs" style="--n:2" role="group" aria-label="胜利条件"><button data-cm="0" aria-pressed="true">歼灭战<small>击沉全部敌舰</small></button><button data-cm="1" aria-pressed="false">占领据点<small>占点得分，先到目标积分获胜</small></button></div>
-      <h2>海图 <small id="mapNote"></small></h2>
-      <div class="seg3 maps" id="maps" role="group" aria-label="海图"></div>
-      <h3 class="mh">历史海域 <small>按真实海岸线绘制</small></h3>
-      <div class="seg3 maps" id="mapsR" role="group" aria-label="历史海域"></div>
-      <div id="szBox" hidden><h2>地图大小</h2>
-      <div class="seg3 maps sizes" id="sizes" role="group" aria-label="地图大小"></div>
-      <p class="hint2">地图越大，接敌越慢；可以用右上角的倍速按钮加速到 4×。</p></div>
-      <h2>时间与天气</h2>
-      <div class="seg3 maps two" id="envT" role="group" aria-label="时间"></div>
-      <div class="seg3 maps" id="envW" role="group" aria-label="天气"></div>
-      <p class="hint2">选「随机」时，天气会在战斗中变化。夜间和大雾缩短侦察距离，暴风雨中舰载机无法起飞。</p>
-      <h2>水雷区</h2>
-      <div class="seg3" id="mfs" role="group" aria-label="水雷区"></div>
-      <p class="hint2">预设的水雷对双方都有危险，靠近后才能发现。水听、飞机能提早发现，驱逐舰可以扫雷。</p>
     </div>
     <div id="pvpBox" class="pvp" hidden>
       <p id="pvpMsg">正在连接联机服务…</p>
@@ -309,68 +309,108 @@ i.cw{font-style:normal;color:#ffd27a;font-weight:700}
         <button class="btn" id="jnRoom">加入</button>
       </div>
       <div id="pvpRoom" hidden>
-        <p>房间号 <span class="code" id="roomCode">----</span></p>
+        <div class="rmh"><p>房间号 <span class="code" id="roomCode">----</span></p><button class="btn" id="lvRoom">离开房间</button></div>
         <div class="who" id="who"></div>
         <details class="rules" id="ruleBox"><summary>房间规则 <small id="ruleN"></small></summary><div id="rules"></div></details>
-        <div class="row"><button class="btn" id="lvRoom">离开房间</button></div>
       </div>
       <div class="row"><claude-share></claude-share></div>
+      <details class="more"><summary>联机说明</summary>
       <p>最多 4 人。先用分享按钮，以好友的 Claude 账号邀请对方（通过公开链接打开的访客连不上房间）。然后大家同时打开本页，一人创建房间，把房间号发给其他人加入。联机对战可以使用全部舰船和导弹，升级可直接用到 3 级（仍占用点数）；房主可以分别设置每个人的预算，也可以在「房间规则」里规定手动或自动发射鱼雷、允许使用的舰船等。3–4 人时使用大型地图，各自从一个角出发，混战到只剩一方。联机对战不发银币。对战由房主的设备计算，房主请保持本页在前台。</p>
+      </details>
     </div>
-    <div id="fleetEd">
-    <h2>编组舰队 <small id="bud">预算 0 / 3000</small></h2>
-    <div class="budget"><b id="budb"></b></div>
-    <div class="seg3 tabs" id="tabs" role="group" aria-label="舰种"></div>
-    <div class="natf" id="natf" role="group" aria-label="按国家筛选"></div>
-    <div class="adds" id="adds"></div>
-    <h2>我的舰队 <small id="cnt">0 / 16 艘</small><button id="clrF" class="clr" hidden>清空</button></h2>
-    <div class="pres" id="presets" role="group" aria-label="编队方案"></div>
-    <label class="pname">名称<input id="pname" maxlength="12" autocomplete="off" aria-label="当前编队方案的名称"></label>
-    <div class="fl" id="fl"></div>
-    </div>
+    <button class="fcard" id="fleetBtn"><span class="fch"><b>我的舰队</b><small id="fcN"></small><i>编辑</i></span><span class="fcl" id="fcL"></span><span class="budget"><b id="fcB"></b></span><span class="fct"><span id="fcT"></span><span id="fcE" class="bad"></span></span></button>
+    <div class="tiles" id="tiles" role="group" aria-label="战斗设置"></div>
+    <p class="hint2" id="tileNote" hidden></p>
+    <div class="links"><button id="tutBtn">新手教程</button><button id="helpBtn">游戏说明</button><button class="kbtn" id="keyBtn">自定义快捷键</button></div>
+    <p class="foot"><span class="ver" data-noi></span><span id="sync">正在读取存档…</span></p>
     <div class="go"><button id="start" class="cta">出击</button></div>
-    <ul class="keys">
+  </div>
+</section>
+<section id="fleetp" class="pg" hidden role="dialog" aria-labelledby="fleetH">
+  <div class="pgh"><button class="bk" id="fleetX" aria-label="返回主界面"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" d="M15 5l-7 7 7 7"/></svg></button><h2 id="fleetH">我的舰队</h2><span class="fw" id="fleetW"></span></div>
+  <div class="seg3 ftabs" id="ftabs" role="group" aria-label="我的舰队"><button data-ft="f" aria-pressed="true">当前编队</button><button data-ft="s" aria-pressed="false">船坞</button></div>
+  <div class="pgb" id="pgb" data-v="f">
+    <div class="pgc" id="colF">
+      <div class="pres" id="presets" role="group" aria-label="编队方案"></div>
+      <div class="prow"><label class="pname">名称<input id="pname" maxlength="12" autocomplete="off" aria-label="当前编队方案的名称"></label><button id="clrF" class="clr" hidden>清空</button></div>
+      <div class="fl" id="fl"></div>
+    </div>
+    <div class="pgc" id="colS">
+      <div class="seg3 tabs" id="tabs" role="group" aria-label="舰种"></div>
+      <div class="natf" id="natf" role="group" aria-label="按国家筛选"></div>
+      <div class="adds" id="adds"></div>
+    </div>
+  </div>
+  <div class="pgf"><div class="pgi"><span id="cnt"></span><span id="bud"></span></div><div class="budget"><b id="budb"></b></div><button id="fleetOk" class="cta">完成</button></div>
+</section>
+<section id="optp" class="dim" hidden role="dialog" aria-labelledby="optH">
+  <div class="box optb">
+    <div class="opth"><h2 id="optH"></h2><button id="optX" class="bk" aria-label="关闭"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" d="M6 6l12 12M18 6L6 18"/></svg></button></div>
+    <div id="aiBox" data-op="diff"><div class="seg3" id="diffs" role="group" aria-label="难度"></div></div>
+    <div id="sbBox" data-op="bud"><div class="budin" role="group" aria-label="沙盒预算"><button data-sbd="-1000">−1000</button><button data-sbd="-100">−100</button><input id="sbIn" type="number" inputmode="numeric" min="500" max="30000" step="100" aria-label="沙盒预算点数"><button data-sbd="100">＋100</button><button data-sbd="1000">＋1000</button></div><p class="hint2">可设为 500–30000 点。双方各最多 40 艘。普通难度下敌舰数量与你相同；简单更少，困难、极难、不可能依次更多。敌方达到 40 艘后，多出的点数用来换更强的战舰和升级。</p><p class="note">沙盒模式：全部战舰和导弹免费使用，升级可以随意调整。沙盒的舰队和升级单独保存，不影响正式进度；沙盒战斗不发银币。</p></div>
+    <div id="mapBox">
+      <div data-op="cap"><div class="seg3" id="capMs" style="--n:2" role="group" aria-label="胜利条件"><button data-cm="0" aria-pressed="true">歼灭战<small>击沉全部敌舰</small></button><button data-cm="1" aria-pressed="false">占领据点<small>占点得分，先到目标积分获胜</small></button></div></div>
+      <div data-op="map"><p class="hint2" id="mapNote"></p><div class="seg3 maps" id="maps" role="group" aria-label="海图"></div><h3 class="mh">历史海域 <small>按真实海岸线绘制</small></h3><div class="seg3 maps" id="mapsR" role="group" aria-label="历史海域"></div></div>
+      <div data-op="size"><div class="seg3 maps sizes" id="sizes" role="group" aria-label="地图大小"></div><p class="hint2">地图越大，接敌越慢；可以用右上角的倍速按钮加速到 4×。</p></div>
+      <div data-op="envt"><div class="seg3 maps two" id="envT" role="group" aria-label="时间"></div></div>
+      <div data-op="envw"><div class="seg3 maps" id="envW" role="group" aria-label="天气"></div><p class="hint2">选「随机」时，天气会在战斗中变化。夜间和大雾缩短侦察距离，暴风雨中舰载机无法起飞。</p></div>
+      <div data-op="mf"><div class="seg3" id="mfs" role="group" aria-label="水雷区"></div><p class="hint2">预设的水雷对双方都有危险，靠近后才能发现。水听、飞机能提早发现，驱逐舰可以扫雷。</p></div>
+    </div>
+  </div>
+</section>
+<section id="helpp" class="dim" hidden role="dialog" aria-labelledby="helpH">
+  <div class="box optb">
+    <div class="opth"><h2 id="helpH">游戏说明</h2><button id="helpX" class="bk" aria-label="关闭"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" d="M6 6l12 12M18 6L6 18"/></svg></button></div>
+    <p>二战与冷战名舰即时战略海战。编组舰队，按隐蔽性互相侦测，用雷达、水听、舰载机找出藏在迷雾里的敌人；打赢战斗赚银币，解锁更多战舰、升级和导弹。</p>
+    <details class="hg"><summary>入门与操作</summary><ul class="keys">
       <li><b>侦测</b>：敌舰在你任何单位进入它的「隐蔽距离」后才会出现。驱逐舰最隐蔽，战列舰远远就会被看到；主炮开火后隐蔽距离会暂时扩大。</li>
       <li><b>选中与命令</b>：点战舰、飞机或下方卡片；「全选」「同类」批量选择；地图上长按再拖动可框选。选中后点海面移动，点敌人集火，射程内已发现的敌人会自动开火。</li>
-      <li><b>剧情模式</b>：四条战线共 38 关：美国海军、日本海军（太平洋），皇家海军、德意海军（大西洋和地中海），按时间顺序重现珊瑚海、中途岛、莱特湾、丹麦海峡、北角等著名海战。除了全歼敌舰，还有坚守、突围、护送运输船等目标。每过一关解锁一艘本方战舰（正式模式里也能用），并逐步开放鱼雷、雷达、烟幕、强化和导弹。没有的舰艇会用同级或相近的舰艇代表。</li>
+      <li><b>操作</b>：屏幕下方第一行是舰艇卡片，第二行是选中单位的武器系统（主炮弹种、鱼雷、导弹、雷达、烟幕、下潜、编队等，点一下即可使用）；选中航母时第二行显示它的各个中队。单指拖动平移，双指缩放，点小地图跳转，点左上角状态栏定位。电脑：左键拖框，滚轮缩放，方向键或 WASD 平移；Q 全选、T 同类、R 雷达、C 烟幕、Z 潜航、V 弹种、G 手动鱼雷、M 手动导弹、X 停船、1–9 选中编队、P 损管、K 布雷、J 扫雷、H 航点、N 下一艘、Y 选舰载机、＋／－ 缩放、B 游戏速度、空格暂停，这些按键都能在设置里改。</li>
+      <li><b>多段移动</b>：选中战舰后按住 Shift（可在设置里换键），依次左键点击海面，战舰按点击顺序航行，地图上用数字标出顺序，最多排 20 个航点。按住 Shift 点敌舰，会在走完前面的航点后再去攻击。手机上点武器栏的「航点」（电脑快捷键 H）代替 Shift，再点一次关闭。不按 Shift 直接点海面，或点「停船」，会取消整条航线。</li>
+      <li><b>编队编号</b>：战舰一开始没有编号。选中几艘战舰后点武器栏的「编队」，再点数字，这些战舰就会显示对应的编号；以后点屏幕下方的数字就能一下选中它们，连点两次镜头跳过去。电脑上按住 Ctrl 再按 1–9 编队，按 1–9 选中。飞机中队也能编队，一个单位可以属于几个编队。</li>
       <li><b>高级设置</b>：右上角齿轮里可以切换语言，开启手动发射鱼雷、手动发射导弹、手动操控舰载机，并自定义全部键盘快捷键。电脑上点「自定义快捷键」，或在战斗中按暂停后点「设置与快捷键」，也能直接打开。</li>
-      <li><b>海图</b>：共 20 张。通用海图 8 张：热带群岛岛屿多、适合伏击；珊瑚环礁的潟湖缺口适合埋伏；海峡是两岸大陆夹出的水道；峡湾中央横着山地，只有几条窄水道能穿过（3–4 人时变成十字形山地）；沙漠海湾的两道半岛之间是宽阔的中央水道；北极冰海散布冰岛和浮冰；开阔大洋几乎没有掩护；火山列岛中央的火山岛挡住直线航路。历史海域 12 张：铁底湾、苏里高海峡、塞班岛、特鲁克环礁、中途岛环礁、冲绳岛、对马海峡、丹麦海峡、多佛尔海峡、直布罗陀海峡、西西里海峡、马塔潘角，按真实海岸线绘制，其中几张旋转过方向，让双方都从开阔水面出发；剧情模式里对应的海战也在这些海图上进行。舰艇会自动绕开陆地寻路。</li>
-      <li><b>沙盒模式</b>：所有战舰和导弹免费使用，升级可直接用到 3 级（仍占用点数），预算可以自定义为 500–30000 点。双方各最多 40 艘，商店里可以一次加入 5 艘或 10 艘；舰队超过 16 艘时，点「调整」展开单艘的设置。地图大小可选小型、标准、大型、超大型。普通难度下敌舰数量与你相同、总点数相当；简单约为 0.75 倍，困难 1.25 倍，极难 1.5 倍，不可能 2 倍。你带冷战舰船时，敌方也会出动冷战舰船。沙盒舰队单独保存，打完不发银币。</li>
+    </ul></details>
+    <details class="hg"><summary>模式与规则</summary><ul class="keys">
+      <li><b>剧情模式</b>：四条战线共 38 关：美国海军、日本海军（太平洋），皇家海军、德意海军（大西洋和地中海），按时间顺序重现珊瑚海、中途岛、莱特湾、丹麦海峡、北角等著名海战。除了全歼敌舰，还有坚守、突围、护送运输船等目标。每过一关解锁一艘本方战舰（正式模式里也能用），并逐步开放鱼雷、雷达、烟幕、强化和导弹。没有的舰艇会用同级或相近的舰艇代表。</li>
+      <li><b>沙盒模式</b>：所有战舰和导弹免费使用，升级可直接用到 3 级（仍占用点数），预算可以自定义为 500–30000 点。双方各最多 40 艘，船坞里可以一次加入 5 艘或 10 艘；点「调整」展开单艘的设置。地图大小可选小型、标准、大型、超大型。普通难度下敌舰数量与你相同、总点数相当；简单约为 0.75 倍，困难 1.25 倍，极难 1.5 倍，不可能 2 倍。你带冷战舰船时，敌方也会出动冷战舰船。沙盒舰队单独保存，打完不发银币。</li>
       <li><b>联机对战</b>：2–4 人，使用全部舰船和导弹，由房主选择海图、胜利条件、时间与天气、水雷区，并分别设置每个人的预算。3–4 人时使用大型地图、从四个角出发，混战到只剩一方；先被全歼的房主会进入观战。两岸夹海的海图只用于 2 人对战。联机对战不发银币。</li>
       <li><b>房间规则</b>：房主可以在房间里打开「房间规则」，统一规定鱼雷和反舰导弹是手动还是自动发射、舰载机和损管由谁操作，限定舰船时代，设置每人最多舰船、地图大小和战斗节奏，以及是否允许潜艇、航母、布雷、加装导弹、舰长、升级和加速。其他玩家能看到全部规则；不符合规则的舰船会标红，换掉以后才能开始。规则会保存在房主的设备上，下次建房自动沿用。</li>
-      <li><b>编队编号</b>：战舰一开始没有编号。选中几艘战舰后点武器栏的「编队」，再点数字，这些战舰就会显示对应的编号；以后点屏幕下方的数字就能一下选中它们，连点两次镜头跳过去。电脑上按住 Ctrl 再按 1–9 编队，按 1–9 选中。飞机中队也能编队，一个单位可以属于几个编队。</li>
-      <li><b>银币与解锁</b>：每场战斗结束按击沉敌舰的价值、胜负和难度发银币，中途放弃没有奖励。每个舰种有一艘免费战舰，其余要用银币解锁。</li>
-      <li><b>冷战舰船与黄金</b>：共 51 艘，美、苏、英、法、德、意、日、中八国都有，包括阿利·伯克、提康德罗加、基洛夫、肯达级、谢菲尔德、让·巴尔（1955）、福莱斯特、尼米兹、基洛级、鹦鹉螺等。数值明显高于二战舰船，多数自带反舰导弹或防空导弹（不能再另装导弹），核潜艇可以一直潜航，冷战航母使用更快、更耐打的喷气式飞机。正式模式中需要用黄金解锁；目前无法充值黄金，沙盒和联机对战可以免费使用。</li>
-      <li><b>旗舰</b>：24 艘冷战后期和现代战舰，八个国家都有（例如朱姆沃尔特、杰拉尔德·R·福特、福建、昆明、摩耶、苍龙级、勇敢（45 型）、夏尔·戴高乐、纳希莫夫海军上将），每次作战只能带一艘。晋升到对应军衔后解锁，沙盒和联机对战可以直接使用。</li>
-      <li><b>军衔</b>：人机对战、剧情任务和新手教程会获得经验，从海军学员一路晋升到海军五星上将（美国海军军衔）。每次晋升奖励银币，并解锁新的舰长和旗舰。沙盒和联机对战不计经验。</li>
-      <li><b>舰长</b>：山本五十六、尼米兹、东乡平八郎、邓世昌等 29 位历史人物，来自八个国家，各有两项专长（例如航空、鱼雷、主炮、损管、潜航、操舵）。在「我的舰队」里给舰艇指派舰长（每名舰长每场只能指挥一艘），剧情任务可以选带队舰长。参加人机对战或剧情任务后舰长获得经验，最高 10 级，等级越高加成越大。沙盒和联机对战可以使用全部舰长，按 10 级计算。</li>
-      <li><b>编队方案</b>：「我的舰队」上方有 5 个编队方案，点一下就能切换，每套舰队、升级、导弹和舰长分别保存。人机对战与剧情、沙盒、联机对战各有自己的 5 套。可以在「名称」里给当前方案改名。切换后超出预算或还没解锁的舰艇会被移除。</li>
-      <li><b>按国家分组</b>：商店按国家（美国、日本、英国、德国、苏联/俄罗斯、中国、法国、意大利）分组显示，也可以点上方的国家按钮只看一个国家。舰长也按国家分组。</li>
-      <li><b>后备舰载机</b>：每艘航母带有后备飞机。中队在甲板上整备时会自动补满，整队被击落后也能用后备飞机重建，后备用完就不能再补充。</li>
+      <li><b>占领据点</b>：在「胜利条件」里选择，人机对战、沙盒和联机都能用。标准地图通常有 A、B、C 三个据点，大地图和多人联机有四到五个。战舰开进圈内约 25 秒就能占领，多艘一起更快；双方都在圈内时占领暂停，也不得分。每个据点每秒得 1 分，击沉敌舰也得分，先到目标积分的一方获胜；击沉全部敌舰同样获胜。潜航中的潜艇和飞机不能占点。点左上角的字母，镜头会跳到该据点。</li>
       <li><b>难度</b>：简单、普通、困难之上新增「极难」和「不可能」。这两档的敌方预算更高，会出动冷战舰船，敌舰自带 2 级或 3 级升级，命中更准、伤害更高，银币奖励也更多（×2、×3）。</li>
+      <li><b>详细战报</b>：战斗结束后会选出最佳战舰。点「查看详细战报」，可以看双方每艘船的伤害、命中率、侦察和击沉，再点一艘船，能看到每种武器的命中情况、承受的伤害和沉没时间。</li>
+    </ul></details>
+    <details class="hg"><summary>舰队与成长</summary><ul class="keys">
+      <li><b>编队方案</b>：「我的舰队」上方有 5 个编队方案，点一下就能切换，每套舰队、升级、导弹和舰长分别保存。人机对战与剧情、沙盒、联机对战各有自己的 5 套。可以在「名称」里给当前方案改名。切换后超出预算或还没解锁的舰艇会被移除。</li>
+      <li><b>按国家分组</b>：船坞按国家（美国、日本、英国、德国、苏联/俄罗斯、中国、法国、意大利）分组显示，也可以点上方的国家按钮只看一个国家。舰长也按国家分组。</li>
+      <li><b>银币与解锁</b>：每场战斗结束按击沉敌舰的价值、胜负和难度发银币，中途放弃没有奖励。每个舰种有一艘免费战舰，其余要用银币解锁。</li>
       <li><b>升级</b>：已拥有的战舰可以用银币解锁三项升级，每项最多 3 级：火力（每级装填 −5%、伤害 +5%）、装甲（血量 +6%）、机动（航速 +3%、隐蔽距离 −4%）。出战时在「我的舰队」里逐艘开启，每级占用该舰约 5% 的舰队点数（最少 10 点）。</li>
-      <li><b>导弹</b>：在「导弹」页用银币解锁，再在「我的舰队」里给能装的舰艇装上（会占用舰队点数）。反舰导弹飞得慢、会追踪已发现的目标，敌方防空炮和防空导弹都能把它打下来；防空导弹自动拦截来袭导弹和敌机。</li>
-      <li><b>反潜直升机</b>：多数冷战和现代的导弹驱逐舰、巡洋舰和航母带有 1–3 架，卡片上会写明，不占中队位。发现敌方潜艇后，25 km 内的直升机会自动起飞，投下能追踪潜艇的鱼雷。也可以选中母舰，在下方第二行点直升机卡片，再点海面派它去搜索：悬停时吊放声呐能发现 4 km 内的潜艇，飞行中只有 2 km。直升机航程短、怕防空火力，被击落后没有后备；暴风雨中不能起飞。</li>
-      <li><b>雷达 / 水听</b>：雷达能找出范围内的敌舰、飞机，也能更早发现导弹；水听和潜艇的听音器能找出敌舰和潜艇，也能更早发现鱼雷。哪些战舰带有它们，看战舰卡片的「特性」。雷达开机会被对方截获大致方位。</li>
+      <li><b>舰长</b>：山本五十六、尼米兹、东乡平八郎、邓世昌等 29 位历史人物，来自八个国家，各有两项专长（例如航空、鱼雷、主炮、损管、潜航、操舵）。在「我的舰队」里给舰艇指派舰长（每名舰长每场只能指挥一艘），剧情任务可以选带队舰长，由他指挥「我方」名单里的第一艘舰。参加人机对战或剧情任务后舰长获得经验，最高 10 级，等级越高加成越大。沙盒和联机对战可以使用全部舰长，按 10 级计算。</li>
+      <li><b>军衔</b>：人机对战、剧情任务和新手教程会获得经验，从海军学员一路晋升到海军五星上将（美国海军军衔）。每次晋升奖励银币，并解锁新的舰长和旗舰。沙盒和联机对战不计经验。</li>
+      <li><b>旗舰</b>：24 艘冷战后期和现代战舰，八个国家都有（例如朱姆沃尔特、杰拉尔德·R·福特、福建、昆明、摩耶、苍龙级、勇敢（45 型）、夏尔·戴高乐、纳希莫夫海军上将），每次作战只能带一艘。晋升到对应军衔后解锁，沙盒和联机对战可以直接使用。</li>
+      <li><b>冷战舰船与黄金</b>：共 51 艘，美、苏、英、法、德、意、日、中八国都有，包括阿利·伯克、提康德罗加、基洛夫、肯达级、谢菲尔德、让·巴尔（1955）、福莱斯特、尼米兹、基洛级、鹦鹉螺等。数值明显高于二战舰船，多数自带反舰导弹或防空导弹（不能再另装导弹），核潜艇可以一直潜航，冷战航母使用更快、更耐打的喷气式飞机。正式模式中需要用黄金解锁；目前无法充值黄金，沙盒和联机对战可以免费使用。</li>
+      <li><b>国家特色</b>：部分战舰带有本国特色，写在战舰卡片上。例如意大利的 SAP 半穿甲弹、法国的引擎增压、德国的高效穿甲弹和强化副炮、日本航母的大编队、美国航母的精锐攻击队、英国的强化维修和高爆弹、苏联的高初速火炮。</li>
+    </ul></details>
+    <details class="hg"><summary>武器与舰载机</summary><ul class="keys">
       <li><b>弹种</b>：「自动」对驱逐舰、潜艇用高爆，对大船用穿甲。穿甲弹可能打出核心区、过穿或跳弹；高爆弹会引起火灾；意大利战舰用半穿甲弹代替高爆弹。</li>
+      <li><b>导弹</b>：在「导弹」页用银币解锁，再在「我的舰队」里给能装的舰艇装上（会占用舰队点数）。反舰导弹飞得慢、会追踪已发现的目标，敌方防空炮和防空导弹都能把它打下来；防空导弹自动拦截来袭导弹和敌机。</li>
+      <li><b>雷达 / 水听</b>：雷达能找出范围内的敌舰、飞机，也能更早发现导弹；水听和潜艇的听音器能找出敌舰和潜艇，也能更早发现鱼雷。哪些战舰带有它们，看战舰卡片的「特性」。雷达开机会被对方截获大致方位。</li>
       <li><b>发现鱼雷和导弹</b>：敌方刚发射时你看不到它们，要等它们接近到一定距离才会显示。每艘战舰的发现距离不同，写在战舰卡片的「发现来袭」里；只选中一艘舰时，青色虚线圈就是它发现鱼雷的距离。射程越远的鱼雷越容易被发现。开启水听或听音器会大幅拉远发现鱼雷的距离，开启雷达会拉远发现导弹的距离，飞机也能帮忙发现。防空炮和防空导弹只能打已经发现的导弹。你的鱼雷和导弹对敌方也是这样。</li>
       <li><b>鱼雷伤害</b>：同一枚鱼雷打战列舰的伤害是基础值的 1.5 倍，打航母是 1.3 倍，打驱逐舰和潜艇是 0.75 倍，再按目标的「鱼雷防护」减少（最多减 40%）。舰船卡片上写的都是每发的实际伤害。</li>
       <li><b>规避鱼雷</b>：战舰发现驶来的鱼雷后会自动转向躲避，但发现得晚就来不及。靠近驱逐舰和潜艇时记得开水听。</li>
-      <li><b>国家特色</b>：部分战舰带有本国特色，写在战舰卡片上。例如意大利的 SAP 半穿甲弹、法国的引擎增压、德国的高效穿甲弹和强化副炮、日本航母的大编队、美国航母的精锐攻击队、英国的强化维修和高爆弹、苏联的高初速火炮。</li>
-      <li><b>引擎增压</b>：选中法国战舰（和意大利的西北风）后，点武器栏里的「增压」短时间加速，默认快捷键 E。</li>
       <li><b>烟幕与潜艇</b>：驱逐舰能放烟幕。潜艇下潜后只有声呐或水听能发现，驱逐舰会自动投深弹，反潜直升机会用鱼雷攻击，电池耗尽要上浮。</li>
       <li><b>航母</b>：每艘航母有 3–5 个中队位，在「我的舰队」里分配三种飞机：制空战斗机（拦截敌机，也可当侦察机）、鱼雷机（投放鱼雷）、炸弹机（俯冲投弹，容易引起火灾）。选中中队点海面巡逻、点敌舰空袭；选中航母点敌舰会自动放飞待命的攻击机；敌机来袭时制空战斗机会自动起飞拦截。</li>
+      <li><b>后备舰载机</b>：每艘航母带有后备飞机。中队在甲板上整备时会自动补满，整队被击落后也能用后备飞机重建，后备用完就不能再补充。</li>
+      <li><b>反潜直升机</b>：多数冷战和现代的导弹驱逐舰、巡洋舰和航母带有 1–3 架，卡片上会写明，不占中队位。发现敌方潜艇后，25 km 内的直升机会自动起飞，投下能追踪潜艇的鱼雷。也可以选中母舰，在下方第二行点直升机卡片，再点海面派它去搜索：悬停时吊放声呐能发现 4 km 内的潜艇，飞行中只有 2 km。直升机航程短、怕防空火力，被击落后没有后备；暴风雨中不能起飞。</li>
+      <li><b>引擎增压</b>：选中法国战舰（和意大利的西北风）后，点武器栏里的「增压」短时间加速，默认快捷键 E。</li>
+    </ul></details>
+    <details class="hg"><summary>损伤与环境</summary><ul class="keys">
       <li><b>部件损伤</b>：命中位置决定损坏的部件。舰艉中弹容易卡住舵机，战舰几乎无法转向；舰体中部中弹会损坏引擎，航速减半；炮塔受损时主炮和鱼雷装填变慢。鱼雷和水雷还会造成进水，持续掉血并减速。损伤过一段时间会自行修复。</li>
       <li><b>损管</b>：点武器栏的「损管」（快捷键 P），立刻扑灭火灾、堵住进水、修好部件，之后 8 秒内不会再起火或进水，然后进入冷却。留给最危险的时候用；也可以在设置里打开「自动损管」。</li>
-      <li><b>时间与天气</b>：夜间、大雾和雨天会缩短双方的侦察距离，也让炮火散布变大；雷达正在跟踪的目标不受散布影响，水听发现鱼雷的距离也不变。夜间着火的战舰更容易被发现。暴风雨中舰载机无法从航母起飞。</li>
       <li><b>水雷</b>：部分驱逐舰、巡洋舰和潜艇能布雷（快捷键 K），边航行边沿航迹投放，己方战舰不会触发。敌方水雷靠近后才会显示，显示后战舰会自动绕开。驱逐舰打开「扫雷」（快捷键 J）后会减速，并逐个清除附近的水雷，包括还没发现的。</li>
-      <li><b>占领据点</b>：在「胜利条件」里选择，人机对战、沙盒和联机都能用。标准地图通常有 A、B、C 三个据点，大地图和多人联机有四到五个。战舰开进圈内约 25 秒就能占领，多艘一起更快；双方都在圈内时占领暂停，也不得分。每个据点每秒得 1 分，击沉敌舰也得分，先到目标积分的一方获胜；击沉全部敌舰同样获胜。潜航中的潜艇和飞机不能占点。点左上角的字母，镜头会跳到该据点。</li>
-      <li><b>多段移动</b>：选中战舰后按住 Shift（可在设置里换键），依次左键点击海面，战舰按点击顺序航行，地图上用数字标出顺序，最多排 20 个航点。按住 Shift 点敌舰，会在走完前面的航点后再去攻击。手机上点武器栏的「航点」（电脑快捷键 H）代替 Shift，再点一次关闭。不按 Shift 直接点海面，或点「停船」，会取消整条航线。</li>
-      <li><b>详细战报</b>：战斗结束后会选出最佳战舰。点「查看详细战报」，可以看双方每艘船的伤害、命中率、侦察和击沉，再点一艘船，能看到每种武器的命中情况、承受的伤害和沉没时间。</li>
-      <li><b>操作</b>：屏幕下方第一行是舰艇卡片，第二行是选中单位的武器系统（主炮弹种、鱼雷、导弹、雷达、烟幕、下潜、编队等，点一下即可使用）；选中航母时第二行显示它的各个中队。单指拖动平移，双指缩放，点小地图跳转，点左上角状态栏定位。电脑：左键拖框，滚轮缩放，方向键或 WASD 平移；Q 全选、T 同类、R 雷达、C 烟幕、Z 潜航、V 弹种、G 手动鱼雷、M 手动导弹、X 停船、1–9 选中编队、P 损管、K 布雷、J 扫雷、H 航点、N 下一艘、Y 选舰载机、＋／－ 缩放、B 游戏速度、空格暂停，这些按键都能在设置里改。</li>
-    </ul>
+      <li><b>时间与天气</b>：夜间、大雾和雨天会缩短双方的侦察距离，也让炮火散布变大；雷达正在跟踪的目标不受散布影响，水听发现鱼雷的距离也不变。夜间着火的战舰更容易被发现。暴风雨中舰载机无法从航母起飞。</li>
+      <li><b>海图</b>：共 20 张。通用海图 8 张：热带群岛岛屿多、适合伏击；珊瑚环礁的潟湖缺口适合埋伏；海峡是两岸大陆夹出的水道；峡湾中央横着山地，只有几条窄水道能穿过（3–4 人时变成十字形山地）；沙漠海湾的两道半岛之间是宽阔的中央水道；北极冰海散布冰岛和浮冰；开阔大洋几乎没有掩护；火山列岛中央的火山岛挡住直线航路。历史海域 12 张：铁底湾、苏里高海峡、塞班岛、特鲁克环礁、中途岛环礁、冲绳岛、对马海峡、丹麦海峡、多佛尔海峡、直布罗陀海峡、西西里海峡、马塔潘角，按真实海岸线绘制，其中几张旋转过方向，让双方都从开阔水面出发；剧情模式里对应的海战也在这些海图上进行。舰艇会自动绕开陆地寻路。</li>
+    </ul></details>
     <p class="credit">舰船数据参考《战舰世界》公开资料与史实，部分为近似值，并按本游戏比例简化：伤害按 30% 计算，鱼雷航速按 80% 计算（页面上显示的数值都已换算）。二战舰船的导弹是本作虚构的装备；冷战舰船的数值按公开资料大幅简化，只求相对强弱合理。本作是非官方的同人小游戏。</p>
-    <p class="credit ver" data-noi></p>
   </div>
 </section>
 
@@ -517,7 +557,7 @@ function i18nDOM(){document.documentElement.lang=LANG==='zh'?'zh-CN':LANG;docume
  const w=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT),L=[];while(w.nextNode())L.push(w.currentNode);
  for(const n of L){if(n.parentElement&&n.parentElement.closest('[data-noi],script,style'))continue;const t=n.nodeValue.trim();if(t&&/[\u3400-\u9fff]/.test(t)){const r=T(t);if(r!==t)n.nodeValue=n.nodeValue.replace(t,r)}}
  for(const el of document.querySelectorAll('[aria-label],[placeholder]'))for(const a of['aria-label','placeholder']){const v=el.getAttribute(a);if(v&&/[\u3400-\u9fff]/.test(v))el.setAttribute(a,T(v))}}
-const $=id=>document.getElementById(id),VERSION='1.2.2';for(const e of document.querySelectorAll('.ver'))e.textContent='v'+VERSION;
+const $=id=>document.getElementById(id),VERSION='1.2.3';for(const e of document.querySelectorAll('.ver'))e.textContent='v'+VERSION;
 const cv=$('cv'),ctx=cv.getContext('2d'),mm=$('mm'),mx=mm.getContext('2d');
 let FK=12;const PI=Math.PI,TAU=PI*2,KM=60,KN=.85,RK=1.2,TK=.8,MV=.78;let WORLD=6000,WS=WORLD/4800,FN=WORLD/FK;
 const clamp=(v,a,b)=>v<a?a:v>b?b:v,rnd=(a,b)=>a+Math.random()*(b-a),hyp=Math.hypot;
@@ -1688,7 +1728,7 @@ function rankUI(){const b=$('rankBtn');if(!b)return;const ri=rankOf(prof.xp),R0=
  b.innerHTML=`${insig(ri,18)}<span>${R0.n}<small>${R1?`${fmt(prof.xp)} / ${fmt(R1.xp)}`:`${fmt(prof.xp)} 经验`}</small></span><i><u style="width:${R1?(prof.xp-R0.xp)/(R1.xp-R0.xp)*100:100}%"></u></i>`}
 function rankListUI(){const ri=rankOf(prof.xp);$('rankList').innerHTML=RANKS.map((R,i)=>{const ul=[...CAPK.filter(k=>CAPS[k].rk===i&&i).map(k=>`舰长 ${CAPS[k].n}`),...Object.keys(SHIPS).filter(k=>SHIPS[k].fl&&SHIPS[k].rk===i).map(k=>`旗舰 ${SHIPS[k].n}`)];
  return`<div class="rr${i===ri?' cur':''}${i>ri?' no':''}">${insig(i,24)}<span><b>${R.n}</b><small>${R.en!==R.n?R.en+' · ':''}${fmt(R.xp)} 经验${ul.length?' · 解锁 '+ul.join('、'):''}${i?` · 晋升奖励 ${fmt(300*i)} 银币`:''}</small></span></div>`}).join('')}
-function syncUI(){const c=$('coins');if(!c)return;c.textContent=fmt(prof.coins);$('gold').textContent=fmt(prof.gold);rankUI();$('sync').textContent=SYNC[DBS.st]||''}
+function syncUI(){const c=$('coins');if(!c)return;c.textContent=fmt(prof.coins);$('gold').textContent=fmt(prof.gold);rankUI();$('sync').textContent=SYNC[DBS.st]||'';$('fleetW').innerHTML=isFree()?'':`<i class="coin" aria-hidden="true"></i><b>${fmt(prof.coins)}</b><i class="coin au" aria-hidden="true"></i><b>${fmt(prof.gold)}</b>`}
 function cleanFleet(){const n=fleet.length,B=G.mode==='pvp'?1e9:budget();
  let hf=false;const cu=new Set(),f=fleet.filter(x=>SHIPS[x.s]&&owns(x.s)).filter(x=>{if(!SHIPS[x.s].fl)return true;if(hf)return false;hf=true;return true}).slice(0,capNX()).map(x=>{const mx=lvOf(x.s);let cp=x.cp&&capOK(x.cp)&&!cu.has(x.cp)?x.cp:'';if(cp)cu.add(cp);return{...x,cp,m:x.m&&hasM(x.m)?x.m:'',u:normUpg(x.u).map((v,i)=>Math.min(v,mx[i]))}});
  let used=f.reduce((a,x)=>a+entryCost(x),0);
@@ -2574,7 +2614,7 @@ function beginBattle(banTitle,banSub){
  const n=OW.length;cam.x=OW.reduce((a,s)=>a+s.x,0)/n;cam.y=OW.reduce((a,s)=>a+s.y,0)/n;G.zoom=1;OW.forEach(s=>s.sel=true);
  Object.assign(G,{phase:'battle',time:0,spd:1,paused:false,kills:0,lost:0,kv:0,rewarded:false,xp:0,endT:null,win:false,mk:null,box:null,shake:0,cool:{},netEnd:0});
  $('bspd').textContent='1×';$('bspd').disabled=G.net==='guest'||!!(G.pvp&&G.rules&&!G.rules.sp);$('bp').hidden=false;$('bp').setAttribute('aria-label',G.pvp?'对战菜单':'暂停');
- buildRoster();$('hangar').hidden=true;$('end').hidden=$('repp').hidden=true;$('pause').hidden=true;document.body.classList.add('battle');hud();banner(banTitle,banSub)}
+ buildRoster();$('hangar').hidden=true;closePanels();$('end').hidden=$('repp').hidden=true;$('pause').hidden=true;document.body.classList.add('battle');hud();banner(banTitle,banSub)}
 const capGoal=()=>`占领据点，先得 ${G.cap.tg} 分获胜`;
 function startAI(sc){
  if(!sc){cleanFleet();if(!fleet.length)return}
@@ -3122,16 +3162,26 @@ function buildHangar(){
  $('sizes').innerHTML=SIZES.map(z=>`<button data-size="${z[0]}" aria-pressed="false">${z[1]}<small>${z[2]}</small></button>`).join('');
  $('tabs').innerHTML=[...CLASSES,'msl','cap'].map(c=>`<button data-tab="${c}" aria-pressed="false">${c==='msl'?'导弹':c==='cap'?'舰长':CD[c].n}</button>`).join('');adds()}
 const trHtml=S=>S.tr?`<ul class="trs">${S.tr.map(t=>`<li><b>${TRD[t].n}</b><span>${TRD[t].d}</span></li>`).join('')}</ul>`:'';
+let shopOpen='';
+const joinNm=a=>`加入${a}`,shipIn=k=>fleet.filter(f=>f.s===k).length;
+function shipRow(k){const S=SHIPS[k],own=owns(k),op=shopOpen===k,no=G.mode==='pvp'&&!ruleShip(k,rules());
+ const st=no?`<i class="no">${ruleNo()}</i>`:own?'':S.fl?`<i class="lk">${RANKS[S.rk].n}</i>`:S.gd?`<i class="lk">${fmt(S.gd)} 黄金</i>`:`<i class="lk">${fmt(S.pr)} 银币</i>`;
+ return`<div class="sr${own?'':' locked'}${op?' op':''}" data-row="${k}"><button class="sh" data-ex="${k}" aria-expanded="${op}"><canvas class="pv th" data-k="${k}" aria-hidden="true"></canvas><span><b>${S.fl?'★ ':''}${S.n}</b><small>${T(S.nat)}${S.era&&!S.fl?' · <i class="cw">冷战</i>':''} · ${S.cost} 点${st?' · '+st:''}</small></span><u data-in="${k}"></u></button>${own&&!no?`<button class="qa" data-add="${k}" aria-label="${joinNm(S.n)}">+</button>`:''}${op?shipCard(k):''}</div>`}
+function capRow(id){const C=CAPS[id],ok=capOK(id),op=shopOpen==='cap:'+id;
+ return`<div class="sr${ok?'':' locked'}${op?' op':''}" data-row="cap:${id}"><button class="sh" data-ex="cap:${id}" aria-expanded="${op}"><span class="cav" style="--c:${NATC[C.nat]||'#456'}" aria-hidden="true">${C.n[0]}</span><span><b>${C.n}</b><small>${C.e.map(x=>CAPE[x].n).join('/')} · ${ok?lvTxt(capUseLv(id)):`<i class="lk">${RANKS[C.rk].n}</i>`}</small></span></button>${op?capCard(id):''}</div>`}
+const shopRow=k=>k.startsWith('cap:')?capRow(k.slice(4)):shipRow(k);
+// open one row and close the one that was open, without redrawing the whole list
+function shopTap(k){const old=shopOpen;shopOpen=old===k?'':k;for(const id of new Set([old,k])){if(!id)continue;const e=document.querySelector(`[data-row="${id}"]`);if(e)e.outerHTML=shopRow(id)}fleetUI();const b=document.querySelector(`[data-ex="${k}"]`);if(b)b.focus({preventScroll:true})}
 function shipCard(k){const S=SHIPS[k],own=owns(k),lv=lvOf(k),busy=DBS.st==='load',sb=isFree();
- const ctl=G.mode==='pvp'&&!ruleShip(k,rules())?`<p class="rno">${ruleNo()}</p>`:own?(sb?`<p class="ok">${G.mode==='pvp'?'联机对战':'沙盒'}：火力、装甲、机动都可直接用到 3 级，在「我的舰队」里逐艘开启（每级 ${upPts(k)} 点）。</p>`:`<div class="upg" role="group" aria-label="${S.n}升级">${UPG.map((U,i)=>{const l=lv[i],c=UPC[l];return`<button data-up="${k}" data-l="${i}" ${l>=3||busy||prof.coins<c?'disabled':''} aria-label="${S.n}${U.n}升级：${U.e}，当前 ${l} 级${l<3?`，升级花费 ${c} 银币`:''}"><b>${U.n} <i>${'●'.repeat(l)}${'○'.repeat(3-l)}</i></b><small>${l>=3?'已满级':c+' 银币'}</small></button>`}).join('')}</div><p class="ok">银币解锁等级；出战时在「我的舰队」里逐艘开启，每级 ${upPts(k)} 点。</p>`)+(G.mode==='sb'&&!S.fl?`<div class="addr"><button class="add" data-add="${k}">＋ 加入舰队</button><button class="add m" data-add="${k}" data-n="5" aria-label="${addNm(S.n,5)}">+5</button><button class="add m" data-add="${k}" data-n="10" aria-label="${addNm(S.n,10)}">+10</button></div>`:`<button class="add" data-add="${k}">＋ 加入舰队</button>`)
+ const ctl=G.mode==='pvp'&&!ruleShip(k,rules())?`<p class="rno">${ruleNo()}</p>`:own?(sb?`<p class="ok">${G.mode==='pvp'?'联机对战':'沙盒'}：火力、装甲、机动都可直接用到 3 级，在「当前编队」里逐艘开启（每级 ${upPts(k)} 点）。</p>`:`<div class="upg" role="group" aria-label="${S.n}升级">${UPG.map((U,i)=>{const l=lv[i],c=UPC[l];return`<button data-up="${k}" data-l="${i}" ${l>=3||busy||prof.coins<c?'disabled':''} aria-label="${S.n}${U.n}升级：${U.e}，当前 ${l} 级${l<3?`，升级花费 ${c} 银币`:''}"><b>${U.n} <i>${'●'.repeat(l)}${'○'.repeat(3-l)}</i></b><small>${l>=3?'已满级':c+' 银币'}</small></button>`}).join('')}</div><p class="ok">银币解锁等级；再到「当前编队」里逐艘开启，每级 ${upPts(k)} 点。</p>`)+(G.mode==='sb'&&!S.fl?`<div class="addr"><button class="add" data-add="${k}">＋ 加入舰队</button><button class="add m" data-add="${k}" data-n="5" aria-label="${addNm(S.n,5)}">+5</button><button class="add m" data-add="${k}" data-n="10" aria-label="${addNm(S.n,10)}">+10</button></div>`:`<button class="add" data-add="${k}">＋ 加入舰队</button>`)
   :S.fl?`<p class="lockt">晋升到「${RANKS[S.rk].n}」后解锁（现在是${RANKS[rankOf(prof.xp)].n}）</p>`
   :S.gd?`<button class="add buy gd" data-buy="${k}" ${busy||prof.gold<S.gd?'disabled':''}>${prof.gold<S.gd?`解锁需 ${fmt(S.gd)} 黄金（还差 ${fmt(S.gd-prof.gold)}）`:`解锁 · ${fmt(S.gd)} 黄金`}</button>`
   :`<button class="add buy" data-buy="${k}" ${busy||prof.coins<S.pr?'disabled':''}>${prof.coins<S.pr?`解锁需 ${fmt(S.pr)} 银币（还差 ${fmt(S.pr-prof.coins)}）`:`解锁 · ${fmt(S.pr)} 银币`}</button>`;
- return`<div class="ac${own?'':' locked'}"><canvas class="pv" data-k="${k}" aria-hidden="true"></canvas><span class="sn"><span>${S.n}<small>${S.en} · ${T(S.nat)}${S.pr||S.gd||S.fl||sb?'':' · 免费'}${S.fl?' · <i class="cw">★ 旗舰</i>':S.era?' · <i class="cw">冷战</i>':''}</small></span><em>${S.cost} 点</em></span><span class="sd">${S.d}</span>${trHtml(S)}${shipStats(k)}${ctl}</div>`}
+ return`<div class="ac${own?'':' locked'}"><canvas class="pv" data-k="${k}" aria-hidden="true"></canvas><span class="sn"><span><small>${S.en!==S.n?S.en+' · ':''}${T(S.nat)}${S.pr||S.gd||S.fl||sb?'':' · 免费'}${S.fl?' · <i class="cw">★ 旗舰</i>':S.era?' · <i class="cw">冷战</i>':''}</small></span><em>${S.cost} 点</em></span><span class="sd">${S.d}</span>${trHtml(S)}${shipStats(k)}${ctl}</div>`}
 function mslCard(m){const M=MSL[m],own=hasM(m),busy=DBS.st==='load';
  const rows=m==='sam'?[['拦截',`${M.rng} km 内的敌方导弹 · 每发命中率 ${M.kill*100}%`],['对空',`没有导弹时攻击 ${M.rng} km 内的敌机`],['装填',`${M.rel} s · 备弹 ${M.am} 发`]]:[['伤害',`${fmt(M.dmg*DK)} × ${M.sv} 枚 · 起火 ${M.fire}%`],['射程',`${M.rng} km · 航速约 ${Math.round(M.v*MV/KN)} 节`],['装填',`${M.rel} s · 备弹 ${M.am} 轮`]];
  rows.push(['适用',M.cls.map(c=>CD[c].n).join('、')],['占用',`每艘舰 +${M.pts} 点`]);
- return`<div class="ac"><span class="sn"><span>${M.n}</span><em>+${M.pts} 点</em></span><span class="sd">${M.d}</span><dl class="kv">${rows.map(([a,b])=>`<dt>${a}</dt><dd>${b}</dd>`).join('')}</dl>${own?`<p class="ok">${isFree()?'沙盒和联机对战可直接装备：在「我的舰队」里给舰艇装上':'已解锁：在「我的舰队」里给舰艇装上'}</p>`:`<button class="add buy" data-bm="${m}" ${busy||prof.coins<M.pr?'disabled':''}>${prof.coins<M.pr?`解锁需 ${fmt(M.pr)} 银币（还差 ${fmt(M.pr-prof.coins)}）`:`解锁 · ${fmt(M.pr)} 银币`}</button>`}</div>`}
+ return`<div class="ac"><span class="sn"><span>${M.n}</span><em>+${M.pts} 点</em></span><span class="sd">${M.d}</span><dl class="kv">${rows.map(([a,b])=>`<dt>${a}</dt><dd>${b}</dd>`).join('')}</dl>${own?`<p class="ok">${isFree()?'沙盒和联机对战可直接装备：在「当前编队」里给舰艇装上':'已解锁：在「当前编队」里给舰艇装上'}</p>`:`<button class="add buy" data-bm="${m}" ${busy||prof.coins<M.pr?'disabled':''}>${prof.coins<M.pr?`解锁需 ${fmt(M.pr)} 银币（还差 ${fmt(M.pr-prof.coins)}）`:`解锁 · ${fmt(M.pr)} 银币`}</button>`}</div>`}
 const ERA={cw:1,mod:2},NATC={'美国':'#3b6ea8','日本':'#a83b3b','英国':'#4b5a8a','德国':'#6b6b6b','苏联':'#9a2f2f','俄罗斯':'#3a5f9a','中国':'#b8402e','法国':'#2f5aa8','意大利':'#2f8a4f'};
 const NATK=Object.keys(NATC),NATG=[[0],[1],[2],[3],[4,5],[6],[7],[8]].map(g=>g.map(i=>NATK[i])),natName=g=>g.length>1?'苏联/俄罗斯':T(g[0]),allNat=()=>'全部国家';let natSel='all';
 const addNm=(a,n)=>`${a}一次加入 ${n} 艘`,adjNm=a=>`调整${a}`,adjT=()=>'调整';
@@ -3143,11 +3193,12 @@ const CFIT={};function capFit(id,f){const k=f.s+'|'+(f.m||'')+'|'+id;if(k in CFI
 function capCard(id){const C=CAPS[id],ok=capOK(id),free=isFree(),xp=prof.cap[id]||0,L=capUseLv(id),nx=CAPXP[L],pv=CAPXP[L-1]||0;
  return`<div class="capc${ok?'':' lock'}"><div class="cav" style="--c:${NATC[C.nat]||'#456'}" aria-hidden="true">${C.n[0]}</div><div><b>${C.n}</b> <small>${C.en!==C.n?C.en+' · ':''}${T(C.nat)}</small><p>${C.d}</p>
  <ul>${C.e.map((e,i)=>`<li><b>${CAPE[e].n}${i?'（次要）':''}</b>：${CAPE[e].d(L*(i?.5:1))}</li>`).join('')}</ul>
- ${!ok?`<p class="lockt">晋升到「${RANKS[C.rk].n}」后解锁</p>`:free?`<small>${G.mode==='pvp'?'联机对战':'沙盒'}中直接按 10 级使用。</small>`:`<div class="clv"><span>${lvTxt(L)}${L<10?` · ${fmt(xp)} / ${fmt(nx)} 经验`:' · 已满级'}</span><i><u style="width:${L<10?(xp-pv)/(nx-pv)*100:100}%"></u></i><small>在「我的舰队」里给舰艇指派；参加人机对战或剧情任务获得经验。</small></div>`}</div></div>`}
+ ${!ok?`<p class="lockt">晋升到「${RANKS[C.rk].n}」后解锁</p>`:free?`<small>${G.mode==='pvp'?'联机对战':'沙盒'}中直接按 10 级使用。</small>`:`<div class="clv"><span>${lvTxt(L)}${L<10?` · ${fmt(xp)} / ${fmt(nx)} 经验`:' · 已满级'}</span><i><u style="width:${L<10?(xp-pv)/(nx-pv)*100:100}%"></u></i><small>在「当前编队」里给舰艇指派；参加人机对战或剧情任务获得经验。</small></div>`}</div></div>`}
+const vacT=n=>`还有 ${n} 个空位，等待加入…`;
 const ruleNo=()=>'房主规则不允许使用';
 function adds(){
  if(tab==='msl'){$('natf').hidden=true;$('adds').innerHTML=MSLK.map(mslCard).join('');fleetUI();return}
- const items=tab==='cap'?CAPK.map(id=>({id,nat:CAPS[id].nat})):PLK.filter(k=>SHIPS[k].c===tab).sort((a,b)=>(ERA[SHIPS[a].era]||0)-(ERA[SHIPS[b].era]||0)).map(k=>({id:k,nat:SHIPS[k].nat})),card=tab==='cap'?capCard:shipCard;
+ const items=tab==='cap'?CAPK.map(id=>({id,nat:CAPS[id].nat})):PLK.filter(k=>SHIPS[k].c===tab).sort((a,b)=>(ERA[SHIPS[a].era]||0)-(ERA[SHIPS[b].era]||0)).map(k=>({id:k,nat:SHIPS[k].nat})),card=tab==='cap'?capRow:shipRow;
  const inG=(x,i)=>NATG[i].includes(x.nat),cnt=NATG.map((g,i)=>items.filter(x=>inG(x,i)).length);if(natSel!=='all'&&!cnt[natSel])natSel='all';
  $('natf').hidden=false;$('natf').innerHTML=`<button data-nat="all" aria-pressed="${natSel==='all'}">${allNat()}<small>${items.length}</small></button>`+NATG.map((g,i)=>`<button data-nat="${i}" aria-pressed="${natSel===i}" ${cnt[i]?'':'disabled'}>${natName(g)}<small>${cnt[i]}</small></button>`).join('');
  $('adds').innerHTML=natSel==='all'?NATG.map((g,i)=>{const l=items.filter(x=>inG(x,i));return l.length?`<h3 class="natH"><i style="--c:${NATC[g[0]]}"></i>${natName(g)}<small>${l.length}</small></h3>`+l.map(x=>card(x.id)).join(''):''}).join(''):items.filter(x=>inG(x,natSel)).map(x=>card(x.id)).join('');
@@ -3162,17 +3213,17 @@ function fleetUI(){
  if(document.activeElement!==$('sbIn'))$('sbIn').value=sbBud;
  {const k=fkey(G.mode),P=PRESETS[k];curP(k).f=fleet;$('presets').innerHTML=P.l.map((q,i)=>{const pts=q.f.reduce((a,x)=>a+(SHIPS[x.s]?entryCost(x):0),0);return`<button data-ps="${i}" aria-pressed="${i===P.sel}"><b>${esc(preName(q,i))}</b>${q.f.length?`<small>${shipsN(q.f.length)}</small><small>${ptsN(pts)}</small>`:`<small>${emptyP()}</small>`}</button>`}).join('');
   if(document.activeElement!==$('pname'))$('pname').value=preName(curP(k),P.sel)}
- $('bud').textContent=`预算 ${used} / ${B}`;$('budb').style.width=Math.min(100,used/B*100)+'%';$('cnt').textContent=`${fleet.length} / ${capN()} 艘`;$('clrF').hidden=!fleet.length;
+ $('bud').textContent=`预算 ${fmt(used)} / ${fmt(B)}`;for(const e of document.querySelectorAll('[data-in]')){const n=shipIn(e.dataset.in);e.textContent=n?'×'+n:''}$('budb').style.width=Math.min(100,used/B*100)+'%';$('cnt').textContent=`${fleet.length} / ${capN()} 艘`;$('clrF').hidden=!fleet.length;
  for(const b of document.querySelectorAll('[data-d]'))b.setAttribute('aria-pressed',String(+b.dataset.d===diff));
  for(const b of document.querySelectorAll('[data-tab]'))b.setAttribute('aria-pressed',String(b.dataset.tab===tab));
  for(const b of document.querySelectorAll('[data-mode]'))b.setAttribute('aria-pressed',String(b.dataset.mode===G.mode));
  for(const b of document.querySelectorAll('[data-add]'))b.disabled=used+SHIPS[b.dataset.add].cost*(+b.dataset.n||1)>B||fleet.length>=capN();const ru=rules();
- const fold=fleet.length>16;$('fl').innerHTML=fleet.length?fleet.map((f,i)=>{const S=SHIPS[f.s],lv=normUpg(f.u),mx=lvOf(f.s),pp=upPts(f.s),mo=S.bm||!ru.ml?[]:MSLK.filter(m=>hasM(m)&&MSL[m].cls.includes(S.c)),nok=!ruleShip(f.s,ru);const sl=`${i+1} ${S.n}`;let ex=nok?`<p class="rno">${ruleNo()}</p>`:'',fb='';if(!fold||fxOpen===i){
+ $('fl').innerHTML=fleet.length?fleet.map((f,i)=>{const S=SHIPS[f.s],lv=normUpg(f.u),mx=lvOf(f.s),pp=upPts(f.s),mo=S.bm||!ru.ml?[]:MSLK.filter(m=>hasM(m)&&MSL[m].cls.includes(S.c)),nok=!ruleShip(f.s,ru);const sl=`${i+1} ${S.n}`;let ex=nok?`<p class="rno">${ruleNo()}</p>`:'',fb='';if(fxOpen===i){
   if(S.c==='cv'){const w=normWing(f.w,S.slots),n=w[0]+w[1]+w[2];ex+=`<div class="wg" role="group" aria-label="${sl}的舰载机编成">${WT.map((t,j)=>`<span class="st"><span>${AIR[t].full}</span><button data-wi="${i}" data-wt="${j}" data-dv="-1" aria-label="${sl}减少一个${AIR[t].full}中队" ${w[j]<=0||n<=1?'disabled':''}>−</button><b>${w[j]}</b><button data-wi="${i}" data-wt="${j}" data-dv="1" aria-label="${sl}增加一个${AIR[t].full}中队" ${n>=S.slots?'disabled':''}>＋</button></span>`).join('')}<small>已用 ${n} / ${S.slots} 个中队位</small></div>`}
   if(ru.cp){const opts=CAPK.filter(id=>capOK(id)&&(id===f.cp||!fleet.some(x=>x.cp===id)));ex+=`<label class="cpk">舰长<select data-cp="${i}" aria-label="${sl}的舰长"><option value="">无舰长</option>${opts.map(id=>`<option value="${id}"${id===f.cp?' selected':''}>${capLabel(id)}${capFit(id,f)?'':'（对此舰无效）'}</option>`).join('')}</select></label>`}
   if(ru.up)ex+=`<div class="ug" role="group" aria-label="${sl}的升级">${UPG.map((U,j)=>`<button data-ui="${i}" data-ut="${j}" ${mx[j]?'':'disabled'} aria-label="${sl}${U.n}：当前 ${lv[j]} 级，最高 ${mx[j]} 级，每级 ${pp} 点，点击切换"><b>${U.n}</b><i>${'●'.repeat(lv[j])}${'○'.repeat(mx[j]-lv[j])}${'·'.repeat(3-mx[j])}</i></button>`).join('')}<small>${mx.some(x=>x)?`每级 ${pp} 点${upSum(lv)?` · 已用 ${pp*upSum(lv)} 点`:''}`:'升级未解锁：在战舰卡片里用银币解锁'}</small></div>`;
-  if(mo.length)ex+=`<div class="seg" role="group" aria-label="${sl}的导弹">${['',...mo].map(m=>`<button data-mi="${i}" data-m="${m}" aria-pressed="${(f.m||'')===m}">${m?`${MSL[m].sn} +${MSL[m].pts}`:'无导弹'}</button>`).join('')}</div>`}else fb=`<button class="fxb" data-fx="${i}" aria-label="${adjNm(sl)}">${adjT()}</button>`;
-  return`<div class="fr${fb?' fold':''}"><span class="fn">${i+1}</span><span class="fc"><b>${S.fl?'★ ':''}${S.n}</b><small>${CD[S.c].n} · ${entryCost(f)} 点${ru.up&&lv.some(x=>x)?` · 升级 ${lv.join('/')}`:''}</small></span>${fb}<button class="rm" data-rm="${i}" aria-label="移除${sl}">×</button>${ex?`<div class="fx">${ex}</div>`:''}</div>`}).join(''):'<p class="empty">舰队还是空的，从上面加入战舰。</p>';
+  if(mo.length)ex+=`<div class="seg" role="group" aria-label="${sl}的导弹">${['',...mo].map(m=>`<button data-mi="${i}" data-m="${m}" aria-pressed="${(f.m||'')===m}">${m?`${MSL[m].sn} +${MSL[m].pts}`:'无导弹'}</button>`).join('')}</div>`}fb=`<button class="fxb" data-fx="${i}" aria-expanded="${fxOpen===i}" aria-label="${adjNm(sl)}">${fxOpen===i?'收起':adjT()}</button>`;
+  return`<div class="fr"><span class="fn">${i+1}</span><span class="fc${nok?' bad':''}"><b>${S.fl?'★ ':''}${S.n}</b><small>${CD[S.c].n} · ${entryCost(f)} 点${ru.up&&lv.some(x=>x)?` · 升级 ${lv.join('/')}`:''}${f.m&&MSL[f.m]&&ru.ml?' · '+MSL[f.m].sn:''}${f.cp&&CAPS[f.cp]&&ru.cp?' · '+CAPS[f.cp].n:''}</small></span>${fb}<button class="rm" data-rm="${i}" aria-label="移除${sl}">×</button>${ex?`<div class="fx">${ex}</div>`:''}</div>`}).join(''):'<p class="empty">舰队还是空的，去「船坞」加入战舰。</p>';
  curP(fkey(G.mode)).f=fleet;store.set('presets',PRESETS);store.set('diff',diff);store.set('mode',G.mode);store.set('sbbud',sbBud);store.set('sbsize',sbSize);store.set('map',mapSel);pushLobby();lobbyUI();drawPreviews()}
 const misEnv=M=>{const e=M.ev||['day','clear'];return[TODS[e[0]].n,WTHS[e[1]].n,M.mf?'有水雷区':''].filter(Boolean).map(x=>T(x)).join(' · ')};
 function campUI(){const side=campSide,C=CAMP[side];if(campSel[side]==null||!campOpen(side,campSel[side]))campSel[side]=campFirst(side);const sel=campSel[side];
@@ -3180,19 +3231,36 @@ function campUI(){const side=campSide,C=CAMP[side];if(campSel[side]==null||!camp
  for(const b of document.querySelectorAll('[data-cs]'))b.setAttribute('aria-pressed',String(b.dataset.cs===side));
  $('misList').innerHTML=C.l.map((M,i)=>{const st=campDone(side,i)?'done':campOpen(side,i)?'open':'lock';return`<button data-mis="${i}" class="${st}" aria-pressed="${i===sel}" ${st==='lock'?'disabled':''}><b>${i+1}</b><span>${M.n}<small>${M.y} · ${st==='done'?'已完成':st==='open'?'可挑战':'未解锁'}</small></span></button>`}).join('');
  const M=C.l[sel],ab=campAb(side),cnt=a=>{const o={};a.forEach(k=>o[k]=(o[k]||0)+1);return Object.entries(o).map(([k,n])=>SHIPS[k].n+(n>1?` ×${n}`:'')).join('、')};
- const rows=[['任务目标',objText(M.o)],['我方',cnt(M.f)],['敌方',cnt(M.e)],['难度',DIFF[M.diff].n],['海图',MAPS[M.map].n],['环境',misEnv(M)],['通关奖励',[M.u?SHIPS[M.u].n:'',...M.ab.map(a=>ABN[a])].filter(Boolean).join('、')],['已开放能力',ab.size?[...ab].map(a=>ABN[a]).join('、'):'仅主炮（鱼雷等能力随通关开放）']];
- $('brief').innerHTML=`<h3>${M.n}</h3><p>${M.y} · ${M.d}</p><dl class="kv">${rows.map(([a,b])=>`<dt>${a}</dt><dd>${b}</dd>`).join('')}</dl>`;
+ const rw=[M.u?SHIPS[M.u].n:'',...M.ab.map(a=>ABN[a])].filter(Boolean).join('、'),dl=r=>`<dl class="kv">${r.map(([a,b])=>`<dt>${a}</dt><dd>${b}</dd>`).join('')}</dl>`,op=$('brief').querySelector('details');
+ $('brief').innerHTML=`<h3>${M.n}</h3><p>${M.y} · ${M.d}</p>`+dl([['任务目标',objText(M.o)],['难度',DIFF[M.diff].n],...(rw?[['通关奖励',rw]]:[])])+`<details class="more"${op&&op.open?' open':''}><summary>双方兵力和环境</summary>${dl([['我方',cnt(M.f)],['敌方',cnt(M.e)],['海图',MAPS[M.map].n],['环境',misEnv(M)],['已开放能力',ab.size?[...ab].map(a=>ABN[a]).join('、'):'仅主炮（鱼雷等能力随通关开放）']])}</details>`;
  if(!capOK(campCap))campCap='';$('campCap').innerHTML=`<option value="">无舰长</option>`+CAPK.filter(capOK).map(id=>`<option value="${id}"${id===campCap?' selected':''}>${capLabel(id)}</option>`).join('')}
 $('campCap').addEventListener('change',e=>{campCap=e.target.value;store.set('campcap',campCap)});
-const capNm=()=>'占领据点';
+// settings of a battle: a tile shows the choice, a tap opens the list
+const envOpt=(l,v)=>{const b=document.querySelector(`#${l==='et'?'envT':'envW'} [data-${l}="${v}"]`);return b?b.firstChild.textContent:''};
+const OPTN={diff:()=>'难度',bud:()=>'沙盒预算',cap:()=>'胜利条件',map:()=>'海图',size:()=>'地图大小',envt:()=>'时间',envw:()=>'天气',mf:()=>'水雷区'};
+const OPTV={diff:()=>DIFF[diff].n,bud:()=>ptsN(sbBud),cap:()=>capM?'占领据点':'歼灭战',map:()=>MAPN(mapSel),size:()=>(SIZES.find(z=>z[0]===sbSize)||SIZES[1])[1],envt:()=>envOpt('et',envT),envw:()=>envOpt('ew',envW),mf:()=>$('mfs').children[mfSel].firstChild.textContent};
+const OPTM={ai:['diff','cap','map','envt','envw','mf'],sb:['diff','bud','map','size','cap','envt','envw','mf'],pvp:['map','cap','envt','envw','mf'],camp:[]};
+function tilesUI(gst,hm,hc){const l=gst?['map','cap']:OPTM[G.mode];$('tiles').hidden=!l.length||(gst&&!hm);$('tiles').innerHTML=l.map(k=>`<button data-opt="${k}"${gst?' disabled':''}><small>${OPTN[k]()}</small><b>${gst?k==='map'?MAPN(hm):hc?'占领据点':'歼灭战':OPTV[k]()}</b></button>`).join('')}
+function cardUI(){const n=fleet.length,used=fleet.reduce((a,f)=>a+entryCost(f),0),B=budget(),P=PRESETS[fkey(G.mode)],o={};for(const f of fleet)o[f.s]=(o[f.s]||0)+1;
+ $('fcN').textContent=preName(curP(fkey(G.mode)),P.sel);$('fcL').textContent=n?Object.entries(o).sort((a,b)=>SHIPS[b[0]].cost-SHIPS[a[0]].cost).map(([k,c])=>SHIPS[k].n+(c>1?` ×${c}`:'')).join('、'):'舰队还是空的，点这里编组';
+ $('fcB').style.width=Math.min(100,used/B*100)+'%';$('fcT').textContent=`${n} / ${capN()} 艘 · ${fmt(used)} / ${fmt(B)} 点`;const bad=G.mode==='pvp'?ruleBad(fleet,rules()):0;$('fcE').textContent=used>B?'超出预算':bad?`${bad} 艘不符合规则`:''}
+let lastFocus=null;
+function openOpt(k){lastFocus=document.activeElement;for(const e of document.querySelectorAll('[data-op]'))e.hidden=e.dataset.op!==k;$('optH').textContent=OPTN[k]();$('optp').hidden=false;const b=document.querySelector('.optb');b.scrollTop=0;const c=document.querySelector(`[data-op="${k}"] [aria-pressed=true]`)||$('optX');c.focus({preventScroll:true})}
+function openFleet(v){lastFocus=document.activeElement;fleetView(v||(fleet.length?'f':'s'));$('fleetp').hidden=false;$('fleetX').focus({preventScroll:true});requestAnimationFrame(drawPreviews)}
+function fleetView(v){$('pgb').dataset.v=v;for(const b of document.querySelectorAll('[data-ft]'))b.setAttribute('aria-pressed',String(b.dataset.ft===v));requestAnimationFrame(drawPreviews)}
+const PANELS=['optp','helpp','fleetp'];
+function closePanel(id){$(id).hidden=true;if(lastFocus&&lastFocus.isConnected)lastFocus.focus({preventScroll:true});else if(id==='optp')$('tiles').querySelector('button')?.focus({preventScroll:true})}
+const closePanels=()=>{for(const id of PANELS)$(id).hidden=true};
+const optDone=()=>{if(!$('optp').hidden)closePanel('optp')};
 function lobbyUI(){
- $('aiBox').hidden=G.mode==='pvp'||G.mode==='camp';$('sbBox').hidden=$('szBox').hidden=G.mode!=='sb';$('sbNote').hidden=G.mode!=='sb';$('pvpBox').hidden=G.mode!=='pvp';$('campBox').hidden=G.mode!=='camp';$('mapBox').hidden=G.mode==='camp';$('fleetEd').hidden=G.mode==='camp';
- $('tutBtn').classList.toggle('new',!prof.tut);$('tutNote').textContent=prof.tut?'随时可以重玩教程。':'第一次玩？跟着教程熟悉操作，首次完成奖励 300 银币。';
+ $('pvpBox').hidden=G.mode!=='pvp';$('campBox').hidden=G.mode!=='camp';$('fleetBtn').hidden=G.mode==='camp';$('tutNote').hidden=!!prof.tut||G.mode==='pvp';$('tileNote').hidden=true;
+ if(G.mode!=='camp')cardUI();else tilesUI();
  if(G.mode==='camp'){campUI();const st=$('start');st.textContent='开始任务';st.disabled=!campOpen(campSide,campSel[campSide]);return}
  const st=$('start'),gst=G.mode==='pvp'&&NET.r&&NET.mode==='guest',hp=gst?hostPeer():null,hm=hp&&hp.presence&&hp.presence.mp;
- for(const b of document.querySelectorAll('[data-map],[data-et],[data-ew],[data-mf],[data-cm]'))b.disabled=!!gst;
- $('mapNote').textContent=gst?`由房主选择${hm?'：'+MAPN(hm):''}${hp&&hp.presence&&hp.presence.cm?' · '+capNm():''}`:G.mode==='pvp'?(NET.r&&NET.mode==='host'&&MAP2.includes(mapSel)&&NET.sl.filter(Boolean).length>1?'这张海图只支持 2 人，开始时会随机换一张。':'3–4 人对战使用大型地图、四角出生；两岸夹海的海图只用于 2 人对战。'):'';
- if(G.mode!=='pvp'){st.textContent=G.mode==='sb'?'沙盒出击':'出击';st.disabled=!fleet.length;return}
+ if(gst&&!$('optp').hidden)optDone();tilesUI(gst,hm,hp&&hp.presence&&hp.presence.cm);
+ $('mapNote').textContent=G.mode==='pvp'?'3–4 人对战使用大型地图、四角出生；两岸夹海的海图只用于 2 人对战。':'';
+ const tn=gst?'战斗设置由房主选择。':G.mode==='pvp'&&NET.r&&NET.mode==='host'&&MAP2.includes(mapSel)&&NET.sl.filter(Boolean).length>1?'这张海图只支持 2 人，开始时会随机换一张。':G.mode==='sb'?'沙盒：战舰和导弹全部免费，不发银币。':'';$('tileNote').textContent=tn;$('tileNote').hidden=!tn;
+ if(G.mode!=='pvp'){st.textContent=!fleet.length?'编组舰队':G.mode==='sb'?'沙盒出击':'出击';st.disabled=false;return}
  const msg=$('pvpMsg');
  if(!NET.capDone){msg.textContent='正在连接联机服务…';$('pvpJoin').hidden=true}
  else if(!NET.cap){msg.textContent='当前无法联机：需要登录 Claude，并且是被邀请打开本页（公开链接的访客无法联机）。';$('pvpJoin').hidden=true}
@@ -3204,10 +3272,10 @@ function lobbyUI(){
  const fOf=p=>validFleet(p&&p.presence&&Array.isArray(p.presence.f)?p.presence.f:[],1e9),rows=[];let ci=0;
  for(let ls=0;ls<4;ls++){const peer=ls?sl[ls-1]:null,p=ls?ps.find(x=>x.peer===peer):(host?null:hp),mine=ls===(host?0:me),present=ls===0?(host||!!hp):!!p;
   const f=mine?fleet:fOf(p),used=f.reduce((a,x)=>a+entryCost(x),0),B=clamp(+bud[ls]||BUDGET,500,30000),bad=present?ruleBad(f,rules()):0;
-  rows.push({ls,present,mine,col:present?SLOTC[ci++]:'transparent',name:(ls?`玩家 ${ls+1}`:'房主')+(mine?' · 你':''),info:present?`${f.length} 艘 · ${used} / ${B} 点${used>B?' · 超出预算':''}${bad?` · ${bad} 艘不符合规则`:''}`:'空位 · 等待加入…',over:present&&used>B,bad,B,n:f.length})}
+  rows.push({ls,present,mine,col:present?SLOTC[ci++]:'transparent',name:(ls?`玩家 ${ls+1}`:'房主')+(mine?' · 你':''),info:present?`${f.length} 艘 · ${used} / ${B} 点${used>B?' · 超出预算':''}${bad?` · ${bad} 艘不符合规则`:''}`:'',over:present&&used>B,bad,B,n:f.length})}
  const sig=JSON.stringify(rows),ae=document.activeElement;
  if(sig!==NET.whoSig&&!(ae&&ae.dataset&&ae.dataset.bud!=null)){NET.whoSig=sig;
-  $('who').innerHTML=rows.map(r=>`<div class="pl${r.present?'':' empty'}"><i style="background:${r.col}"></i><span class="pn"><b>${r.name}</b><small class="${r.over||r.bad?'bad':''}">${r.info}</small></span>${r.present?(host?`<label class="pb"><input type="number" inputmode="numeric" min="500" max="30000" step="100" data-bud="${r.ls}" value="${r.B}" aria-label="${r.name}的预算"><small>点</small></label>`:`<b class="pbv">${r.B}</b>`):''}</div>`).join('')}
+  const vac=rows.filter(r=>!r.present).length;$('who').innerHTML=rows.filter(r=>r.present).map(r=>`<div class="pl"><i style="background:${r.col}"></i><span class="pn"><b>${r.name}</b><small class="${r.over||r.bad?'bad':''}">${r.info}</small></span>${r.present?(host?`<label class="pb"><input type="number" inputmode="numeric" min="500" max="30000" step="100" data-bud="${r.ls}" value="${r.B}" aria-label="${r.name}的预算"><small>点</small></label>`:`<b class="pbv">${r.B}</b>`):''}</div>`).join('')+(vac?`<p class="vac">${vacT(vac)}</p>`:'')}
  if(!host){const b=pvpBud();if(b!==NET.lastBud){NET.lastBud=b;fleetUI();return}}
  ruleUI(host);
  const act=rows.filter(r=>r.present),n=act.length;
@@ -3227,7 +3295,7 @@ function startDemo(regen){resetWorld();OW=[];EN=[];AW=[];EW=[];OWA=[];ENA=[];AWF
  AW=SH[0].wing.slice(0,2);AW.forEach((q,i)=>{q.state='fly';q.fuel=999;q.x=cx;q.y=cy;q.order={type:'move',x:cx+(i?-160:160),y:cy-60};q.ox=q.order.x;q.oy=q.order.y});
  SM.push({x:cx-260,y:cy-60,R:90,r:90,t:3,T:1e9,side:0},{x:cx-200,y:cy-40,R:80,r:80,t:3,T:1e9,side:0})}
 function fitH1(){const h=document.querySelector('.hin h1');if(!h)return;h.style.fontSize='';const w=h.clientWidth,sw=h.scrollWidth;if(w&&sw>w){const fs=parseFloat(getComputedStyle(h).fontSize);h.style.fontSize=Math.max(22,Math.floor(fs*w/sw*.98))+'px'}}
-function showHangar(){G.pvp=false;G.rules=null;setEnv('day','clear',false);setPace();requestAnimationFrame(fitH1);if(G.saveDiff!=null){diff=G.saveDiff;G.saveDiff=null}G.tut=null;G.aim=null;$('coach').hidden=true;document.querySelectorAll('.hl').forEach(e=>e.classList.remove('hl'));G.phase='hangar';G.paused=false;auVol();G.net='off';G.pvp=false;G.rules=null;document.body.classList.remove('battle');$('hangar').hidden=false;$('end').hidden=$('repp').hidden=true;$('pause').hidden=true;G.spec=false;startDemo(setWorld(6000));NET.built=false;adds();requestAnimationFrame(drawPreviews)}
+function showHangar(){G.pvp=false;G.rules=null;setEnv('day','clear',false);setPace();requestAnimationFrame(fitH1);if(G.saveDiff!=null){diff=G.saveDiff;G.saveDiff=null}G.tut=null;G.aim=null;$('coach').hidden=true;document.querySelectorAll('.hl').forEach(e=>e.classList.remove('hl'));G.phase='hangar';G.paused=false;auVol();G.net='off';G.pvp=false;G.rules=null;document.body.classList.remove('battle');$('hangar').hidden=false;closePanels();$('end').hidden=$('repp').hidden=true;$('pause').hidden=true;G.spec=false;startDemo(setWorld(6000));NET.built=false;adds();requestAnimationFrame(drawPreviews)}
 
 // ---------- input ----------
 function pickU(list,w){let b=null,bd=Infinity;for(const u of list){const d=hyp(u.x-w.x,u.y-w.y),tol=u.kind==='air'?Math.max(40,34/scale):Math.max(u.C.L*.6,30/scale);if(d<tol&&d<bd){bd=d;b=u}}return b}
@@ -3312,16 +3380,23 @@ $('quit').addEventListener('click',()=>{if(G.pvp)surrender();else showHangar()})
 $('again').addEventListener('click',()=>{if(G.pvp)return;const sc=G.scn;if(sc&&sc.camp)startAI(campScn(sc.camp.side,sc.camp.i));else if(sc)startAI(tutScn());else startAI()});
 $('next').addEventListener('click',()=>{const n=G.nextM;if(!n)return;campSel[n.side]=n.i;startAI(campScn(n.side,n.i))});
 $('home').addEventListener('click',()=>{showHangar()});
-$('start').addEventListener('click',()=>{const st=$('start');if(st.disabled)return;st.textContent='生成海图…';st.disabled=true;setTimeout(()=>{try{if(G.mode==='camp')startAI(campScn(campSide,campSel[campSide]));else if(G.mode!=='pvp')startAI();else if(NET.mode==='host')startHost()}finally{if(G.phase==='hangar')lobbyUI()}},40)});
+$('start').addEventListener('click',()=>{const st=$('start');if(st.disabled)return;if(!fleet.length&&(G.mode==='ai'||G.mode==='sb')){openFleet('s');return}st.textContent='生成海图…';st.disabled=true;setTimeout(()=>{try{if(G.mode==='camp')startAI(campScn(campSide,campSel[campSide]));else if(G.mode!=='pvp')startAI();else if(NET.mode==='host')startHost()}finally{if(G.phase==='hangar')lobbyUI()}},40)});
 $('modes').addEventListener('click',e=>{const b=e.target.closest('[data-mode]');if(!b)return;setMode(b.dataset.mode);if(G.mode==='pvp'&&!NET.capDone&&!NET.capStarted){NET.capStarted=true;netCap()}adds()});
-$('mapBox').addEventListener('click',e=>{const b=e.target.closest('[data-map]');if(!b||b.disabled)return;mapSel=b.dataset.map;if(G.phase==='hangar'&&MAPS[mapSel])startDemo(true);fleetUI()});
+$('mapBox').addEventListener('click',e=>{const b=e.target.closest('[data-map]');if(!b||b.disabled)return;mapSel=b.dataset.map;if(G.phase==='hangar'&&MAPS[mapSel])startDemo(true);fleetUI();optDone()});
 const setSbBud=v=>{sbBud=clamp(Math.round((+v||sbBud)/100)*100,500,30000);$('sbIn').value=sbBud;const n=cleanFleet();if(n)toast(`预算降低，移除了 ${n} 艘超出预算的舰艇`);fleetUI()};
-$('mapBox').addEventListener('click',e=>{const b=e.target.closest('[data-et],[data-ew],[data-mf],[data-cm]');if(!b||b.disabled)return;const d=b.dataset;if(d.cm!=null){capM=+d.cm;store.set('capm',capM);fleetUI();return}if(d.et){envT=d.et;store.set('envt',envT)}else if(d.ew){envW=d.ew;store.set('envw',envW)}else{mfSel=+d.mf;store.set('mf',mfSel)}fleetUI()});
-$('sizes').addEventListener('click',e=>{const b=e.target.closest('[data-size]');if(b){sbSize=+b.dataset.size;fleetUI()}});
+$('mapBox').addEventListener('click',e=>{const b=e.target.closest('[data-et],[data-ew],[data-mf],[data-cm]');if(!b||b.disabled)return;const d=b.dataset;if(d.cm!=null){capM=+d.cm;store.set('capm',capM);fleetUI();optDone();return}if(d.et){envT=d.et;store.set('envt',envT)}else if(d.ew){envW=d.ew;store.set('envw',envW)}else{mfSel=+d.mf;store.set('mf',mfSel)}fleetUI();optDone()});
+$('sizes').addEventListener('click',e=>{const b=e.target.closest('[data-size]');if(b){sbSize=+b.dataset.size;fleetUI();optDone()}});
 $('sbBox').addEventListener('click',e=>{const b=e.target.closest('[data-sbd]');if(b)setSbBud(sbBud+(+b.dataset.sbd))});$('sbIn').addEventListener('change',e=>setSbBud(e.target.value));
-$('diffs').addEventListener('click',e=>{const b=e.target.closest('[data-d]');if(b){diff=+b.dataset.d;fleetUI()}});
-$('tabs').addEventListener('click',e=>{const b=e.target.closest('[data-tab]');if(b){tab=b.dataset.tab;adds()}});
-$('adds').addEventListener('click',e=>{const b=e.target.closest('button');if(!b||b.disabled)return;const d=b.dataset;
+$('diffs').addEventListener('click',e=>{const b=e.target.closest('[data-d]');if(b){diff=+b.dataset.d;fleetUI();optDone()}});
+$('tabs').addEventListener('click',e=>{const b=e.target.closest('[data-tab]');if(b){tab=b.dataset.tab;shopOpen='';adds();$('colS').scrollTop=0}});
+$('tiles').addEventListener('click',e=>{const b=e.target.closest('[data-opt]');if(b&&!b.disabled)openOpt(b.dataset.opt)});
+$('fleetBtn').addEventListener('click',()=>openFleet());$('fleetX').addEventListener('click',()=>closePanel('fleetp'));$('fleetOk').addEventListener('click',()=>closePanel('fleetp'));
+$('ftabs').addEventListener('click',e=>{const b=e.target.closest('[data-ft]');if(b)fleetView(b.dataset.ft)});
+$('helpBtn').addEventListener('click',()=>{lastFocus=$('helpBtn');$('helpp').hidden=false;$('helpX').focus({preventScroll:true})});$('helpX').addEventListener('click',()=>closePanel('helpp'));$('optX').addEventListener('click',()=>closePanel('optp'));
+for(const id of['optp','helpp'])$(id).addEventListener('click',e=>{if(e.target===e.currentTarget)closePanel(id)});
+addEventListener('keydown',e=>{if(e.key!=='Escape'||G.phase!=='hangar'||KEYWAIT)return;const id=PANELS.find(id=>!$(id).hidden);if(id&&['settings','rankp','goldp'].every(q=>$(q).hidden)){e.preventDefault();closePanel(id)}});
+$('tutNote').addEventListener('click',()=>$('tutBtn').click());
+$('adds').addEventListener('click',e=>{const b=e.target.closest('button');if(!b||b.disabled)return;const d=b.dataset;if(d.ex){shopTap(d.ex);return}
  if(d.add){const k=d.add;if(!owns(k)||fleet.length>=capN()||(G.mode==='pvp'&&!ruleShip(k,rules())))return;if(SHIPS[k].fl&&fleet.some(x=>SHIPS[x.s].fl)){toast('每次作战只能带一艘旗舰');return}const used=fleet.reduce((a,x)=>a+entryCost(x),0),u=isFree()?[0,0,0]:[...lvOf(k)];while(upSum(u)&&used+SHIPS[k].cost+upPts(k)*upSum(u)>budget())u[u.indexOf(Math.max(...u))]--;
   const cn=SHIPS[k].fl?1:clamp(+d.n||1,1,Math.max(1,capN()-fleet.length));for(let i=0;i<cn;i++)fleet.push({s:k,w:SHIPS[k].c==='cv'?defWing(SHIPS[k].slots):null,m:'',u:u.slice()});fleetUI();toast(cn>1?`${cn} 艘${SHIPS[k].n}加入舰队`:`${SHIPS[k].n}加入舰队${upSum(u)?`（升级 ${u.join('/')}）`:''}`)}
  else if(d.buy){const S=SHIPS[d.buy];if(owns(d.buy))return;if(S.gd){if(prof.gold<S.gd)return;prof.gold-=S.gd}else{if(prof.coins<S.pr)return;prof.coins-=S.pr}prof.own.push(d.buy);saveProf();adds();toast(`已解锁${S.n}`);buzz(30)}
@@ -3329,14 +3404,14 @@ $('adds').addEventListener('click',e=>{const b=e.target.closest('button');if(!b|
  else if(d.bm){const M=MSL[d.bm];if(hasM(d.bm)||prof.coins<M.pr)return;prof.coins-=M.pr;prof.msl.push(d.bm);saveProf();adds();toast(`已解锁${M.n}`);buzz(30)}});
 $('natf').addEventListener('click',e=>{const b=e.target.closest('[data-nat]');if(!b||b.disabled)return;natSel=b.dataset.nat==='all'?'all':+b.dataset.nat;adds()});
 $('presets').addEventListener('click',e=>{const b=e.target.closest('[data-ps]');if(!b)return;const k=fkey(G.mode),P=PRESETS[k],i=+b.dataset.ps;if(i===P.sel)return;curP(k).f=fleet;P.sel=i;fleet=(curP(k).f||[]).slice();const n=cleanFleet();fleetUI();toast(`已切换到「${preName(curP(k),i)}」${n?`，移除了 ${n} 艘超出上限、超出预算或不可用的舰艇`:''}`)});
-{const pn=e=>{const k=fkey(G.mode),P=PRESETS[k];curP(k).name=e.target.value.trim().slice(0,12);const b=document.querySelector(`#presets [data-ps="${P.sel}"] b`);if(b)b.textContent=preName(curP(k),P.sel);store.set('presets',PRESETS)};
+{const pn=e=>{const k=fkey(G.mode),P=PRESETS[k];curP(k).name=e.target.value.trim().slice(0,12);const b=document.querySelector(`#presets [data-ps="${P.sel}"] b`);$('fcN').textContent=preName(curP(k),P.sel);if(b)b.textContent=preName(curP(k),P.sel);store.set('presets',PRESETS)};
  $('pname').addEventListener('input',pn);$('pname').addEventListener('change',pn)}
 $('fl').addEventListener('change',e=>{const t=e.target;if(!t.dataset||t.dataset.cp==null)return;const f=fleet[+t.dataset.cp];if(!f)return;f.cp=t.value&&capOK(t.value)?t.value:'';fleetUI()});
 $('fl').addEventListener('click',e=>{const b=e.target.closest('button');if(!b||b.disabled)return;const d=b.dataset;
  if(d.wi!=null){const f=fleet[+d.wi],S=SHIPS[f.s],w=normWing(f.w,S.slots),j=+d.wt,n=w[0]+w[1]+w[2];if(+d.dv>0){if(n>=S.slots)return;w[j]++}else{if(w[j]<=0||n<=1)return;w[j]--}f.w=w}
  else if(d.mi!=null){const f=fleet[+d.mi],m=d.m;const used=fleet.reduce((a,x)=>a+entryCost(x),0)-entryCost(f)+entryCost({s:f.s,m,u:f.u});if(used>budget()){toast('预算不够装这种导弹');return}f.m=m}
  else if(d.ui!=null){const f=fleet[+d.ui],j=+d.ut,mx=lvOf(f.s)[j],u=normUpg(f.u);let nx=u[j]+1;if(nx>mx)nx=0;else{const used=fleet.reduce((a,x)=>a+entryCost(x),0)+upPts(f.s);if(used>budget()){toast('预算不够，这项升级回到 0 级');nx=0}}u[j]=nx;f.u=u}
- else if(d.fx!=null)fxOpen=+d.fx;else if(d.rm!=null){fleet.splice(+d.rm,1);fxOpen=-1}else return;fleetUI()});
+ else if(d.fx!=null)fxOpen=fxOpen===+d.fx?-1:+d.fx;else if(d.rm!=null){fleet.splice(+d.rm,1);fxOpen=-1}else return;fleetUI()});
 $('clrF').addEventListener('click',()=>{const n=fleet.length;fleet=[];fxOpen=-1;fleetUI();toast(`已清空 ${n} 艘舰艇`)});
 $('mkRoom').addEventListener('click',()=>netJoin(String(1000+Math.floor(Math.random()*9000)),'host'));
 $('jnRoom').addEventListener('click',()=>{const v=$('code').value.trim();if(!/^\d{4}$/.test(v)){toast('请输入 4 位房间号');return}netJoin(v,'guest')});
