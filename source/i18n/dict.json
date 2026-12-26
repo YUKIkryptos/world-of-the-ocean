@@ -319,69 +319,9 @@
 "Hard",
 "ハード"
 ],
-"长风": [
-"Longwind",
-"疾風"
-],
-"破浪": [
-"Wavebreaker",
-"荒波"
-],
-"惊涛": [
-"Stormsurge",
-"大波"
-],
-"远望": [
-"Farsight",
-"遠雷"
-],
-"凌霄": [
-"Skyreach",
-"青空"
-],
-"海燕": [
-"Petrel",
-"海燕"
-],
-"雷霆": [
-"Thunder",
-"雷鳴"
-],
-"怒涛": [
-"Fury",
-"怒涛"
-],
-"鲲鹏": [
-"Leviathan",
-"大鷲"
-],
-"青龙": [
-"Azure Dragon",
-"青龍"
-],
-"白虎": [
-"White Tiger",
-"白虎"
-],
 "玄武": [
 "Black Tortoise",
 "玄武"
-],
-"朱雀": [
-"Vermilion Bird",
-"朱雀"
-],
-"天枢": [
-"Polaris",
-"北斗"
-],
-"定海": [
-"Steadfast",
-"白波"
-],
-"镇岳": [
-"Bulwark",
-"富士"
 ],
 "自动": [
 "Auto",
@@ -654,10 +594,6 @@
 "中央火山岛挡住航线": [
 "A central volcano blocks the route",
 "中央の火山島が航路をふさぐ"
-],
-"{0}号{1}": [
-"{1} \"{0}\"",
-"{0}（{1}）"
 ],
 "手动舰载机模式：请选中中队再下令": [
 "Manual aircraft mode: select a squadron and give it orders",

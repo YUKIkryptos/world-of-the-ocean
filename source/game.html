@@ -181,7 +181,7 @@ body.battle .hud{display:block}
 .capc.lock{opacity:.6}.capc .cav{width:48px;height:48px;border-radius:50%;display:grid;place-items:center;font-size:22px;font-weight:800;color:#fff;background:var(--c);border:2px solid rgba(255,255,255,.35)}
 .capc b{font-size:16px}.capc small{color:var(--soft);font-size:12px}.capc p{margin:4px 0;font-size:13px;line-height:1.5}
 .capc ul{margin:2px 0 4px;padding-left:18px;font-size:13px;line-height:1.5}.capc .clv{font-size:13px;display:grid;gap:3px}.capc .lockt{color:#ffd27a}
-.cpk{display:flex;align-items:center;gap:8px;font-size:14px;flex-wrap:wrap}.cpk select{flex:1;min-width:0;min-height:44px;border-radius:10px;border:2px solid rgba(255,255,255,.25);background:#13324a;color:#fff;font-size:14px;padding:0 8px}
+.cpk{display:flex;align-items:center;gap:8px;font-size:14px;width:100%;max-width:460px;min-width:0}.cpk select{flex:1;min-width:0;width:0;text-overflow:ellipsis;min-height:44px;border-radius:10px;border:2px solid rgba(255,255,255,.25);background:#13324a;color:#fff;font-size:14px;padding:0 8px}
 .cpk.camp{margin-top:10px}
 .lockt{color:#ffd27a;font-size:13px;margin:4px 0}
 .ac{display:grid;gap:6px;align-content:start;padding:10px;border-radius:16px;background:rgba(255,255,255,.06);border:2px solid rgba(255,255,255,.1)}
@@ -232,7 +232,7 @@ i.cw{font-style:normal;color:#ffd27a;font-weight:700}
 .upg b{font-size:14px}.upg i{font-style:normal;color:#ffd27a;letter-spacing:2px;font-size:11px}
 .upg small{font-size:12px;color:var(--soft)}
 .fr{grid-template-columns:28px minmax(0,1fr) 44px}.fr.fold{grid-template-columns:28px minmax(0,1fr) auto 44px}
-.fx{grid-column:2/-1;display:grid;gap:6px;padding:0 6px 6px 0;justify-items:start}
+.fx{grid-column:2/-1;display:grid;grid-template-columns:minmax(0,1fr);gap:6px;padding:0 6px 6px 0;justify-items:start}
 .fx .seg{flex-wrap:wrap}
 .wg{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
 .ug{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
@@ -517,7 +517,7 @@ function i18nDOM(){document.documentElement.lang=LANG==='zh'?'zh-CN':LANG;docume
  const w=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT),L=[];while(w.nextNode())L.push(w.currentNode);
  for(const n of L){if(n.parentElement&&n.parentElement.closest('[data-noi],script,style'))continue;const t=n.nodeValue.trim();if(t&&/[\u3400-\u9fff]/.test(t)){const r=T(t);if(r!==t)n.nodeValue=n.nodeValue.replace(t,r)}}
  for(const el of document.querySelectorAll('[aria-label],[placeholder]'))for(const a of['aria-label','placeholder']){const v=el.getAttribute(a);if(v&&/[\u3400-\u9fff]/.test(v))el.setAttribute(a,T(v))}}
-const $=id=>document.getElementById(id),VERSION='1.2.1';for(const e of document.querySelectorAll('.ver'))e.textContent='v'+VERSION;
+const $=id=>document.getElementById(id),VERSION='1.2.2';for(const e of document.querySelectorAll('.ver'))e.textContent='v'+VERSION;
 const cv=$('cv'),ctx=cv.getContext('2d'),mm=$('mm'),mx=mm.getContext('2d');
 let FK=12;const PI=Math.PI,TAU=PI*2,KM=60,KN=.85,RK=1.2,TK=.8,MV=.78;let WORLD=6000,WS=WORLD/4800,FN=WORLD/FK;
 const clamp=(v,a,b)=>v<a?a:v>b?b:v,rnd=(a,b)=>a+Math.random()*(b-a),hyp=Math.hypot;
@@ -1527,8 +1527,6 @@ const UPG=[{n:'火力',e:'装填 −5% · 伤害 +5%'},{n:'装甲',e:'血量 +6%
 const normUpg=u=>Array.isArray(u)?[0,1,2].map(i=>clamp(u[i]|0,0,3)):[0,0,0];
 const DIFF=[{n:'简单',bud:2200,err:1.8,dm:.7,cd:1.4,rw:.8,ms:0},{n:'普通',bud:3000,err:1.4,dm:.85,cd:1.2,rw:1,ms:.25},{n:'困难',bud:3800,err:1.1,dm:1,cd:1,rw:1.4,ms:.45},{n:'极难',bud:6000,err:.9,dm:1.15,cd:.9,rw:2,ms:.6,cw:1,up:2},{n:'不可能',bud:8500,err:.7,dm:1.35,cd:.8,rw:3,ms:.8,cw:1,up:3}];
 const PLK=Object.keys(SHIPS).filter(k=>!SHIPS[k].hid),STARTER=PLK.filter(k=>!SHIPS[k].pr&&!SHIPS[k].gd&&!SHIPS[k].fl);
-const NAMES=['长风','破浪','惊涛','远望','凌霄','海燕','雷霆','怒涛','鲲鹏','青龙','白虎','玄武','朱雀','天枢','定海','镇岳'];
-const snm=i=>NAMES[i%16]+(i<16?'':' '+((i/16|0)+1));
 const BUDGET=3000,MAXN=16,MAXSB=40,GHOST=40,FOGS=540,FOGA=360,FOGSUB=240;
 const AMMO=['auto','ap','he'],AMMON={auto:'自动',ap:'穿甲',he:'高爆'},STS=['deck','fly','rtb','rearm'],TAG=['','核心区','跳弹','过穿'];
 const ammoN=s=>s.ammo==='he'&&s.C.W.gun&&s.C.W.gun.sap?'半穿甲':AMMON[s.ammo];
@@ -2088,7 +2086,7 @@ addEventListener('click',e=>{if(e.target.closest&&e.target.closest('button,[role
 const MSND={tor:'alarmT',msl:'alarmM',mod:'klaxon',mineh:'klaxon',minef:'spot',sunk:'lost',cvs:'lost',kill:'kill',ecvs:'kill',esm:'radar',radar:'ping',disc:'spot',drad:'spot',dsub:'ping',air:'spot',smk:'hiss',bst:'boost',dc:'repair',mn:'mine',win:'kill',owin:'kill',lose:'lost',olose:'lost',sql:'lost',att:'ack',patrol:'ack',ammo:'ack',swon:'ack',arr:'kill',capG:'kill',capL:'lost',capE:'spot',capW:'klaxon',capM:'spot',capH:'klaxon',swin:'kill',slose:'lost'};
 
 // ---------- messages ----------
-const nm=(i)=>{const s=OW[i];return s?`${s.name}号${s.C.n}`:''},sqn=j=>{const q=AW[j];return q?q.type==='hl'?q.name:q.name+'中队':''};
+const nm=i=>OW[i]?OW[i].C.n:'',sqn=j=>{const q=AW[j];return q?q.type==='hl'?q.name:q.name+'中队':''};
 const attN=k=>k==='A'?'敌方机群':k==='S'?'敌方潜艇':SHIPS[k]?'敌方'+SHIPS[k].n:(CD[k]||{size:''}).size+'目标';
 const MSGS={manair:()=>'手动舰载机模式：请选中中队再下令',mslt:()=>'导弹要点在已发现的敌舰上',mtor:([n,cd])=>n?`${n} 艘舰艇发射鱼雷${cd?`，${cd} 艘还在装填`:''}`:cd?`鱼雷还在装填（${cd} 艘）`:'选中的舰艇没有鱼雷',mmsl:([n,cd,far])=>n?`${n} 艘舰艇发射导弹${far?`，${far} 艘超出射程`:''}`:far?'目标超出导弹射程':cd?'导弹还在装填或已打光':'选中的舰艇没有反舰导弹',tor:()=>'注意：敌方鱼雷来袭！',msl:()=>'注意：敌方导弹来袭！',esm:()=>'截获敌方雷达信号！',spot:n=>`${n} 个我方单位被敌方雷达发现`,sunk:i=>`${nm(i)}被击沉`,kill:k=>`击沉敌方${(SHIPS[k]||{}).n||'战舰'}！`,
  air:()=>'发现敌方机群！',raid:()=>'敌机来袭！',sql:j=>`${sqn(j)}全军覆没`,fuel:j=>`${sqn(j)}燃油不足，返航`,crash:j=>`${sqn(j)}燃油耗尽坠海`,scr:n=>`${n} 个战斗机中队紧急起飞拦截`,
@@ -2564,7 +2562,7 @@ function genEnemy(){if(G.sandbox)return genSbEnemy();const NMX=MAXN,D=DIFF[diff]
 const blockR=n=>{const c=Math.ceil(Math.sqrt(n*1.7));return Math.hypot(c*115,Math.ceil(n/c)*160)/2};
 function spawnFleet(list,side,bx,by,a0){const px=-Math.sin(a0),py=Math.cos(a0),fx=Math.cos(a0),fy=Math.sin(a0),n=list.length,big=n>16,cols=big?Math.ceil(Math.sqrt(n*1.7)):Math.ceil(n/2),rows=big?Math.ceil(n/cols):2;
  if(big){const m=blockR(n)*.8+60;bx=clamp(bx,m,WORLD-m);by=clamp(by,m,WORLD-m)}
- const ships=list.map((f,i)=>mkShip(f,side,0,0,a0,snm(i),i));
+ const ships=list.map((f,i)=>mkShip(f,side,0,0,a0,'',i));
  const order=[...ships.keys()].sort((i,j)=>(ships[i].cls==='cv'?1:0)-(ships[j].cls==='cv'?1:0));
  order.forEach((si,k)=>{const s=ships[si],col=big?k%cols:Math.floor(k/2),row=big?Math.floor(k/cols)-(rows-1)/2:k%2;s.x=bx+px*(col-(cols-1)/2)*115-fx*row*160;s.y=by+py*(col-(cols-1)/2)*115-fy*row*160;const q=toWater(s.x,s.y,s.C.L*.6);s.x=q.x;s.y=q.y});
  return ships}
@@ -2697,10 +2695,9 @@ function endGame(win,why){G.phase='end';if(G.net!=='guest')for(const s of SH)s.l
 const REP={t:1,k:'d'};
 const sum=a=>a.reduce((x,y)=>x+y,0),logD=l=>sum(l.d),logF=l=>sum(l.f.slice(0,6)),logH=l=>sum(l.h.slice(0,6)),pct=(h,f)=>f?Math.round(h/f*100)+'%':'–';
 const logV=l=>logD(l)+l.sp*.5+l.cp*4000+l.a*300;
-const repName=s=>s.side===1&&s.name?nm(s.idx):s.C.n;
 function repBest(){let b=null;for(const s of OW)if(s.log&&(!b||logV(s.log)>logV(b.log)))b=s;return b&&logV(b.log)>0?b:null}
 function repUI(){if(G.phase!=='end')return;const b=repBest();$('mvp').hidden=!b;$('repBtn').hidden=!SH.length;
- if(b){const l=b.log;$('mvpN').textContent=repName(b);$('mvpD').textContent=[`伤害 ${fmt(R(logD(l)))}`,logF(l)?`命中率 ${pct(logH(l),logF(l))}`:'',l.k?`击沉 ${l.k}`:'',l.sp>=1?`侦察 ${fmt(R(l.sp))}`:'',l.cp?`占点 ${l.cp}`:'',l.a?`击落 ${l.a}`:''].filter(Boolean).join(' · ')}
+ if(b){const l=b.log;$('mvpN').textContent=b.C.n;$('mvpD').textContent=[`伤害 ${fmt(R(logD(l)))}`,logF(l)?`命中率 ${pct(logH(l),logF(l))}`:'',l.k?`击沉 ${l.k}`:'',l.sp>=1?`侦察 ${fmt(R(l.sp))}`:'',l.cp?`占点 ${l.cp}`:'',l.a?`击落 ${l.a}`:''].filter(Boolean).join(' · ')}
  if($('repp').hidden)return;
  if(!TEAMS.includes(REP.t))REP.t=1;const TN=t=>t===1?'我方':G.pvp?SLOTN[(shipsOf(t)[0]||{}).slot|0]:'敌方';
  $('repT').innerHTML=[...TEAMS].sort((a,b)=>(b===1)-(a===1)).map(t=>`<button data-rt="${t}" aria-pressed="${t===REP.t}">${TN(t)}</button>`).join('');
@@ -2711,7 +2708,7 @@ function repUI(){if(G.phase!=='end')return;const b=repBest();$('mvp').hidden=!b;
  const V={d:logD,h:l=>logF(l)?logH(l)/logF(l):-1,s:l=>l.sp,k:l=>l.k+logD(l)*1e-9}[REP.k];
  $('repL').innerHTML=L.sort((a,b)=>V(b.log)-V(a.log)).map(s=>{const l=s.log,rows=LOGN.map((n,i)=>l.d[i]>=1||l.f[i]?[n,[i===7||l.d[i]>=1?fmt(R(l.d[i])):'0',i<7&&l.f[i]?(i===6?`布设 ${l.f[6]} · 触发 ${l.h[6]}`:`命中 ${l.h[i]} / ${l.f[i]}（${pct(l.h[i],l.f[i])}）`):''].filter(Boolean).join(' · ')]:null).filter(Boolean);
   if(l.a)rows.push(['击落飞机和导弹',l.a]);if(l.cp)rows.push(['占领据点',`${l.cp} 次`]);rows.push(['承受伤害',fmt(R(l.tk))]);
-  return`<details data-g="${s.gid}" class="${finOf(s)?'':'out'}"${op.has(String(s.gid))?' open':''}><summary class="rpg"><span><b>${s.C.n}</b><small>${s.side===1&&s.name?s.name+' · ':''}${finOf(s)?`剩余血量 ${finOf(s)}%`:`${mmss(l.dt)} 沉没`}</small></span><span>${fmt(R(logD(l)))}</span><span>${pct(logH(l),logF(l))}</span><span>${fmt(R(l.sp))}</span><span>${l.k}</span></summary><dl>${rows.map(([a,b])=>`<dt>${a}</dt><dd>${b}</dd>`).join('')}</dl></details>`}).join('')}
+  return`<details data-g="${s.gid}" class="${finOf(s)?'':'out'}"${op.has(String(s.gid))?' open':''}><summary class="rpg"><span><b>${s.C.n}</b><small>${finOf(s)?`剩余血量 ${finOf(s)}%`:`${mmss(l.dt)} 沉没`}</small></span><span>${fmt(R(logD(l)))}</span><span>${pct(logH(l),logF(l))}</span><span>${fmt(R(l.sp))}</span><span>${l.k}</span></summary><dl>${rows.map(([a,b])=>`<dt>${a}</dt><dd>${b}</dd>`).join('')}</dl></details>`}).join('')}
 $('repBtn').addEventListener('click',()=>{REP.t=1;$('repp').hidden=false;repUI();document.querySelector('.repb').scrollTop=0});$('repX').addEventListener('click',()=>{$('repp').hidden=true});
 $('repT').addEventListener('click',e=>{const b=e.target.closest('[data-rt]');if(b){REP.t=+b.dataset.rt;repUI()}});$('repC').addEventListener('click',e=>{const b=e.target.closest('[data-rk]');if(b){REP.k=b.dataset.rk;repUI()}});
 // online battles keep running behind the menu; giving up withdraws your fleet, a host who already lost can close the room
@@ -3051,7 +3048,7 @@ let bTo=0,tTo=0;
 function banner(t,s){$('bt').textContent=t;$('bs').textContent=s||'';const b=$('banner');b.classList.remove('show');void b.offsetWidth;b.classList.add('show');clearTimeout(bTo);bTo=setTimeout(()=>b.classList.remove('show'),3200)}
 function toast(t){if(!t)return;const e=$('toast');e.textContent=t;e.classList.add('show');clearTimeout(tTo);tTo=setTimeout(()=>e.classList.remove('show'),1800)}
 function qState(q){if(q.n<=0)return q.state==='rearm'&&q.cv&&!q.cv.dead&&q.cv.res>0?`重建 ${Math.ceil(q.rt)}s`:'已损失';if(q.state==='deck')return'待命';if(q.state==='rearm')return`整备 ${Math.ceil(q.rt)}s`;if(q.state==='rtb')return'返航';return q.order&&q.order.type==='attack'?'出击':q.type==='hl'?(q.hov?'声呐搜索':'飞行中'):'巡逻'}
-function buildRoster(){RU=[...OW,...AW];$('roster').innerHTML=OW.map((u,i)=>`<button class="rc" data-i="${i}" aria-label="${u.name} ${u.C.n}"><span class="tr">${u.C.SR?'<span class="rd"></span>':''}<span class="gp"></span></span><b>${u.C.fl?'★ ':''}${u.C.n}</b><small></small><i><u></u></i></button>`).join('');RC=[...$('roster').children];SYS.sig=null;$('sys').innerHTML=''}
+function buildRoster(){RU=[...OW,...AW];$('roster').innerHTML=OW.map((u,i)=>`<button class="rc" data-i="${i}" aria-label="${u.C.n}"><span class="tr">${u.C.SR?'<span class="rd"></span>':''}<span class="gp"></span></span><b>${u.C.fl?'★ ':''}${u.C.n}</b><small></small><i><u></u></i></button>`).join('');RC=[...$('roster').children];SYS.sig=null;$('sys').innerHTML=''}
 const SYS={sig:null,el:{},q:[]};
 function sysModel(){const sel=selected(),ss=sel.filter(u=>u.kind==='ship'),it=[],hw=k=>ss.some(s=>s.weps.some(w=>w.k===k));
  if(ss.length)it.push('dcp');
@@ -3170,12 +3167,12 @@ function fleetUI(){
  for(const b of document.querySelectorAll('[data-tab]'))b.setAttribute('aria-pressed',String(b.dataset.tab===tab));
  for(const b of document.querySelectorAll('[data-mode]'))b.setAttribute('aria-pressed',String(b.dataset.mode===G.mode));
  for(const b of document.querySelectorAll('[data-add]'))b.disabled=used+SHIPS[b.dataset.add].cost*(+b.dataset.n||1)>B||fleet.length>=capN();const ru=rules();
- const fold=fleet.length>16;$('fl').innerHTML=fleet.length?fleet.map((f,i)=>{const S=SHIPS[f.s],lv=normUpg(f.u),mx=lvOf(f.s),pp=upPts(f.s),mo=S.bm||!ru.ml?[]:MSLK.filter(m=>hasM(m)&&MSL[m].cls.includes(S.c)),nok=!ruleShip(f.s,ru);let ex=nok?`<p class="rno">${ruleNo()}</p>`:'',fb='';if(!fold||fxOpen===i){
-  if(S.c==='cv'){const w=normWing(f.w,S.slots),n=w[0]+w[1]+w[2];ex+=`<div class="wg" role="group" aria-label="${snm(i)}的舰载机编成">${WT.map((t,j)=>`<span class="st"><span>${AIR[t].full}</span><button data-wi="${i}" data-wt="${j}" data-dv="-1" aria-label="${snm(i)}减少一个${AIR[t].full}中队" ${w[j]<=0||n<=1?'disabled':''}>−</button><b>${w[j]}</b><button data-wi="${i}" data-wt="${j}" data-dv="1" aria-label="${snm(i)}增加一个${AIR[t].full}中队" ${n>=S.slots?'disabled':''}>＋</button></span>`).join('')}<small>已用 ${n} / ${S.slots} 个中队位</small></div>`}
-  if(ru.cp){const opts=CAPK.filter(id=>capOK(id)&&(id===f.cp||!fleet.some(x=>x.cp===id)));ex+=`<label class="cpk">舰长<select data-cp="${i}" aria-label="${snm(i)}的舰长"><option value="">无舰长</option>${opts.map(id=>`<option value="${id}"${id===f.cp?' selected':''}>${capLabel(id)}${capFit(id,f)?'':'（对此舰无效）'}</option>`).join('')}</select></label>`}
-  if(ru.up)ex+=`<div class="ug" role="group" aria-label="${snm(i)}的升级">${UPG.map((U,j)=>`<button data-ui="${i}" data-ut="${j}" ${mx[j]?'':'disabled'} aria-label="${snm(i)}${U.n}：当前 ${lv[j]} 级，最高 ${mx[j]} 级，每级 ${pp} 点，点击切换"><b>${U.n}</b><i>${'●'.repeat(lv[j])}${'○'.repeat(mx[j]-lv[j])}${'·'.repeat(3-mx[j])}</i></button>`).join('')}<small>${mx.some(x=>x)?`每级 ${pp} 点${upSum(lv)?` · 已用 ${pp*upSum(lv)} 点`:''}`:'升级未解锁：在战舰卡片里用银币解锁'}</small></div>`;
-  if(mo.length)ex+=`<div class="seg" role="group" aria-label="${snm(i)}的导弹">${['',...mo].map(m=>`<button data-mi="${i}" data-m="${m}" aria-pressed="${(f.m||'')===m}">${m?`${MSL[m].sn} +${MSL[m].pts}`:'无导弹'}</button>`).join('')}</div>`}else fb=`<button class="fxb" data-fx="${i}" aria-label="${adjNm(snm(i))}">${adjT()}</button>`;
-  return`<div class="fr${fb?' fold':''}"><span class="fn">${i+1}</span><span class="fc"><b>${snm(i)} · ${S.fl?'★ ':''}${S.n}</b><small>${CD[S.c].n} · ${entryCost(f)} 点${ru.up&&lv.some(x=>x)?` · 升级 ${lv.join('/')}`:''}</small></span>${fb}<button class="rm" data-rm="${i}" aria-label="移除${snm(i)}">×</button>${ex?`<div class="fx">${ex}</div>`:''}</div>`}).join(''):'<p class="empty">舰队还是空的，从上面加入战舰。</p>';
+ const fold=fleet.length>16;$('fl').innerHTML=fleet.length?fleet.map((f,i)=>{const S=SHIPS[f.s],lv=normUpg(f.u),mx=lvOf(f.s),pp=upPts(f.s),mo=S.bm||!ru.ml?[]:MSLK.filter(m=>hasM(m)&&MSL[m].cls.includes(S.c)),nok=!ruleShip(f.s,ru);const sl=`${i+1} ${S.n}`;let ex=nok?`<p class="rno">${ruleNo()}</p>`:'',fb='';if(!fold||fxOpen===i){
+  if(S.c==='cv'){const w=normWing(f.w,S.slots),n=w[0]+w[1]+w[2];ex+=`<div class="wg" role="group" aria-label="${sl}的舰载机编成">${WT.map((t,j)=>`<span class="st"><span>${AIR[t].full}</span><button data-wi="${i}" data-wt="${j}" data-dv="-1" aria-label="${sl}减少一个${AIR[t].full}中队" ${w[j]<=0||n<=1?'disabled':''}>−</button><b>${w[j]}</b><button data-wi="${i}" data-wt="${j}" data-dv="1" aria-label="${sl}增加一个${AIR[t].full}中队" ${n>=S.slots?'disabled':''}>＋</button></span>`).join('')}<small>已用 ${n} / ${S.slots} 个中队位</small></div>`}
+  if(ru.cp){const opts=CAPK.filter(id=>capOK(id)&&(id===f.cp||!fleet.some(x=>x.cp===id)));ex+=`<label class="cpk">舰长<select data-cp="${i}" aria-label="${sl}的舰长"><option value="">无舰长</option>${opts.map(id=>`<option value="${id}"${id===f.cp?' selected':''}>${capLabel(id)}${capFit(id,f)?'':'（对此舰无效）'}</option>`).join('')}</select></label>`}
+  if(ru.up)ex+=`<div class="ug" role="group" aria-label="${sl}的升级">${UPG.map((U,j)=>`<button data-ui="${i}" data-ut="${j}" ${mx[j]?'':'disabled'} aria-label="${sl}${U.n}：当前 ${lv[j]} 级，最高 ${mx[j]} 级，每级 ${pp} 点，点击切换"><b>${U.n}</b><i>${'●'.repeat(lv[j])}${'○'.repeat(mx[j]-lv[j])}${'·'.repeat(3-mx[j])}</i></button>`).join('')}<small>${mx.some(x=>x)?`每级 ${pp} 点${upSum(lv)?` · 已用 ${pp*upSum(lv)} 点`:''}`:'升级未解锁：在战舰卡片里用银币解锁'}</small></div>`;
+  if(mo.length)ex+=`<div class="seg" role="group" aria-label="${sl}的导弹">${['',...mo].map(m=>`<button data-mi="${i}" data-m="${m}" aria-pressed="${(f.m||'')===m}">${m?`${MSL[m].sn} +${MSL[m].pts}`:'无导弹'}</button>`).join('')}</div>`}else fb=`<button class="fxb" data-fx="${i}" aria-label="${adjNm(sl)}">${adjT()}</button>`;
+  return`<div class="fr${fb?' fold':''}"><span class="fn">${i+1}</span><span class="fc"><b>${S.fl?'★ ':''}${S.n}</b><small>${CD[S.c].n} · ${entryCost(f)} 点${ru.up&&lv.some(x=>x)?` · 升级 ${lv.join('/')}`:''}</small></span>${fb}<button class="rm" data-rm="${i}" aria-label="移除${sl}">×</button>${ex?`<div class="fx">${ex}</div>`:''}</div>`}).join(''):'<p class="empty">舰队还是空的，从上面加入战舰。</p>';
  curP(fkey(G.mode)).f=fleet;store.set('presets',PRESETS);store.set('diff',diff);store.set('mode',G.mode);store.set('sbbud',sbBud);store.set('sbsize',sbSize);store.set('map',mapSel);pushLobby();lobbyUI();drawPreviews()}
 const misEnv=M=>{const e=M.ev||['day','clear'];return[TODS[e[0]].n,WTHS[e[1]].n,M.mf?'有水雷区':''].filter(Boolean).map(x=>T(x)).join(' · ')};
 function campUI(){const side=campSide,C=CAMP[side];if(campSel[side]==null||!campOpen(side,campSel[side]))campSel[side]=campFirst(side);const sel=campSel[side];

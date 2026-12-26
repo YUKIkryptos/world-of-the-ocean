@@ -1,7 +1,7 @@
 {
   "name": "world-of-the-ocean",
   "productName": "The World of the Ocean",
-  "version": "1.2.1",
+  "version": "1.2.2",
   "description": "海战世界 — naval RTS",
   "main": "main.js",
   "private": true,
