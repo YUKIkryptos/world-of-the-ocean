@@ -6662,5 +6662,281 @@
 "：山本五十六、尼米兹、东乡平八郎、邓世昌等 29 位历史人物，来自八个国家，各有两项专长（例如航空、鱼雷、主炮、损管、潜航、操舵）。在「我的舰队」里给舰艇指派舰长（每名舰长每场只能指挥一艘），剧情任务可以选带队舰长，由他指挥「我方」名单里的第一艘舰。参加人机对战或剧情任务后舰长获得经验，最高 10 级，等级越高加成越大。沙盒和联机对战可以使用全部舰长，按 10 级计算。": [
 ": 29 historical figures from eight nations, such as Yamamoto Isoroku, Nimitz, Tōgō Heihachirō and Deng Shichang. Each has two specialities (for example aviation, torpedoes, main guns, damage control, diving or steering). Assign captains to ships in “My fleet” (each captain commands one ship per battle); in the campaign you pick one captain, who commands the first ship in the “Your side” list. Captains gain experience in battles against the AI and in campaign missions, up to level 10, and their bonuses grow with the level. Sandbox and online battles can use every captain at level 10.",
 "：山本五十六、ニミッツ、東郷平八郎、鄧世昌など、8か国の歴史上の人物29人。それぞれ得意分野が2つある（航空、魚雷、主砲、応急修理、潜航、操舵など）。「マイ艦隊」で艦に配属し（1戦につき1人1隻）、キャンペーンでは艦長を1人選び、その艦長が「味方」の一覧の最初の艦を指揮する。AI戦とキャンペーンで経験値を得て最大レベル10まで上がり、レベルが高いほど効果も大きい。サンドボックスとオンライン対戦では全員をレベル10で使える。"
+],
+"海岸炮台": [
+"Coastal battery",
+"沿岸砲台"
+],
+"建在岸边的炮台，不能移动，鱼雷对它无效。": [
+"A gun battery on the shore. It cannot move, and torpedoes have no effect on it.",
+"岸に築かれた砲台。動かず、魚雷は効かない。"
+],
+"限时 {0} 分钟": [
+"{0}-minute limit",
+"制限時間 {0} 分"
+],
+"让至少 {0} 艘战舰抵达东北角的目标区域": [
+"Get at least {0} warships to the target area in the north-east",
+"戦闘艦 {0} 隻以上を北東の目標海域に到達させる"
+],
+"击沉全部敌方潜艇": [
+"Sink every enemy submarine",
+"敵潜水艦をすべて撃沈"
+],
+"摧毁全部海岸炮台": [
+"Destroy every coastal battery",
+"沿岸砲台をすべて破壊"
+],
+"摧毁一座海岸炮台！": [
+"Coastal battery destroyed!",
+"沿岸砲台を破壊！"
+],
+"还剩 1 分钟！": [
+"1 minute left!",
+"残り 1 分！"
+],
+"时间到了，目标还没有完成": [
+"Time is up and the objective was not met",
+"時間切れ。目標を達成できませんでした"
+],
+"剩下的战舰不够完成突围了": [
+"Too few warships are left to break out",
+"突破に必要な数の艦が残っていません"
+],
+"护航": [
+"Escort",
+"護衛"
+],
+"运输船队要穿过这片海域。清出航道，别让敌舰靠近它们。": [
+"A convoy has to cross these waters. Clear the way and keep enemy ships off the transports.",
+"輸送船団がこの海域を通る。航路を切り開き、敵艦を近づけるな。"
+],
+"突围": [
+"Breakout",
+"包囲突破"
+],
+"舰队被包围了。不必全歼敌人，把足够多的战舰送出去就算成功。": [
+"Your fleet is surrounded. You don't have to sink everyone; getting enough warships out is a win.",
+"艦隊が包囲された。敵を全滅させる必要はない。十分な数の艦を脱出させれば成功だ。"
+],
+"限时歼灭": [
+"Timed battle",
+"時間内に撃滅"
+],
+"击沉旗舰": [
+"Sink the flagship",
+"旗艦を撃沈"
+],
+"敌方旗舰就在舰队里。击沉它，任务就完成。": [
+"The enemy flagship is with this fleet. Sink it and the mission is complete.",
+"敵の旗艦がこの艦隊にいる。沈めれば任務完了だ。"
+],
+"截击运输队": [
+"Convoy raid",
+"船団襲撃"
+],
+"敌方运输队正在通过，在它们离开之前全部击沉。": [
+"An enemy convoy is passing through. Sink every transport before it gets away.",
+"敵の輸送船団が通過中だ。逃げられる前にすべて沈めよ。"
+],
+"坚守": [
+"Hold out",
+"防衛"
+],
+"援军正在赶来。在他们到达之前守住运输船。": [
+"Help is on the way. Protect the transports until it arrives.",
+"味方の増援が向かっている。到着するまで輸送船を守り抜け。"
+],
+"猎潜": [
+"Submarine hunt",
+"潜水艦狩り"
+],
+"敌方潜艇群潜伏在这片海域。用驱逐舰的深水炸弹和反潜直升机把它们找出来。": [
+"A pack of enemy submarines is hiding here. Find them with your destroyers' depth charges and ASW helicopters.",
+"敵潜水艦の群れがこの海域に潜んでいる。駆逐艦の爆雷と対潜ヘリで見つけ出せ。"
+],
+"对岸炮击": [
+"Shore bombardment",
+"対地砲撃"
+],
+"岸上的炮台封锁了航道。炮台不能移动，但威力很大，鱼雷对它们无效。": [
+"Batteries on the shore block the channel. They cannot move but hit hard, and torpedoes have no effect on them.",
+"岸の砲台が航路をふさいでいる。動けないが火力は高く、魚雷は効かない。"
+],
+"不能使用航母": [
+"No carriers",
+"空母は使用不可"
+],
+"不能使用潜艇": [
+"No submarines",
+"潜水艦は使用不可"
+],
+"只能使用二战舰船": [
+"WWII ships only",
+"第二次世界大戦の艦のみ"
+],
+"最多 8 艘战舰": [
+"8 ships at most",
+"最大 8 隻"
+],
+"升级无效": [
+"Upgrades off",
+"強化は無効"
+],
+"雷达和水听失灵": [
+"Radar and hydrophone out",
+"レーダーとソナーが故障"
+],
+"不能使用鱼雷": [
+"No torpedoes",
+"魚雷は使用不可"
+],
+"不能放烟幕": [
+"No smoke",
+"煙幕は使用不可"
+],
+"水雷密布": [
+"Dense minefields",
+"機雷が多い"
+],
+"敌舰性能更强": [
+"Stronger enemy ships",
+"敵艦の性能が高い"
+],
+"完成任务": [
+"Complete the mission",
+"任務を達成する"
+],
+"在 {0} 分钟内完成": [
+"Finish within {0} minutes",
+"{0} 分以内に達成する"
+],
+"至少击沉 {0} 艘敌舰": [
+"Sink at least {0} enemy ships",
+"敵艦を {0} 隻以上撃沈する"
+],
+"损失不超过 {0} 艘战舰": [
+"Lose no more than {0} warships",
+"損失を {0} 隻以下に抑える"
+],
+"编队里没有符合条件的战舰": [
+"No ship in your line-up meets the conditions",
+"条件に合う艦が編成にありません"
+],
+"连续完成 {0} 天，另得 {1} 银币": [
+"{0}-day streak: +{1} silver",
+"{0} 日連続達成：+{1} 銀貨"
+],
+"任务 +{0}": [
+"Mission +{0}",
+"任務 +{0}"
+],
+"剩余 {0}": [
+"{0} left",
+"残り {0}"
+],
+"银币 ×{0}": [
+"Silver ×{0}",
+"銀貨 ×{0}"
+],
+"{0}:{1} 后更新": [
+"New in {0}:{1}",
+"更新まで {0}:{1}"
+],
+"任务说明": [
+"Briefing",
+"任務内容"
+],
+"、{0} ×{1}": [
+", {0} ×{1}",
+"、{0} ×{1}"
+],
+"任务说明和双方兵力": [
+"Briefing and forces",
+"任務内容と両軍の戦力"
+],
+"已连续完成 {0} 天": [
+"{0}-day streak",
+"{0} 日連続達成中"
+],
+"每天完成一次，连续天数越多奖励越高": [
+"Complete one every day; longer streaks pay more",
+"毎日達成すると、連続日数に応じて報酬が増えます"
+],
+"{0}：{1} 颗星": [
+"{0}: {1} stars",
+"{0}：星 {1} つ"
+],
+"今天完成另得 {0} 银币": [
+"complete today's for +{0} silver",
+"今日達成すると +{0} 銀貨"
+],
+"任务列表": [
+"Mission list",
+"任務リスト"
+],
+"换一批": [
+"New missions",
+"入れ替える"
+],
+"{0} 艘不能参加这个任务": [
+"{0} can't take part",
+"{0} 隻は参加できません"
+],
+"最好带上驱逐舰": [
+"Bring destroyers",
+"駆逐艦を推奨"
+],
+"开始挑战": [
+"Start challenge",
+"挑戦する"
+],
+"任务模式": [
+"Missions",
+"ミッ​ション"
+],
+"任务类型": [
+"Mission type",
+"ミッションの種類"
+],
+"每日挑战": [
+"Daily challenge",
+"デイリーチャレンジ"
+],
+"随机任务": [
+"Random missions",
+"ランダム任務"
+],
+"：在「任务模式」里，每次有三个任务可选，用「我的舰队」出战：护航、突围、限时歼灭、击沉旗舰、截击运输队、坚守、猎潜、对岸炮击。很多任务带有特殊条件，例如不能使用航母、雷达失灵、水雷密布；条件越多、难度越高，奖励越多。不符合条件的战舰会留在港内。完成一个任务后会换上新的，也可以随时点「换一批」。": [
+": under “Missions” you can choose from three missions and fight them with “My fleet”: escort, breakout, timed battle, sink the flagship, convoy raid, hold out, submarine hunt and shore bombardment. Many have special conditions, such as no carriers, radar out or dense minefields; more conditions and a higher difficulty pay more. Ships that don't meet the conditions stay in port. A completed mission is replaced by a new one, and “New missions” swaps all three at any time.",
+"：「ミッション」では 3 つの任務から選び、「マイ艦隊」で出撃する。種類は護衛、包囲突破、時間内に撃滅、旗艦を撃沈、船団襲撃、防衛、潜水艦狩り、対地砲撃。空母使用不可、レーダー故障、多数の機雷といった特別な条件が付くことも多く、条件が多いほど、難易度が高いほど報酬が増える。条件に合わない艦は港に残る。達成した任務は新しいものに替わり、「入れ替える」でいつでも 3 つとも替えられる。"
+],
+"：每天 0 点更换（按你设备的时间），所有玩家同一天遇到的舰队、敌人、海图和条件都相同。舰队由任务指定，不需要解锁。每天最多拿 3 颗星，每颗星的银币只发一次，可以反复挑战补齐；周末更难，奖励是平时的 1.5 倍。每天至少完成一次就能累计连续天数，连续奖励每天多 50 银币，最高 350。": [
+": changes at midnight (your device's time). Everyone gets the same fleet, enemies, map and conditions on the same day. The fleet is provided, so nothing has to be unlocked. You can earn up to 3 stars a day; each star pays silver once, and you can retry as often as you like to collect the rest. Weekends are harder and pay 1.5 times as much. Completing one every day builds a streak, whose bonus grows by 50 silver a day up to 350.",
+"：毎日 0 時に更新される（端末の時刻）。同じ日なら全プレイヤーが同じ艦隊・敵・マップ・条件で戦う。艦隊は用意されているので、艦を解放していなくても遊べる。1 日に最大 3 つの星を獲得でき、銀貨は星ごとに 1 回だけもらえる。何度でも挑戦して残りの星を取れる。週末は難しくなり、報酬は 1.5 倍。毎日 1 回達成すると連続日数が増え、連続ボーナスは 1 日ごとに 50 銀貨ずつ、最大 350 まで増える。"
+],
+"：对岸炮击任务的目标，位置从一开始就标在地图上。炮台不能移动，主炮射程约 14.5 km，开火或你靠近到 9 km 以内时才看得清。鱼雷对它无效，用主炮、炸弹机或反舰导弹攻击。": [
+": the targets of shore bombardment missions, marked on the map from the start. They cannot move; their guns reach about 14.5 km, and you can only see and hit them once they fire or you come within 9 km. Torpedoes have no effect, so use guns, dive bombers or anti-ship missiles.",
+"：対地砲撃任務の目標で、位置は最初からマップに表示される。動かず、主砲の射程は約 14.5 km。発砲したとき、または 9 km 以内に近づいたときに発見できる。魚雷は効かないので、主砲・爆撃機・対艦ミサイルで攻撃する。"
+],
+"击沉至少 {0} 艘敌舰": [
+"Sink at least {0} enemy ships",
+"敵艦を {0} 隻以上撃沈"
+],
+"侦察报告的目标": [
+"Target reported by scouts",
+"偵察報告の目標"
+],
+"侦察报告：地图上标出了目标的大致位置": [
+"Scout report: the target's rough position is marked on the map",
+"偵察報告：目標のおおよその位置をマップに表示しました"
+],
+"敌方援军正在赶来，必须在他们到达之前重创眼前的舰队。": [
+"Enemy reinforcements are on the way. Break the fleet in front of you before they arrive.",
+"敵の増援が向かっている。到着する前に目の前の艦隊に大きな損害を与えよ。"
+],
+"{0} · {1} · 发现敌人 {2}": [
+"{0} · {1} · Spotted {2}",
+"{0}・{1}・発見 {2}"
 ]
 }
