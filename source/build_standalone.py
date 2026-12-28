@@ -10,7 +10,7 @@ def rep(a,b,cnt=1):
 # 1. online help: no Claude accounts, a shared server address instead
 a=s[s.index('      <p>最多 4 人。先用分享按钮'):]
 a=a[:a.index('</p>')+4]
-rep(a,'      <p>最多 4 人。所有人使用同一个联机服务器（上方已经填好，一般不用改），一人创建房间，把房间号发给其他人加入。联机对战可以使用全部舰船和导弹，升级可直接用到 3 级（仍占用点数）；房主可以分别设置每个人的预算，也可以在「房间规则」里规定手动或自动发射鱼雷、允许使用的舰船等。3–4 人时使用大型地图，各自从一个角出发，混战到只剩一方。联机对战不发银币。对战由房主的设备计算，房主请保持游戏在前台。</p>')
+rep(a,'      <p>最多 4 人。所有人使用同一个联机服务器（上方已经填好，一般不用改），一人创建房间，把房间号发给其他人加入。房主选择混战、2V2 组队或合作。联机对战可以使用全部舰船和导弹，升级可直接用到 3 级（仍占用点数）；房主可以分别设置每个人的预算，也可以在「房间规则」里规定手动或自动发射鱼雷、允许使用的舰船等。混战和 2V2 不发银币，合作会发。对战由房主的设备计算，房主请保持游戏在前台。</p>')
 rep('      <div class="row"><claude-share></claude-share></div>\n','')
 # 2. server address field
 rep('''      <p id="pvpMsg">正在连接联机服务…</p>''','''      <p id="pvpMsg">正在连接联机服务…</p>
@@ -25,7 +25,7 @@ async function netJoin(code,mode,again){
  if(!NET.cap){toast('当前无法联机');return}
  if(NET.busy)return;const my=NET.busy={t:Date.now(),again:!!again},tick=setInterval(()=>{if(NET.busy===my)busyText()},1000);
  try{await netLeave(true);lobbyUI();const r=await NET.cap.join('nutao-'+code);if(NET.busy!==my){r.leave().catch(()=>{});return}
-  NET.busy=null;NET.r=r;NET.mode=mode;NET.code=code;NET.sl=[null,null,null];NET.pr={};NET.ch={};NET.gc=null;NET.built=false;NET.cfgId=0;const since=Date.now();
+  NET.busy=null;NET.r=r;NET.mode=mode;NET.code=code;NET.sl=[null,null,null];NET.tm=[0,1,1,0];NET.tw={};NET.myT=null;NET.pr={};NET.ch={};NET.gc=null;NET.built=false;NET.cfgId=0;const since=Date.now();
   r.onPeers(()=>{lobbyTick();lobbyUI()},()=>{const bt=G.phase==='battle'&&G.pvp,retry=!bt&&(!again||Date.now()-since>15000);toast('联机连接中断');netLeave();if(bt)endGame(false,'联机连接中断');else if(retry)netJoin(code,mode,true)});pushLobby();lobbyUI()}
  catch(e){if(NET.busy===my){NET.busy=null;const f=SRVERR[e&&e.code];toast(f?f():'连不上联机服务器，请检查服务器地址');lobbyUI()}}
  finally{clearInterval(tick)}}

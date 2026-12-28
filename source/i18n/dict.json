@@ -3127,10 +3127,6 @@
 "Flagships",
 "旗艦"
 ],
-"：人机对战、剧情任务和新手教程会获得经验，从海军学员一路晋升到海军五星上将（美国海军军衔）。每次晋升奖励银币，并解锁新的舰长和旗舰。沙盒和联机对战不计经验。": [
-": AI battles, campaign missions and the tutorial earn XP, taking you from Midshipman all the way to Fleet Admiral (US Navy ranks). Every promotion pays silver and unlocks new captains and flagships. Sandbox and online battles give no XP.",
-"：AI戦、キャンペーン、チュートリアルで経験値を得て、士官候補生から元帥（米海軍の階級）まで昇進する。昇進ごとに銀貨が得られ、新しい艦長と旗艦が解放される。サンドボックスとオンライン対戦では経験値は得られない。"
-],
 "：山本五十六、尼米兹等 11 位历史人物，各有两项专长。在「我的舰队」里给舰艇指派舰长（每名舰长每场只能指挥一艘），剧情任务可以选带队舰长。参加人机对战或剧情任务后舰长获得经验，最高 10 级，等级越高加成越大。沙盒和联机对战可以使用全部舰长，按 10 级计算。": [
 ": 11 historical figures such as Yamamoto Isoroku and Chester Nimitz, each with two specialties. Assign captains to ships under \"My fleet\" (each captain commands one ship per battle); campaign missions let you pick a lead captain. Captains earn XP in AI battles and campaign missions, up to level 10, and higher levels give bigger bonuses. Sandbox and online battles let you use every captain at level 10.",
 "：山本五十六やニミッツなど11人の歴史上の人物で、それぞれ2つの専門を持つ。「マイ艦隊」で艦に艦長を配属し（1人の艦長は1戦につき1隻まで）、キャンペーンでは指揮艦長を選べる。AI戦やキャンペーンで経験値を得て最大レベル10まで上がり、レベルが高いほどボーナスが大きい。サンドボックスとオンライン対戦では全艦長をレベル10で使える。"
@@ -3734,18 +3730,6 @@
 "3–4 人对战使用大型地图、四角出生；海峡和沙漠海湾只用于 2 人对战。": [
 "3–4 player battles use a large map with corner starts; Strait and Desert Gulf are 2-player only.",
 "3〜4人対戦は大型マップで四隅から出撃。海峡と砂漠の湾は2人対戦専用。"
-],
-"最多 4 人。先用分享按钮，以好友的 Claude 账号邀请对方（通过公开链接打开的访客连不上房间）。然后大家同时打开本页，一人创建房间，把房间号发给其他人加入。联机对战可以使用全部舰船和导弹，升级可直接用到 3 级（仍占用点数）；房主可以分别设置每个人的预算。3–4 人时使用大型地图，各自从一个角出发，混战到只剩一方。联机对战不发银币。对战由房主的设备计算，房主请保持本页在前台。": [
-"Up to 4 players. Use the Share button to invite friends with their Claude accounts (visitors via a public link can't join rooms). Then everyone opens this page, one person creates a room and sends the room number to the others. Online battles allow every ship and missile, and upgrades go straight to level 3 (they still cost points); the host can set each player's budget separately. With 3–4 players the map is large and everyone starts from a corner, fighting until one side is left. Online battles give no silver. The battle runs on the host's device, so the host should keep this page in the foreground.",
-"最大4人。共有ボタンで友だちのClaudeアカウントを招待します（公開リンクの訪問者はルームに入れません）。全員がこのページを開き、1人がルームを作って番号を他の人に伝えます。オンライン対戦では全艦・全ミサイルを使え、強化はレベル3まで使えます（ポイントは消費）。ホストは各プレイヤーの予算を個別に設定できます。3〜4人では大型マップになり、各自が四隅から出撃して最後の1勢力になるまで戦います。オンライン対戦では銀貨は得られません。対戦はホストの端末で計算されるので、ホストはこのページを前面に表示したままにしてください。"
-],
-"：2–4 人，使用全部舰船和导弹，房主可分别设置每个人的预算。3–4 人时使用大型地图、从四个角出发，混战到只剩一方；先被全歼的房主会进入观战。联机对战不发银币。": [
-": 2–4 players with every ship and missile; the host can set each player's budget separately. With 3–4 players the map is large and everyone starts from a corner, fighting until one side is left; a host whose fleet is wiped out keeps watching as a spectator. Online battles give no silver.",
-"：2〜4人で全艦・全ミサイルを使用。ホストは各プレイヤーの予算を個別に設定できる。3〜4人では大型マップで四隅から出撃し、最後の1勢力になるまで戦う。先に全滅したホストは観戦を続ける。オンライン対戦では銀貨は得られない。"
-],
-"最多 4 人。所有人使用同一个联机服务器（上方已经填好，一般不用改），一人创建房间，把房间号发给其他人加入。联机对战可以使用全部舰船和导弹，升级可直接用到 3 级（仍占用点数）；房主可以分别设置每个人的预算。3–4 人时使用大型地图，各自从一个角出发，混战到只剩一方。联机对战不发银币。对战由房主的设备计算，房主请保持游戏在前台。": [
-"Up to 4 players. Everyone uses the same online server (already filled in above, usually no need to change it); one player creates a room and sends the room number to the others. Online battles allow every ship and missile, and upgrades up to level 3 (they still cost points); the host can set each player’s budget. With 3–4 players the large map is used, each player starts in a corner, and the battle continues until one side remains. Online battles give no silver. The battle runs on the host’s device, so the host should keep the game in the foreground.",
-"最大 4 人。全員が同じオンラインサーバーを使い（上に入力済みで、通常は変更不要です）、1 人がルームを作ってルーム番号を他の人に送ります。オンライン対戦では全艦艇とミサイルが使え、強化はレベル 3 まで可能（ポイントは消費）。ホストは各プレイヤーの予算を個別に設定できます。3〜4 人では大型マップを使い、四隅から出撃して最後の 1 陣営になるまで戦います。オンライン対戦では銀貨はもらえません。対戦はホストの端末で計算されるので、ホストはゲームを前面に表示したままにしてください。"
 ],
 "{0}一次加入 {1} 艘": [
 "Add {1} {0}",
@@ -6938,5 +6922,325 @@
 "{0} · {1} · 发现敌人 {2}": [
 "{0} · {1} · Spotted {2}",
 "{0}・{1}・発見 {2}"
+],
+"标记和信号": [
+"Marks and signals",
+"マーカーとシグナル"
+],
+"快速标记（按住）": [
+"Quick mark (hold)",
+"クイックマーカー（押しながら）"
+],
+"队友的{0}": [
+"Teammate's {0}",
+"味方の{0}"
+],
+"发得太快了，请稍等几秒": [
+"Too many signals. Wait a few seconds",
+"送信が速すぎます。数秒待ってください"
+],
+"队友：{0}。敌方舰队在{1}方向，先找到他们": [
+"Teammate: {0}. The enemy fleet is to the {1}; find it first",
+"味方：{0}。敵艦隊は{1}の方向。まず見つけ出せ"
+],
+"你独自一队。敌方舰队在{0}方向，先找到他们": [
+"You are on your own. The enemy fleet is to the {0}; find it first",
+"あなたは 1 人チーム。敵艦隊は{0}の方向。まず見つけ出せ"
+],
+"{0} 人合作 · 敌方约 {1} 艘舰艇分散在东北方向的迷雾中": [
+"{0} players together · about {1} enemy ships are scattered in the fog to the north-east",
+"{0} 人で協力・敵艦約 {1} 隻が北東の霧の中に散らばっている"
+],
+"{0} 方混战，{1}，先找到他们": [
+"Free-for-all, {0} fleets: {1}. Find them first",
+"{0} 人の個人戦。{1}。まず見つけ出せ"
+],
+"{0} 方混战，你是{1}，先找到敌人": [
+"Free-for-all, {0} fleets. You are {1}; find the enemy first",
+"{0} 人の個人戦。あなたは{1}。まず敵を見つけ出せ"
+],
+"合作作战": [
+"Co-op battle",
+"協力戦"
+],
+"西南": [
+"south-west",
+"南西"
+],
+"东北": [
+"north-east",
+"北東"
+],
+"组队对战": [
+"Team battle",
+"チーム戦"
+],
+"歼灭敌舰": [
+"Sink the enemy",
+"敵艦の全滅"
+],
+"随机目标": [
+"Random goal",
+"ランダム"
+],
+"你的舰队已全部沉没": [
+"Your fleet is lost",
+"艦隊が全滅しました"
+],
+"队友还在战斗，你仍可以在地图上标记和发信号": [
+"Your teammates fight on. You can still mark the map and send signals",
+"味方はまだ戦闘中です。マーカーやシグナルで支援できます"
+],
+"（{0}）": [
+" ({0})",
+"（{0}）"
+],
+"联机对战不会暂停。投降后，你的舰队由队友接管。": [
+"Online battles don't pause. If you surrender, a teammate takes over your fleet.",
+"オンライン対戦は一時停止しません。降伏すると、艦隊は味方が引き継ぎます。"
+],
+"你": [
+"You",
+"あなた"
+],
+" · 队友 {0}/{1}": [
+" · Team {0}/{1}",
+"・味方 {0}/{1}"
+],
+"从八种任务里随机选一种": [
+"One of the eight missions, picked at random",
+"8 種類の任務からランダムに選ぶ"
+],
+"进攻这里": [
+"Attack here",
+"ここを攻撃"
+],
+"防守这里": [
+"Defend here",
+"ここを防衛"
+],
+"在这里集合": [
+"Gather here",
+"ここに集合"
+],
+"小心这里": [
+"Watch out here",
+"ここに注意"
+],
+"侦察这里": [
+"Scout here",
+"ここを偵察"
+],
+"需要支援": [
+"Need help",
+"支援を頼む"
+],
+"收到": [
+"Roger",
+"了解"
+],
+"掩护我": [
+"Cover me",
+"援護を頼む"
+],
+"后撤": [
+"Fall back",
+"後退しよう"
+],
+"谢谢": [
+"Thanks",
+"ありがとう"
+],
+"打得好": [
+"Well played",
+"ナイス！"
+],
+"你好": [
+"Hello",
+"よろしく"
+],
+"稍等": [
+"One moment",
+"少し待って"
+],
+"再来一局": [
+"Play again?",
+"もう一戦どう？"
+],
+"集火{0}": [
+"Focus {0}",
+"{0}に集中攻撃"
+],
+"地图标记": [
+"Map marks",
+"マップのマーカー"
+],
+"清除我的标记": [
+"Clear my marks",
+"自分のマーカーを消す"
+],
+"发给队友": [
+"To your team",
+"味方に送る"
+],
+"发给所有人": [
+"To everyone",
+"全員に送る"
+],
+"点海图或小地图放置「{0}」": [
+"Tap the map or minimap to place “{0}”",
+"マップかミニマップをタップして「{0}」を置く"
+],
+"每人各自为战，打到只剩一方。": [
+"Everyone for themselves until one fleet is left.",
+"全員が敵同士。最後の 1 人になるまで戦います。"
+],
+"两队对战：队友共享视野，不会互相误伤。": [
+"Two teams. Teammates share sight and can't hurt each other.",
+"2 チームで対戦。味方とは視界を共有し、誤射もありません。"
+],
+"所有玩家一队，一起对抗电脑舰队，打完发银币和经验。": [
+"All players together against a computer fleet. Pays silver and XP.",
+"全員で協力して AI 艦隊と戦います。銀貨と経験値がもらえます。"
+],
+"B 队": [
+"Team B",
+"B チーム"
+],
+"A 队": [
+"Team A",
+"A チーム"
+],
+"给{0}换队": [
+"Move {0} to the other team",
+"{0}のチームを変える"
+],
+"换队": [
+"Switch",
+"移動"
+],
+"{0} 人 · {1}": [
+"{0} players · {1}",
+"{0} 人・{1}"
+],
+"还没有人": [
+"Nobody yet",
+"まだいません"
+],
+"每队要有 1–2 人": [
+"1–2 players per team needed",
+"各チーム 1～2 人にしてください"
+],
+"开始 {0}V{1}": [
+"Start {0}v{1}",
+"{0}対{1} を開始"
+],
+"开始合作（{0} 人）": [
+"Start co-op ({0} players)",
+"協力戦を開始（{0} 人）"
+],
+"标记": [
+"Mark",
+"マーカー"
+],
+"对战方式": [
+"Way of playing",
+"対戦形式"
+],
+"混战": [
+"Free-for-all",
+"個人戦"
+],
+"2V2 组队": [
+"2v2 teams",
+"2対2"
+],
+"合作": [
+"Co-op",
+"協力"
+],
+"合作难度": [
+"Co-op difficulty",
+"協力戦の難易度"
+],
+"敌方总点数按所有玩家舰队的点数之和计算，难度越高越多。": [
+"The enemy's points follow the points of all players' fleets together; higher difficulties get more.",
+"敵の合計ポイントは全プレイヤーの艦隊の合計で決まり、難易度が高いほど多くなります。"
+],
+"合作目标": [
+"Co-op goal",
+"協力戦の目標"
+],
+"最多 4 人。先用分享按钮，以好友的 Claude 账号邀请对方（通过公开链接打开的访客连不上房间）。然后大家同时打开本页，一人创建房间，把房间号发给其他人加入。房主选择混战、2V2 组队或合作。联机对战可以使用全部舰船和导弹，升级可直接用到 3 级（仍占用点数）；房主可以分别设置每个人的预算，也可以在「房间规则」里规定手动或自动发射鱼雷、允许使用的舰船等。混战和 2V2 不发银币，合作会发。对战由房主的设备计算，房主请保持本页在前台。": [
+"Up to 4 players. Use the Share button to invite friends with their Claude accounts (visitors via a public link can't join rooms). Then everyone opens this page, one person creates a room and sends the room number to the others. The host picks free-for-all, 2v2 teams or co-op. Online battles allow every ship and missile, and upgrades go straight to level 3 (they still cost points); the host can set each player's budget separately. Free-for-all and 2v2 give no silver; co-op does. The battle runs on the host's device, so the host should keep this page in the foreground.",
+"最大4人。共有ボタンで友だちのClaudeアカウントを招待します（公開リンクの訪問者はルームに入れません）。全員がこのページを開き、1人がルームを作って番号を他の人に伝えます。対戦形式（個人戦・2対2・協力）はホストが選びます。オンライン対戦では全艦・全ミサイルを使え、強化はレベル3まで使えます（ポイントは消費）。ホストは各プレイヤーの予算を個別に設定できます。個人戦と2対2では銀貨は得られず、協力では得られます。対戦はホストの端末で計算されるので、ホストはこのページを前面に表示したままにしてください。"
+],
+"：人机对战、剧情任务和新手教程会获得经验，从海军学员一路晋升到海军五星上将（美国海军军衔）。每次晋升奖励银币，并解锁新的舰长和旗舰。沙盒和联机对战不计经验，合作除外。": [
+": AI battles, campaign missions and the tutorial earn XP, taking you from Midshipman all the way to Fleet Admiral (US Navy ranks). Every promotion pays silver and unlocks new captains and flagships. Sandbox and online battles give no XP, except co-op.",
+"：AI戦、キャンペーン、チュートリアルで経験値を得て、士官候補生から元帥（米海軍の階級）まで昇進する。昇進ごとに銀貨が得られ、新しい艦長と旗艦が解放される。サンドボックスとオンライン対戦では経験値は得られない（協力を除く）。"
+],
+"：2–4 人，使用全部舰船和导弹，由房主选择对战方式、海图、胜利条件、时间与天气、水雷区，并分别设置每个人的预算。混战时每人各自为战：3–4 人使用大型地图、从四个角出发，打到只剩一方；先被全歼的房主会进入观战；两岸夹海的海图只用于 2 人混战。混战和 2V2 不发银币。": [
+": 2–4 players with every ship and missile. The host picks the way of playing, map, victory condition, time, weather and mines, and sets each player's budget separately. In a free-for-all everyone fights alone: with 3–4 players the map is large, everyone starts from a corner and the last fleet left wins. A host whose fleet is wiped out keeps watching as a spectator. Maps with land on both sides are only for 2-player free-for-alls. Free-for-all and 2v2 give no silver.",
+"：2～4 人で、全艦・全ミサイルを使える。対戦形式、マップ、勝利条件、時間帯と天候、機雷原、各プレイヤーの予算はホストが決める。個人戦では全員が敵同士。3～4 人なら大型マップの四隅から出撃し、最後の 1 人になるまで戦う。先に全滅したホストは観戦を続ける。両岸を陸に挟まれたマップは 2 人の個人戦専用。個人戦と 2対2 では銀貨は得られない。"
+],
+"：3–4 人分成 A、B 两队，在房间里点「换队」调整。队友从同一处出发，共享视野，不会互相误伤，地图上用不同颜色标出队友的战舰；每人只能指挥自己的舰队。自己的战舰全部沉没后，仍可以发信号帮助队友。有人投降或掉线时，他的舰队由队友接管。": [
+": 3–4 players in team A and team B; use “Switch” in the room to change teams. Teammates start side by side, share sight and can't hurt each other, and their ships are shown in another colour. You command only your own fleet. After losing all your ships you can still help with signals. If someone surrenders or drops out, a teammate takes over the fleet.",
+"：3～4 人が A・B の 2 チームに分かれて戦う。チームはルームの「移動」で変えられる。味方は同じ場所から出撃し、視界を共有し、誤射もない。味方の艦はマップ上で別の色になる。指揮できるのは自分の艦隊だけ。自分の艦が全滅しても、シグナルで味方を助けられる。誰かが降伏したり切断したりすると、その艦隊は味方が引き継ぐ。"
+],
+"：2–4 人一队对抗电脑舰队，房主选择难度和目标（歼灭、占领据点，或护航、坚守、对岸炮击等八种任务）。敌方总点数按所有玩家舰队的点数之和计算，人多敌舰也多。需要护送或守住的运输船，全队都能指挥。胜负都发银币和经验，难度越高越多。": [
+": 2–4 players together against a computer fleet. The host picks the difficulty and the goal: sink the enemy, capture points, or one of eight missions such as escort, hold out and shore bombardment. The enemy's points follow the points of all players' fleets together, so more players meet more ships. Transports that must be escorted or protected can be steered by the whole team. Win or lose, you get silver and XP, more on higher difficulties.",
+"：2～4 人で協力して AI 艦隊と戦う。難易度と目標はホストが選ぶ（敵艦の全滅、拠点占領、または護衛・防衛・対地砲撃など 8 種類の任務）。敵の合計ポイントは全プレイヤーの艦隊の合計で決まり、人数が多いほど敵艦も増える。護衛や防衛の対象の輸送船は、チームの全員が指揮できる。勝っても負けても銀貨と経験値がもらえ、難易度が高いほど多い。"
+],
+"：点小地图下方的「标记」（快捷键 O），选进攻、防守、集合、小心或侦察，再点海图或小地图放置。点在已发现的敌舰上会标成集火目标，标记跟着它移动。电脑上按住 Alt 点敌舰直接标记集火，点海面标记集合。标记保留 1 分钟，每人最多 3 个。组队和合作时，全队都能看到标记，还能发「收到」「需要支援」等信号；点左上角的信号，镜头会跳到那里。混战时标记只有自己看得到。": [
+": tap “Mark” below the minimap (key O), choose attack, defend, gather, watch out or scout, then tap the map or minimap. Placed on a detected enemy ship, the mark becomes a focus target and follows the ship. On a computer, hold Alt and click an enemy ship to focus it, or the sea to gather there. Marks stay for 1 minute, 3 per player at most. In teams and co-op the whole team sees them, and you can also send signals such as “Roger” or “Need help”; tap a signal at the top left to move the view there. In a free-for-all only you see your marks.",
+"：ミニマップの下の「マーカー」（O キー）を押し、攻撃・防衛・集合・注意・偵察から選んで、マップかミニマップをタップする。発見済みの敵艦に置くと集中攻撃の目標になり、艦と一緒に動く。パソコンでは Alt を押しながら敵艦をクリックすると集中攻撃、海面をクリックすると集合のマーカーになる。マーカーは 1 分間残り、1 人 3 つまで。チーム戦と協力では味方全員に見え、「了解」「支援を頼む」などのシグナルも送れる。左上のシグナルをタップすると、その場所へ画面が動く。個人戦では自分にしか見えない。"
+],
+"{0}舰艇 {1}/{2}{3}{4} · {5}": [
+"{0}Ships {1}/{2}{3}{4} · {5}",
+"{0}艦艇 {1}/{2}{3}{4}・{5}"
+],
+" · 飞机 {0}": [
+" · Planes {0}",
+"・機 {0}"
+],
+"预算": [
+"Budget",
+"予算"
+],
+" · 房主": [
+" · Host",
+" · ホスト"
+],
+"{0} 艘 · {1} 点{2}{3}": [
+"{0} ships · {1} pts{2}{3}",
+"{0} 隻 · {1} pt{2}{3}"
+],
+"，舰队由你接管": [
+"; you take over the fleet",
+"。艦隊はあなたが引き継ぎます"
+],
+"{0} 已离开": [
+"{0} has left",
+"{0}が退出しました"
+],
+"{0} 投降": [
+"{0} surrendered",
+"{0}が降伏しました"
+],
+"，舰队由{0} 接管": [
+"; {0} takes over the fleet",
+"。艦隊は{0}が引き継ぎます"
+],
+"作战目标": [
+"Goal",
+"作戦目標"
+],
+"最多 4 人。所有人使用同一个联机服务器（上方已经填好，一般不用改），一人创建房间，把房间号发给其他人加入。房主选择混战、2V2 组队或合作。联机对战可以使用全部舰船和导弹，升级可直接用到 3 级（仍占用点数）；房主可以分别设置每个人的预算。混战和 2V2 不发银币，合作会发。对战由房主的设备计算，房主请保持游戏在前台。": [
+"Up to 4 players. Everyone uses the same online server (already filled in above, usually no need to change it); one player creates a room and sends the room number to the others. The host picks free-for-all, 2v2 teams or co-op. Online battles allow every ship and missile, and upgrades up to level 3 (they still cost points); the host can set each player’s budget. Free-for-all and 2v2 give no silver; co-op does. The battle runs on the host’s device, so the host should keep the game in the foreground.",
+"最大 4 人。全員が同じオンラインサーバーを使い（上に入力済みで、通常は変更不要です）、1 人がルームを作ってルーム番号を他の人に送ります。対戦形式（個人戦・2対2・協力）はホストが選びます。オンライン対戦では全艦艇とミサイルが使え、強化はレベル 3 まで可能（ポイントは消費）。ホストは各プレイヤーの予算を個別に設定できます。個人戦と 2対2 では銀貨はもらえず、協力ではもらえます。対戦はホストの端末で計算されるので、ホストはゲームを前面に表示したままにしてください。"
+],
+"最多 4 人。所有人使用同一个联机服务器（上方已经填好，一般不用改），一人创建房间，把房间号发给其他人加入。房主选择混战、2V2 组队或合作。联机对战可以使用全部舰船和导弹，升级可直接用到 3 级（仍占用点数）；房主可以分别设置每个人的预算，也可以在「房间规则」里规定手动或自动发射鱼雷、允许使用的舰船等。混战和 2V2 不发银币，合作会发。对战由房主的设备计算，房主请保持游戏在前台。": [
+"Up to 4 players. Everyone uses the same online server (already filled in above, usually no need to change it); one player creates a room and sends the room number to the others. The host picks free-for-all, 2v2 teams or co-op. Online battles allow every ship and missile, and upgrades up to level 3 (they still cost points); the host can set each player’s budget. Free-for-all and 2v2 give no silver; co-op does. The battle runs on the host’s device, so the host should keep the game in the foreground.",
+"最大 4 人。全員が同じオンラインサーバーを使い（上に入力済みで、通常は変更不要です）、1 人がルームを作ってルーム番号を他の人に送ります。対戦形式（個人戦・2対2・協力）はホストが選びます。オンライン対戦では全艦艇とミサイルが使え、強化はレベル 3 まで可能（ポイントは消費）。ホストは各プレイヤーの予算を個別に設定できます。個人戦と 2対2 では銀貨はもらえず、協力ではもらえます。対戦はホストの端末で計算されるので、ホストはゲームを前面に表示したままにしてください。"
 ]
 }
