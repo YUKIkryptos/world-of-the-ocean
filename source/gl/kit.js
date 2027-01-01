@@ -1,0 +1,70 @@
+// ---------- mesh kit: everything that is three-dimensional in the game is put together from these pieces ----------
+// ship space: x forward, y port, z up, metres, z = 0 at the waterline. The finished mesh uses x forward, y up, z starboard.
+// surface kinds (k): 0 paint · 1 planks · 2 steel deck · 3 glass · 4 railing · 5 lattice · 6 wall with ports and doors · 7 row of windows · 8 missile hatches · 9 hull side · 10 plain · 11 flight deck · 12 antenna grid
+const SF={paint:0,wood:1,deck:2,glass:3,rail:4,lat:5,wall:6,win:7,vls:8,hull:9,plain:10,fdk:11,grid:12,hullp:13};
+const TAU3=Math.PI*2,HPI=Math.PI/2,lerp=(a,b,t)=>a+(b-a)*t,cl3=(v,a,b)=>v<a?a:v>b?b:v,sst=(a,b,x)=>{const t=cl3((x-a)/(b-a),0,1);return t*t*(3-2*t)};
+const hexc=h=>{const n=parseInt(h.slice(1),16);return[n>>16,n>>8&255,n&255]};
+const rng3=s=>{let a=s|0;return()=>{a|=0;a=a+0x6D2B79F5|0;let t=Math.imul(a^a>>>15,1|a);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296}};
+class Geo{
+ constructor(pal){this.pal=pal;this.nv=0;this.ni=0;this.cap=2048;this.P=new Float32Array(this.cap*3);this.N=new Float32Array(this.cap*3);this.C=new Uint8Array(this.cap*4);this.U=new Float32Array(this.cap*2);this.K=new Uint8Array(this.cap*2);this.I=new Uint32Array(6144);this.m=[1,0,0,0,0,1,0,0,0,0,1,0];this.st=[];this.fl=false;this.c=[128,128,128];this.k=0;this.t=0;this.piv=[];this.aoOff=0}
+ col(c){this.c=typeof c==='string'?(c[0]==='#'?hexc(c):this.pal[c]||[255,0,255]):c;return this}
+ // place the next pieces: position, turn (counter-clockwise from above), pitch (nose up), scale; f draws them
+ at(x,y,z,a,f,pitch=0,s=1,my=1){const o=this.m,of=this.fl,ca=Math.cos(a),sa=Math.sin(a),cp=Math.cos(pitch),sp=Math.sin(pitch),A=[ca*cp*s,-sa*s*my,-ca*sp*s,x, sa*cp*s,ca*s*my,-sa*sp*s,y, sp*s,0,cp*s,z],r=new Array(12);
+  for(let i=0;i<3;i++)for(let j=0;j<4;j++)r[i*4+j]=o[i*4]*A[j]+o[i*4+1]*A[4+j]+o[i*4+2]*A[8+j]+(j===3?o[i*4+3]:0);
+  this.m=r;if(my<0)this.fl=!of;f();this.m=o;this.fl=of;return this}
+ both(f){this.at(0,0,0,0,()=>f(1));this.at(0,0,0,0,()=>f(-1),0,1,-1);return this}   // f is drawn once as it is (port) and once mirrored
+ v(x,y,z,nx,ny,nz,u=0,w=0){if(this.nv>=this.cap)this.grow();const i=this.nv++,m=this.m,p=i*3,P=this.P,N=this.N,X=m[0]*x+m[1]*y+m[2]*z+m[3],Y=m[4]*x+m[5]*y+m[6]*z+m[7],Z=m[8]*x+m[9]*y+m[10]*z+m[11];P[p]=X;P[p+1]=Z;P[p+2]=-Y;
+  let a=m[0]*nx+m[1]*ny+m[2]*nz,b=m[4]*nx+m[5]*ny+m[6]*nz,c=m[8]*nx+m[9]*ny+m[10]*nz;const l=Math.sqrt(a*a+b*b+c*c)||1;N[p]=a/l;N[p+1]=c/l;N[p+2]=-b/l;
+  const C=this.C,q=i*4;C[q]=this.c[0];C[q+1]=this.c[1];C[q+2]=this.c[2];C[q+3]=255;this.U[i*2]=u;this.U[i*2+1]=w;this.K[i*2]=this.k;this.K[i*2+1]=this.t;return i}
+ grow(){const n=this.cap*2,g=(A,T,k)=>{const o=new T(n*k);o.set(A);return o};this.P=g(this.P,Float32Array,3);this.N=g(this.N,Float32Array,3);this.C=g(this.C,Uint8Array,4);this.U=g(this.U,Float32Array,2);this.K=g(this.K,Uint8Array,2);this.cap=n}
+ f(a,b,c){if(this.ni+3>this.I.length){const o=new Uint32Array(this.I.length*2);o.set(this.I);this.I=o}const I=this.I;I[this.ni++]=a;if(this.fl){I[this.ni++]=c;I[this.ni++]=b}else{I[this.ni++]=b;I[this.ni++]=c}}
+ // flat face of 3 or 4 corners [x,y,z], counter-clockwise from outside
+ q(a,b,c,d,uv){const ux=b[0]-a[0],uy=b[1]-a[1],uz=b[2]-a[2],w=d||c,vx=w[0]-a[0],vy=w[1]-a[1],vz=w[2]-a[2];let nx=uy*vz-uz*vy,ny=uz*vx-ux*vz,nz=ux*vy-uy*vx;if(nx*nx+ny*ny+nz*nz<1e-12&&d){const e=[c[0]-b[0],c[1]-b[1],c[2]-b[2]],g=[d[0]-c[0],d[1]-c[1],d[2]-c[2]];nx=e[1]*g[2]-e[2]*g[1];ny=e[2]*g[0]-e[0]*g[2];nz=e[0]*g[1]-e[1]*g[0]}
+  const V=(p,i)=>this.v(p[0],p[1],p[2],nx,ny,nz,uv?uv[i*2]:p[0],uv?uv[i*2+1]:p[1]),A=V(a,0),B=V(b,1),C=V(c,2);this.f(A,B,C);if(d)this.f(A,C,V(d,3));return this}
+ // flat plate with an outline [[x,y]..] (counter-clockwise), looking up, or down if dn
+ plate(o,z,dn){const Z=typeof z==='number'?()=>z:z,n=o.length,b=this.nv;for(const[x,y]of o)this.v(x,y,Z(x,y),0,0,dn?-1:1,x,y);for(const[a,c,d]of earcut3(o))dn?this.f(b+a,b+d,b+c):this.f(b+a,b+c,b+d);return this}
+ // upright body between two outlines with the same number of corners. o: top colour, bv bevel at the top, wall/top surface kinds, nt no top, bt bottom
+ prism(a,z0,b,z1,o={}){const n=a.length,Z0=i=>typeof z0==='number'?z0:z0[i],Z1=i=>typeof z1==='number'?z1:z1[i],k0=this.k,c0=this.c,bv=o.bv||0,B=bv?inset3(b,bv):b;let u=0;if(o.wall!=null)this.k=o.wall;
+  for(let i=0;i<n;i++){const j=(i+1)%n,l=Math.hypot(a[j][0]-a[i][0],a[j][1]-a[i][1]);if(l>1e-4||Math.hypot(b[j][0]-b[i][0],b[j][1]-b[i][1])>1e-4)this.q([...a[i],Z0(i)],[...a[j],Z0(j)],[...b[j],Z1(j)-bv],[...b[i],Z1(i)-bv],[u,0,u+l,0,u+l,Z1(j)-Z0(j),u,Z1(i)-Z0(i)]);u+=l}
+  this.k=k0;if(bv)for(let i=0;i<n;i++){const j=(i+1)%n;this.q([...b[i],Z1(i)-bv],[...b[j],Z1(j)-bv],[...B[j],Z1(j)],[...B[i],Z1(i)])}
+  if(!o.nt){if(o.top)this.col(o.top);if(o.tk!=null)this.k=o.tk;if(typeof z1==='number')this.plate(B,z1);else{const s=this.nv;for(let i=0;i<n;i++)this.v(B[i][0],B[i][1],Z1(i),0,0,1,B[i][0],B[i][1]);for(const[p,q,r]of earcut3(B))this.f(s+p,s+q,s+r)}this.k=k0;this.c=c0}
+  if(o.bt){this.plate(a,Z0(0),1)}return this}
+ box(lx,ly,lz,x=0,y=0,z=0,o={}){const p=(h,w)=>[[x+h,y-w],[x+h,y+w],[x-h,y+w],[x-h,y-w]],t=o.ta||0;return this.prism(p(lx/2,ly/2),z,p(lx/2-t,ly/2-t),z+lz,o)}
+ // body of revolution around z: profile [[r,z]..] from bottom to top; smooth across corners flatter than 50 degrees
+ lathe(pr,n=12,x=0,y=0,z=0,o={}){for(let j=0;j<pr.length-1;j++){const[r0,z0]=pr[j],[r1,z1]=pr[j+1],dr=r1-r0,dz=z1-z0,l=Math.hypot(dr,dz);if(l<1e-5)continue;const nr=dz/l,nz=-dr/l,b=this.nv,sx=o.sx||1;if(o.cs)this.col(o.cs[j]);for(let i=0;i<=n;i++){const a=TAU3*i/n,c=Math.cos(a),s=Math.sin(a);this.v(x+r0*c*sx,y+r0*s,z+z0,nr*c,nr*s,nz,a*Math.max(r0,r1),z0);this.v(x+r1*c*sx,y+r1*s,z+z1,nr*c,nr*s,nz,a*Math.max(r0,r1),z1)}for(let i=0;i<n;i++){const q=b+i*2;if(r0>1e-4)this.f(q,q+2,q+3);if(r1>1e-4)this.f(q,q+3,q+1)}}
+  const[r,zt]=pr[pr.length-1];if(r>.01&&!o.nt){if(o.top)this.col(o.top);const k0=this.k;if(o.tk!=null)this.k=o.tk;this.plate(ring3(r,n,x,y,0,o.sx),z+zt);this.k=k0}return this}
+ cyl(r0,r1,h,n=12,x=0,y=0,z=0,o={}){return this.lathe([[r0,0],[r1,h]],n,x,y,z,o)}
+ dome(r,n=10,x=0,y=0,z=0,h=r,full=0){const P=[],m=Math.max(2,Math.round(n/3)),b=this.nv,lo=full?-m:0;for(let j=lo;j<=m;j++){const t=j/m*HPI,c=Math.cos(t),s=Math.sin(t);for(let i=0;i<=n;i++){const a=TAU3*i/n;this.v(x+r*c*Math.cos(a),y+r*c*Math.sin(a),z+h*s,c*Math.cos(a),c*Math.sin(a),s,0,0)}}const w=n+1;for(let j=0;j<m-lo;j++)for(let i=0;i<n;i++){const q=b+j*w+i;this.f(q,q+1,q+w+1);this.f(q,q+w+1,q+w)}return this}
+ // round bar between two points
+ tube(a,b,r0,r1=r0,n=6,cap=1){const d=[b[0]-a[0],b[1]-a[1],b[2]-a[2]],L=Math.hypot(...d);if(L<1e-5)return this;const t=d.map(v=>v/L),h=Math.abs(t[2])<.9?[0,0,1]:[1,0,0];let s=[t[1]*h[2]-t[2]*h[1],t[2]*h[0]-t[0]*h[2],t[0]*h[1]-t[1]*h[0]];const sl=Math.hypot(...s);s=s.map(v=>v/sl);const u=[s[1]*t[2]-s[2]*t[1],s[2]*t[0]-s[0]*t[2],s[0]*t[1]-s[1]*t[0]],B=this.nv;
+  for(let i=0;i<=n;i++){const q=-TAU3*i/n,c=Math.cos(q),e=Math.sin(q),nx=s[0]*c+u[0]*e,ny=s[1]*c+u[1]*e,nz=s[2]*c+u[2]*e;this.v(a[0]+nx*r0,a[1]+ny*r0,a[2]+nz*r0,nx,ny,nz,i,0);this.v(b[0]+nx*r1,b[1]+ny*r1,b[2]+nz*r1,nx,ny,nz,i,L)}
+  for(let i=0;i<n;i++){const q=B+i*2;this.f(q,q+2,q+3);this.f(q,q+3,q+1)}
+  if(cap&&r1>.02){const c0=this.nv;for(let i=0;i<n;i++){const p=(B+i*2+1)*3;this.raw(p,t)}for(let i=1;i<n-1;i++)this.f(c0,c0+i,c0+i+1)}return this}
+ raw(p,t){const i=this.nv;if(i>=this.cap)this.grow();this.v(0,0,0,t[0],t[1],t[2]);this.P[i*3]=this.P[p];this.P[i*3+1]=this.P[p+1];this.P[i*3+2]=this.P[p+2]}
+ // gun barrel along +x: [[x,r]..]; bore: dark hole at the muzzle
+ barrel(pr,n=8,bore=0){const q=pr.map(([x,r])=>[r,x]);this.at(0,0,0,0,()=>{const B=[];for(let j=0;j<pr.length-1;j++){const[x0,r0]=pr[j],[x1,r1]=pr[j+1],l=Math.hypot(x1-x0,r1-r0);if(l<1e-5)continue;const nr=(x1-x0)/l,nx=-(r1-r0)/l,b=this.nv;for(let i=0;i<=n;i++){const a=TAU3*i/n,c=Math.cos(a),s=Math.sin(a);this.v(x0,r0*c,r0*s,nx,nr*c,nr*s,i,x0);this.v(x1,r1*c,r1*s,nx,nr*c,nr*s,i,x1)}for(let i=0;i<n;i++){const q=b+i*2;this.f(q,q+2,q+3);this.f(q,q+3,q+1)}}
+   const[x,r]=pr[pr.length-1],c0=this.c,k0=this.k,R=(rr,X)=>{const b=this.nv;for(let i=0;i<n;i++){const a=TAU3*i/n;this.v(X,rr*Math.cos(a),rr*Math.sin(a),1,0,0)}for(let i=1;i<n-1;i++)this.f(b,b+i,b+i+1)};R(r,x);if(bore){this.col('bore');this.k=SF.plain;R(r*bore,x+.015)}this.c=c0;this.k=k0});return this}
+ // railing, lattice girder and other see-through strips: one quad per stretch, the pattern is made by the paint
+ strip(P,h,k,closed,up=[0,0,1]){const k0=this.k;this.k=k;let u=0;const L=closed?[...P,P[0]]:P;for(let i=0;i<L.length-1;i++){const a=L[i],b=L[i+1],l=Math.hypot(b[0]-a[0],b[1]-a[1],b[2]-a[2]);if(l<.05)continue;const c=[b[0]+up[0]*h,b[1]+up[1]*h,b[2]+up[2]*h],d=[a[0]+up[0]*h,a[1]+up[1]*h,a[2]+up[2]*h];this.q(a,b,c,d,[u,0,u+l,0,u+l,1,u,1]);this.q(b,a,d,c,[u+l,0,u,0,u,1,u+l,1]);u+=l}this.k=k0;return this}
+ rail(P,closed,h=1.05){const c0=this.c;this.col('rail').strip(P,h,SF.rail,closed);this.c=c0;return this}
+ // girder from a to b, w wide at the start and w1 at the end, seen through: four sides
+ lattice(a,b,w,w1=w,two){const d=[b[0]-a[0],b[1]-a[1],b[2]-a[2]],L=Math.hypot(...d),t=d.map(v=>v/L),h=Math.abs(t[2])<.9?[0,0,1]:[1,0,0];let s=[t[1]*h[2]-t[2]*h[1],t[2]*h[0]-t[0]*h[2],t[0]*h[1]-t[1]*h[0]];const sl=Math.hypot(...s);s=s.map(v=>v/sl);const u=[s[1]*t[2]-s[2]*t[1],s[2]*t[0]-s[0]*t[2],s[0]*t[1]-s[1]*t[0]],k0=this.k,c=(p,i,j,q)=>[p[0]+(s[0]*i+u[0]*j)*q/2,p[1]+(s[1]*i+u[1]*j)*q/2,p[2]+(s[2]*i+u[2]*j)*q/2];this.k=SF.lat;const R=L/w;
+  for(const[i,j,p,q]of two?[[-1,0,1,0],[0,-1,0,1]]:[[-1,-1,1,-1],[1,-1,1,1],[1,1,-1,1],[-1,1,-1,-1]]){const A=c(a,i,j,w),B=c(a,p,q,w),C=c(b,p,q,w1),D=c(b,i,j,w1);this.q(A,B,C,D,[0,0,1,0,1,R,0,R]);this.q(B,A,D,C,[1,0,0,0,0,R,1,R])}this.k=k0;return this}
+ // a part that turns with the guns. mode 1 forward, 2 aft, 3 port side, 4 starboard side, 5 always turning (radar); rest: direction it is drawn in
+ turret(x,y,mode,rest,f){const id=this.piv.length<23?this.piv.push([x,y,mode,rest]):0,o=this.t;this.t=id;this.at(x,y,0,rest,f);this.t=o;return this}
+}
+const ring3=(r,n,x=0,y=0,a0=0,sx=1)=>Array.from({length:n},(_,i)=>[x+r*sx*Math.cos(a0+TAU3*i/n),y+r*Math.sin(a0+TAU3*i/n)]);
+// outline moved inwards by d (outwards if negative)
+function inset3(o,d){const n=o.length,R=[];for(let i=0;i<n;i++){const a=o[(i+n-1)%n],b=o[i],c=o[(i+1)%n];let ex=b[0]-a[0],ey=b[1]-a[1],fx=c[0]-b[0],fy=c[1]-b[1];const l=Math.hypot(ex,ey)||1,k=Math.hypot(fx,fy)||1;ex/=l;ey/=l;fx/=k;fy/=k;let mx=-(ey+fy),my=ex+fx;const q=Math.hypot(mx,my);if(q<1e-6){mx=-ey;my=ex}else{mx/=q;my/=q}const s=d/Math.max(.4,-ey*mx+ex*my);R.push([b[0]+mx*s,b[1]+my*s])}return R}
+function earcut3(o){const n=o.length;if(n<3)return[];let conv=true;const X=(a,b,c)=>(b[0]-a[0])*(c[1]-a[1])-(b[1]-a[1])*(c[0]-a[0]);for(let i=0;i<n&&conv;i++)if(X(o[i],o[(i+1)%n],o[(i+2)%n])<-1e-7)conv=false;const T=[];if(conv){for(let i=1;i<n-1;i++)T.push([0,i,i+1]);return T}
+ const L=[...Array(n).keys()];let g=0;while(L.length>3&&g++<2000){let ok=false;for(let i=0;i<L.length;i++){const a=L[(i+L.length-1)%L.length],b=L[i],c=L[(i+1)%L.length];if(X(o[a],o[b],o[c])<=1e-9)continue;let inn=false;for(const q of L){if(q===a||q===b||q===c)continue;if(X(o[a],o[b],o[q])>=0&&X(o[b],o[c],o[q])>=0&&X(o[c],o[a],o[q])>=0){inn=true;break}}if(inn)continue;T.push([a,b,c]);L.splice(i,1);ok=true;break}if(!ok)break}if(L.length===3)T.push([...L]);return T}
+// rectangle with rounded corners, counter-clockwise; rf, rb radius in front and behind
+function rrect(x0,x1,w,rf,rb=rf,n=3){const o=[],C=(cx,cy,r,a)=>{if(r<.05){o.push([cx,cy]);return}if(n<1){o.push([cx+r*Math.cos(a)*.7+r*Math.cos(a+HPI)*.7,cy+r*Math.sin(a)*.7+r*Math.sin(a+HPI)*.7]);return}for(let i=0;i<=n;i++){const q=a+HPI*i/n;o.push([cx+r*Math.cos(q),cy+r*Math.sin(q)])}},m=Math.min(w,(x1-x0)/2);rf=Math.min(rf,m*.999);rb=Math.min(rb,m*.999);C(x1-rf,-w+rf,rf,-HPI);C(x1-rf,w-rf,rf,0);C(x0+rb,w-rb,rb,HPI);C(x0+rb,-w+rb,rb,Math.PI);return o}
+// ---------- ambient shading, stored per corner: how much of the sky each point sees, worked out on a height map of the ship ----------
+function bakeAO(g,Q){const P=g.P,N=g.N,n=g.nv,I=g.I;let x0=1e9,x1=-1e9,z0=1e9,z1=-1e9;for(let i=0;i<n;i++){const x=P[i*3],z=P[i*3+2];if(x<x0)x0=x;if(x>x1)x1=x;if(z<z0)z0=z;if(z>z1)z1=z}
+ const cs=Math.max(Q>1?.55:1,(x1-x0)/420),W=Math.ceil((x1-x0)/cs)+3,H=Math.ceil((z1-z0)/cs)+3,M=new Float32Array(W*H).fill(-3);
+ for(let t=0;t<g.ni;t+=3){const a=I[t],b=I[t+1],c=I[t+2],kd=g.K[a*2];if(kd===SF.rail||kd===SF.lat||kd===SF.grid)continue;const ax=(P[a*3]-x0)/cs+1,az=(P[a*3+2]-z0)/cs+1,bx=(P[b*3]-x0)/cs+1,bz=(P[b*3+2]-z0)/cs+1,cx=(P[c*3]-x0)/cs+1,cz=(P[c*3+2]-z0)/cs+1,ay=P[a*3+1],by=P[b*3+1],cy=P[c*3+1],ar=(bx-ax)*(cz-az)-(bz-az)*(cx-ax);if(Math.abs(ar)<1e-3)continue;const i0=Math.max(0,Math.floor(Math.min(ax,bx,cx))),i1=Math.min(W-1,Math.ceil(Math.max(ax,bx,cx))),j0=Math.max(0,Math.floor(Math.min(az,bz,cz))),j1=Math.min(H-1,Math.ceil(Math.max(az,bz,cz)));
+  for(let j=j0;j<=j1;j++)for(let i=i0;i<=i1;i++){const u=((bx-i)*(cz-j)-(bz-j)*(cx-i))/ar,v=((cx-i)*(az-j)-(cz-j)*(ax-i))/ar,w=1-u-v;if(u<-.02||v<-.02||w<-.02)continue;const y=u*ay+v*by+w*cy,k=j*W+i;if(y>M[k])M[k]=y}}
+ const D=Q>1?10:8,S=Q>1?[1,2.2,4.2,8]:[1.2,3,7],dr=[];for(let d=0;d<D;d++)dr.push([Math.cos(d*TAU3/D+.2),Math.sin(d*TAU3/D+.2)]);const gh=(x,z)=>{const i=Math.round(x),j=Math.round(z);return i<0||j<0||i>=W||j>=H?-3:M[j*W+i]};
+ for(let i=0;i<n;i++){const nx=N[i*3],ny=N[i*3+1],nz=N[i*3+2],y=P[i*3+1]+ny*.25,X=(P[i*3]+nx*.7-x0)/cs+1,Z=(P[i*3+2]+nz*.7-z0)/cs+1;let s=0,w=0;for(const[c,e]of dr){const fd=c*nx+e*nz;let wt=Math.max(0,.45+.55*ny*.9+fd*.75);if(wt<=0)continue;let t=0;for(const r of S){const h=gh(X+c*r/cs*1.1,Z+e*r/cs*1.1)-y;if(h>.12){const q=h/(r*1.1);if(q>t)t=q}}const el=Math.atan(t)/HPI;s+=wt*(1-el);w+=wt}
+  let a=w?s/w:.5;const over=gh(X,Z)-y;if(over>1)a*=lerp(1,.45,Math.min(1,over/5));if(ny<-.4)a*=.42;const lo=P[i*3+1];if(lo<2&&ny<.5)a*=.8+.1*Math.max(0,lo);if(g.K[i*2]===SF.hull||g.K[i*2]===SF.hullp)a=.5+a*.5;g.C[i*4+3]=Math.round(255*cl3(a,.04,1))}return g}

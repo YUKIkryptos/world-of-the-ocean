@@ -3,6 +3,7 @@
 | 组件 | 用途 | 许可 |
 |---|---|---|
 | Noto Sans SC, Saira Condensed, ZCOOL QingKe HuangYou | 界面字体（`steam-app/app/fonts` 内置；网页版从 Google Fonts 加载） | SIL Open Font License 1.1，全文见 `steam-app/app/fonts/LICENSE-fonts.txt` |
+| [three.js](https://github.com/mrdoob/three.js) 0.186.1 | 3D 画面（精简后内置在游戏网页里，见 `source/gl/three.js`） | MIT，版权 © 2010-2026 three.js authors |
 | [ws](https://github.com/websockets/ws) | 联机服务器（npm 安装，不在本仓库内） | MIT |
 | [Electron](https://github.com/electron/electron) | 桌面版外壳（npm 安装，不在本仓库内） | MIT |
 | [electron-builder](https://github.com/electron-userland/electron-builder) | 桌面版打包（npm 安装，不在本仓库内） | MIT |

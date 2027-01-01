@@ -8882,5 +8882,125 @@
 "：任务、沙盒和联机合作有简单、普通、困难、极难、不可能五档。极难和不可能的敌方预算更高，会出动冷战舰船，敌舰自带 2 级或 3 级升级，命中更准、伤害更高，银币奖励也更多（×2、×3）。": [
 ": missions, sandbox and online co-op have five difficulties: Easy, Normal, Hard, Extreme and Impossible. On Extreme and Impossible the enemy gets a bigger budget, fields Cold War ships, has level 2 or 3 upgrades, aims better and hits harder — and silver rewards are higher (×2, ×3).",
 "：ミッション、サンドボックス、オンライン協力戦には、イージー・ノーマル・ハード・エクストリーム・インポッシブルの 5 段階がある。エクストリームとインポッシブルでは敵の予算が増え、冷戦期の艦が出撃し、強化レベル 2〜3 を備え、命中も威力も上がる。そのぶん銀貨報酬も多い（×2、×3）。"
+],
+"高": [
+"High",
+"高"
+],
+"中": [
+"Medium",
+"中"
+],
+"低": [
+"Low",
+"低"
+],
+"旧版平面": [
+"Classic 2D",
+"従来の2D"
+],
+"画面": [
+"Graphics",
+"画面表示"
+],
+"这台设备不支持 3D 画面，已改用旧版平面画面": [
+"This device can't show 3D graphics. Switched to classic 2D.",
+"この端末では3D表示を使えません。従来の2D表示に切り替えました。"
+],
+"画面较慢，已自动改用旧版平面画面，可在设置里换回 3D": [
+"The picture was running slowly, so the game switched to classic 2D. You can turn 3D back on in Settings.",
+"動作が遅いため、従来の2D表示に切り替えました。設定で3Dに戻せます。"
+],
+"和以前版本相同的平面画面，最省电，适合较旧的手机。": [
+"The flat picture of earlier versions. Uses the least battery; good for older phones.",
+"以前のバージョンと同じ平面表示です。電池の消費が最も少なく、古い端末に向いています。"
+],
+"按流畅度自动调整。现在：{0}": [
+"Adjusts itself to keep the game smooth. Now: {0}",
+"滑らかに動くように自動で調整します。現在：{0}"
+],
+"按流畅度自动调整。现在：旧版平面": [
+"Adjusts itself to keep the game smooth. Now: Classic 2D",
+"滑らかに動くように自動で調整します。現在：従来の2D"
+],
+"立体战舰、海面和地形。越高越清晰，也更耗电；觉得卡顿就选低一档。": [
+"3D ships, sea and land. Higher looks sharper but uses more battery; if it stutters, pick one step lower.",
+"立体の艦船・海・地形です。高いほど鮮明ですが電池を使います。カクつくときは一段下げてください。"
+],
+"查看 {0} 的 3D 模型": [
+"View the 3D model of {0}",
+"{0}の3Dモデルを見る"
+],
+"3D 查看": [
+"View in 3D",
+"3Dで見る"
+],
+"上一艘": [
+"Previous ship",
+"前の艦"
+],
+"下一艘": [
+"Next ship",
+"次の艦"
+],
+"拖动旋转，双指缩放和移动，双击复位": [
+"Drag to turn, pinch to zoom and move, double-tap to reset",
+"ドラッグで回転、2本指で拡大・移動、ダブルタップで元に戻す"
+],
+"全长 {0} 米 · 甲板宽 {1} 米": [
+"Length {0} m · deck width {1} m",
+"全長 {0} m · 甲板幅 {1} m"
+],
+"全长 {0} 米 · 宽 {1} 米": [
+"Length {0} m · beam {1} m",
+"全長 {0} m · 全幅 {1} m"
+],
+"这艘战舰的模型没有打开，请再试一次": [
+"This ship's model didn't open. Please try again.",
+"この艦のモデルを開けませんでした。もう一度お試しください。"
+],
+"这台设备不支持 3D 画面": [
+"This device can't show 3D graphics",
+"この端末では3D表示を使えません"
+],
+"战斗画面改为 3D：全部 273 艘战舰都换成立体模型，炮塔会转向目标。视角仍是固定的俯视，只略微倾斜，可以缩放，不能旋转，操作方式不变。": [
+"Battles are now in 3D: all 273 ships have new models, and their turrets turn towards the target. The view is still fixed from above, just slightly tilted; you can zoom but not rotate, and the controls are unchanged.",
+"戦闘画面が3Dになりました。273隻すべてが立体モデルになり、砲塔が目標の方を向きます。視点はこれまでどおり固定の見下ろしで、わずかに傾いています。拡大・縮小はできますが回転はできません。操作方法は変わりません。"
+],
+"船坞里点战舰的图片，可以全屏查看 3D 模型：拖动旋转，双指缩放和移动，双击复位，左右按钮切换战舰。": [
+"Tap a ship's picture in the dock to see its 3D model full screen: drag to turn, pinch to zoom and move, double-tap to reset, and use the arrows to switch ships.",
+"ドックで艦の画像をタップすると、3Dモデルを全画面で見られます。ドラッグで回転、2本指で拡大・移動、ダブルタップで元に戻し、左右のボタンで艦を切り替えます。"
+],
+"海面、海岸、山地、森林、村庄、港口和炮台全部重做，光影随昼夜和天气变化。": [
+"The sea, coasts, mountains, forests, villages, harbours and coastal forts have all been remade, and the light changes with the time of day and the weather.",
+"海、海岸、山、森、村、港、砲台をすべて作り直しました。光と影は時刻と天気に合わせて変わります。"
+],
+"炮口焰、爆炸、水柱、火灾、烟幕、导弹尾烟和战舰尾迹都换成新的特效。": [
+"New effects for muzzle flashes, explosions, splashes, fires, smoke screens, missile trails and ship wakes.",
+"発砲炎、爆発、水柱、火災、煙幕、ミサイルの煙、航跡の表現を新しくしました。"
+],
+"设置里新增「画面」：自动、高、中、低、旧版平面。自动会按流畅度调整，手机较旧或想省电时可以选旧版平面。": [
+"New \"Graphics\" setting: Auto, High, Medium, Low and Classic 2D. Auto adjusts itself to keep the game smooth; pick Classic 2D on older phones or to save battery.",
+"設定に「画面表示」を追加しました：自動、高、中、低、従来の2D。自動は滑らかさに合わせて調整します。古い端末や電池を節約したいときは従来の2Dを選べます。"
+],
+"战舰的长宽比更接近实舰，所以看起来比以前细长；命中范围和数值都没有变。": [
+"Ships now have proportions closer to the real ones, so they look slimmer than before. Hit areas and stats have not changed.",
+"艦の縦横比を実物に近づけたため、以前より細長く見えます。当たり判定と性能は変わっていません。"
+],
+"敌舰的舰首前方有红色箭头，方便分辨敌我；联机时按玩家颜色显示。": [
+"Enemy ships have a red arrow ahead of the bow so you can tell them apart; in online matches it uses the player's colour.",
+"敵艦の艦首の前に赤い矢印を表示し、敵味方を見分けやすくしました。オンライン対戦ではプレイヤーの色で表示します。"
+],
+"可以和 1.4.3、1.4.4 版本一起联机，存档可以继续使用。如果觉得卡顿，请在「设置 · 画面」里选低一档。": [
+"Works online with 1.4.3 and 1.4.4, and your save carries over. If it stutters, pick a lower step under Settings · Graphics.",
+"1.4.3、1.4.4と一緒にオンラインで遊べます。セーブデータもそのまま使えます。動きが重いときは「設定 · 画面表示」で一段下げてください。"
+],
+"3D 画面": [
+"3D graphics",
+"3D表示"
+],
+"：在船坞里点战舰的图片，可以全屏查看 3D 模型并旋转、缩放。画面的清晰度在设置里的「画面」调整，觉得卡顿就选低一档，或换回旧版平面画面。": [
+": tap a ship's picture in the dock to see its 3D model full screen, turn it and zoom in. Set the picture quality under Graphics in Settings; if it stutters, pick a lower step or go back to classic 2D.",
+"：ドックで艦の画像をタップすると、3Dモデルを全画面で回転・拡大して見られます。画質は設定の「画面表示」で変えられます。動きが重いときは一段下げるか、従来の2D表示に戻してください。"
 ]
 }

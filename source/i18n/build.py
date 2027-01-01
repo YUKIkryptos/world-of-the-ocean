@@ -37,5 +37,12 @@ if bad:print('PLACEHOLDER',bad);sys.exit(1)
 L={'en':{k:D[k][0] for k in keys},'ja':{k:D[k][1] for k in keys}}
 js=json.dumps(L,ensure_ascii=False).replace('<','\\u003c')
 assert s.count('/*L10N*/{}')==1
-open(dst,'w',encoding='utf-8').write(s.replace('/*L10N*/{}',js))
+out=s.replace('/*L10N*/{}',js)
+# the 3D picture: the library gets its own script, our part (gl/*.js) goes inside the scope of the game
+if '/*GLCODE*/' in out:
+    rd=lambda f:open('gl/'+f,encoding='utf-8').read()
+    code='(()=>{'+'\n'.join(rd(f) for f in['kit.js','parts.js','ships.js','build.js','build2.js','mat.js','battle.js','battle2.js','frame.js','dock.js'])+'})();';lib=rd('three.js')
+    assert '</script' not in lib and '</script' not in code
+    out=out.replace('/*GLCODE*/',code);i=out.index('<script>');out=out[:i]+'<script>'+lib+'</script>\n'+out[i:]
+open(dst,'w',encoding='utf-8').write(out)
 print('keys',len(keys),'ok')

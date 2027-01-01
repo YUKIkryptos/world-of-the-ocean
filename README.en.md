@@ -2,11 +2,13 @@
 
 [中文](README.md) | **English**
 
-A top-down real-time naval strategy game. Build a fleet, find the enemy in the fog of war with spotting, radar and aircraft, and command many warships at once.
+A 3D top-down real-time naval strategy game. Build a fleet, find the enemy in the fog of war with spotting, radar and aircraft, and command many warships at once.
 
 The whole game is one HTML file. It runs in a desktop or phone browser, in Chinese, English and Japanese.
 
 ![Battle](docs/battle.jpg)
+
+![Ship viewer](docs/dock.jpg)
 
 ## Features
 
@@ -16,8 +18,8 @@ The whole game is one HTML file. It runs in a desktop or phone browser, in Chine
 - **Weapons and detection**: guns, torpedoes, missiles (Cold War ships and later), depth charges, mines, carrier squadrons, anti-submarine helicopters, submarines, smoke, radar and sonar.
 - **35 maps**: 23 of them follow the shape of real waters, such as Ironbottom Sound, Surigao Strait, the Sunda Strait, the Hawaiian Islands, Scapa Flow and the Strait of Gibraltar.
 - **Harbours**: one near every starting point; ships are repaired there and carriers get new aircraft.
-- **Close-ups**: zoom in to see details of ships, shells, waves, trees and villages.
-- **Dockyard**: search ships by name; filter by nation, trait, equipment and era.
+- **3D graphics**: all 273 ships, the sea, mountains, forests, villages and harbours are three-dimensional, lit according to the time of day and the weather. Four quality steps in the settings, or go back to the classic 2D picture.
+- **Dockyard**: search ships by name; filter by nation, trait, equipment and era; tap a picture to turn and zoom the ship's 3D model.
 - **Capture points**, module damage and damage control, day/night and weather, 29 captains, ranks and national traits.
 - **Medals and achievements**: 17 battle medals and 13 long-term achievements in three steps.
 - **Room rules**: online, the host can decide how torpedoes, missiles and aircraft are controlled, and limit ship types, eras, fleet size, map size and more.
@@ -35,7 +37,7 @@ While the web version is open it checks in with the online server once a minute,
 | Path | Purpose |
 |---|---|
 | `index.html` | The built game |
-| `source/` | Game source, translations and build script |
+| `source/` | Game source, translations and build script; `source/gl/` holds the 3D graphics and the ship models |
 | `online-server/` | Relay server for online battles (Node.js) |
 | `render.yaml` | Render deployment settings |
 | `steam-app/` | Desktop build (Electron) |

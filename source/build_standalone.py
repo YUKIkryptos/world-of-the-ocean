@@ -54,7 +54,7 @@ ad=open(os.path.join(H,'platform.js'),encoding='utf-8').read()
 for f in(tmp_src,tmp_out,os.path.join(H,'i18n','jskeys_b.json')):
     try:os.remove(f)
     except OSError:pass
-assert o.count('<script>')==1
+assert o.count('<script>')==2
 o=o.replace('<script>','<script>\n'+ad+'\n</script>\n<script>',1)
 # default relay server for the web version; the desktop version reads its own config.json
 srv=json.load(open(os.path.join(H,'server.json'),encoding='utf-8')).get('default','')
