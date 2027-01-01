@@ -7242,5 +7242,77 @@
 "最多 4 人。所有人使用同一个联机服务器（上方已经填好，一般不用改），一人创建房间，把房间号发给其他人加入。房主选择混战、2V2 组队或合作。联机对战可以使用全部舰船和导弹，升级可直接用到 3 级（仍占用点数）；房主可以分别设置每个人的预算，也可以在「房间规则」里规定手动或自动发射鱼雷、允许使用的舰船等。混战和 2V2 不发银币，合作会发。对战由房主的设备计算，房主请保持游戏在前台。": [
 "Up to 4 players. Everyone uses the same online server (already filled in above, usually no need to change it); one player creates a room and sends the room number to the others. The host picks free-for-all, 2v2 teams or co-op. Online battles allow every ship and missile, and upgrades up to level 3 (they still cost points); the host can set each player’s budget. Free-for-all and 2v2 give no silver; co-op does. The battle runs on the host’s device, so the host should keep the game in the foreground.",
 "最大 4 人。全員が同じオンラインサーバーを使い（上に入力済みで、通常は変更不要です）、1 人がルームを作ってルーム番号を他の人に送ります。対戦形式（個人戦・2対2・協力）はホストが選びます。オンライン対戦では全艦艇とミサイルが使え、強化はレベル 3 まで可能（ポイントは消費）。ホストは各プレイヤーの予算を個別に設定できます。個人戦と 2対2 では銀貨はもらえず、協力ではもらえます。対戦はホストの端末で計算されるので、ホストはゲームを前面に表示したままにしてください。"
+],
+"：屏幕下方第一行是舰艇卡片，第二行是选中单位的武器系统（主炮弹种、鱼雷、导弹、雷达、烟幕、下潜等，点一下即可使用）；选中航母时第二行显示它的各个中队。单指拖动平移，双指缩放，点小地图跳转，点左上角状态栏定位。电脑：左键拖框，滚轮缩放，方向键或 WASD 平移；Q 全选、T 同类、R 雷达、C 烟幕、Z 潜航、V 弹种、G 手动鱼雷、M 手动导弹、X 停船、P 损管、I 回港、K 布雷、J 扫雷、H 航点、N 下一艘、Y 选舰载机、＋／－ 缩放、B 游戏速度、空格暂停，这些按键都能在设置里改。": [
+": the first row at the bottom holds your ship cards; the second row shows the weapon systems of the selection (ammo type, torpedoes, missiles, radar, smoke, dive and so on — tap to use). With a carrier selected, the second row lists its squadrons. Drag with one finger to pan, pinch to zoom, tap the minimap to jump, tap the status bar to centre. Computer: drag-select with the left button, wheel to zoom, arrows or WASD to pan; Q all, T same type, R radar, C smoke, Z dive, V ammo, G manual torpedo, M manual missile, X stop, P repair, I return to harbour, K lay mines, J sweep, H waypoints, N next ship, Y aircraft, + / − zoom, B game speed, Space pause — all of these keys can be changed in settings.",
+"：画面下の1段目は艦カード、2段目は選択中ユニットの武器（弾種、魚雷、ミサイル、レーダー、煙幕、潜航など。タップで使用）。空母を選ぶと2段目に各飛行隊が並ぶ。1本指ドラッグで移動、ピンチでズーム、ミニマップをタップでジャンプ、左上のステータスで選択中へ移動。PC：左ドラッグで範囲選択、ホイールでズーム、矢印キーかWASDで移動。Q 全選択、T 同種、R レーダー、C 煙幕、Z 潜航、V 弾種、G 手動魚雷、M 手動ミサイル、X 停止、P 応急、I 帰港、K 機雷設置、J 機雷除去、H ルート、N 次の艦、Y 艦載機、＋／－ ズーム、B ゲーム速度、Space 一時停止。これらのキーは設定で変更できる。"
+],
+"：屏幕下方第一行是舰艇卡片，第二行是选中单位的武器系统（主炮弹种、鱼雷、导弹、雷达、烟幕、下潜、编队等，点一下即可使用）；选中航母时第二行显示它的各个中队。单指拖动平移，双指缩放，点小地图跳转，点左上角状态栏定位。电脑：左键拖框，滚轮缩放，方向键或 WASD 平移；Q 全选、T 同类、R 雷达、C 烟幕、Z 潜航、V 弹种、G 手动鱼雷、M 手动导弹、X 停船、1–9 选中编队、P 损管、I 回港、K 布雷、J 扫雷、H 航点、N 下一艘、Y 选舰载机、＋／－ 缩放、B 游戏速度、空格暂停，这些按键都能在设置里改。": [
+": the first row at the bottom holds your ship cards; the second row shows the weapon systems of the selection (ammo type, torpedoes, missiles, radar, smoke, dive, groups and so on — tap to use). With a carrier selected, the second row lists its squadrons. Drag with one finger to pan, pinch to zoom, tap the minimap to jump, tap the status bar to centre. Computer: drag-select with the left button, wheel to zoom, arrows or WASD to pan; Q all, T same type, R radar, C smoke, Z dive, V ammo, G manual torpedo, M manual missile, X stop, 1–9 select a group, P damage control, I return to harbour, K lay mines, J sweep, H waypoints, N next ship, Y aircraft, + / − zoom, B game speed, Space pause — all of these keys can be changed in settings.",
+"：画面下の1段目は艦カード、2段目は選択中ユニットの武器（弾種、魚雷、ミサイル、レーダー、煙幕、潜航、グループなど。タップで使用）。空母を選ぶと2段目に各飛行隊が並ぶ。1本指ドラッグで移動、ピンチでズーム、ミニマップをタップでジャンプ、左上のステータスで選択中へ移動。PC：左ドラッグで範囲選択、ホイールでズーム、矢印キーかWASDで移動。Q 全選択、T 同種、R レーダー、C 煙幕、Z 潜航、V 弾種、G 手動魚雷、M 手動ミサイル、X 停止、1〜9 グループを選択、P 応急修理、I 帰港、K 機雷設置、J 機雷除去、H ルート、N 次の艦、Y 艦載機、＋／－ ズーム、B ゲーム速度、Space 一時停止。これらのキーは設定で変更できる。"
+],
+"回港补给": [
+"Return to harbour",
+"帰港して補給"
+],
+"{0}进港，开始补给": [
+"{0} is in harbour; resupply begins",
+"{0}が入港、補給を開始"
+],
+"{0}补给完毕": [
+"{0} is fully resupplied",
+"{0}の補給が完了"
+],
+"港口": [
+"Harbour",
+"港"
+],
+"敌方港口": [
+"Enemy harbour",
+"敵の港"
+],
+"有战舰受损严重：选中后点「回港」，可以到港口维修": [
+"A ship is badly damaged: select it and tap \"Harbour\" to send it for repairs",
+"大きな損傷を受けた艦があります。選択して「帰港」を押すと港で修理できます"
+],
+"回港": [
+"Harbour",
+"帰港"
+],
+"受攻击，暂停补给": [
+"Under fire, paused",
+"被弾のため中断"
+],
+"已在港口": [
+"In harbour",
+"入港中"
+],
+"维修和补充飞机": [
+"Repairs and aircraft",
+"修理・航空機の補充"
+],
+"补给中 {0} 艘": [
+"Resupplying {0}",
+"補給中 {0} 隻"
+],
+"{0} 艘需要补给": [
+"{0} in need",
+"{0} 隻が要補給"
+],
+"{0} 艘返回港口": [
+"{0} ship(s) returning to harbour",
+"{0} 隻が帰港します"
+],
+" · 补给中": [
+" · Resupplying",
+" · 補給中"
+],
+"港口补给点": [
+"Harbours",
+"港（補給地点）"
+],
+"：每方出生点附近都有一个港口，海图和小地图上用船锚标出。战舰开进圈内，每秒恢复 1% 的最大血量，火灾、进水和部件损伤也会更快排除；航母还会补充后备飞机，再由后备飞机补满各中队。挨打后要等 6 秒才能继续补给，潜艇要先上浮。选中战舰后点武器栏的「回港」（快捷键 I），或直接点港口，就会开过去。敌舰不能使用你的港口，但电脑的受损战舰也会回它自己的港口维修。弹药不会补充。": [
+": each side has a harbour near its starting point, marked with an anchor on the chart and the minimap. A warship inside the circle regains 1% of its maximum HP per second, and fires, flooding and module damage are cleared faster. Carriers also get new reserve aircraft, which then refill their squadrons. After a hit, resupply pauses for 6 seconds; submarines have to surface first. Select ships and tap \"Harbour\" in the weapon row (hotkey I), or tap the harbour itself, to send them there. Enemy ships cannot use your harbour, but damaged ships of the computer return to their own harbour for repairs. Ammunition is not replenished.",
+"：各陣営の出撃地点の近くに港が一つあり、海図とミニマップに錨のマークで示される。艦が円の中に入ると、毎秒、最大HPの1%が回復し、火災・浸水・部位の損傷も早く直る。空母は予備機も補充され、その予備機で各中隊が満員に戻る。被弾すると6秒間は補給が止まり、潜水艦は浮上が必要。艦を選んで武器欄の「帰港」（キー I）を押すか、港を直接タップすると向かう。敵艦はこちらの港を使えないが、コンピューターの損傷艦も自分の港に戻って修理する。弾薬は補充されない。"
 ]
 }

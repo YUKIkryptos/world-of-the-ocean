@@ -15,6 +15,7 @@ The whole game is one HTML file. It runs in a desktop or phone browser, in Chine
 - **Online**: free-for-all, 2v2 teams, or co-op against the computer; teammates share sight and can mark the map and send quick signals.
 - **Weapons and detection**: guns, torpedoes, missiles, depth charges, mines, carrier squadrons, anti-submarine helicopters, submarines, smoke, radar and sonar.
 - **20 maps**: 12 of them follow the shape of real waters, such as Ironbottom Sound, Surigao Strait, Saipan, the Denmark Strait and the Strait of Gibraltar.
+- **Harbours**: one near every starting point; ships are repaired there and carriers get new aircraft.
 - **Capture points**, module damage and damage control, day/night and weather, 29 captains, ranks and national traits.
 - **Room rules**: online, the host can decide how torpedoes, missiles and aircraft are controlled, and limit ship types, eras, fleet size, map size and more.
 - **Battle report**: damage, hit rate, spotting and kills of every ship on both sides.
