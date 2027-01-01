@@ -11,7 +11,7 @@ The whole game is one HTML file. It runs in a desktop or phone browser, in Chine
 ## Features
 
 - **273 warships**: 157 from WWII, 78 from the Cold War and 38 flagships, from the US, Japan, Germany, the UK, the USSR, France, Italy, China and Russia, plus the Netherlands, Poland, Sweden, Canada, Australia, Spain, South Korea and India.
-- **Five modes**: battles against the AI (5 difficulty levels), a campaign (4 fronts, 38 missions), missions (a daily challenge and random missions), a sandbox (up to 40 v 40) and online battles for 2–4 players.
+- **Five modes**: battles against the AI (a ranked ladder of 45 levels, from Iron to Grandmaster), a campaign (4 fronts, 38 missions), missions (a daily challenge and random missions), a sandbox (up to 40 v 40) and online battles for 2–4 players.
 - **Online**: free-for-all, 2v2 teams, or co-op against the computer; teammates share sight and can mark the map and send quick signals.
 - **Weapons and detection**: guns, torpedoes, missiles (Cold War ships and later), depth charges, mines, carrier squadrons, anti-submarine helicopters, submarines, smoke, radar and sonar.
 - **35 maps**: 23 of them follow the shape of real waters, such as Ironbottom Sound, Surigao Strait, the Sunda Strait, the Hawaiian Islands, Scapa Flow and the Strait of Gibraltar.

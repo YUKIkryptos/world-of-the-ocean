@@ -8734,5 +8734,153 @@
 "拥有 {0} 个国家的战舰（旗舰不计）": [
 "Own ships from {0} nations (flagships don’t count)",
 "{0} か国の艦を所有する（旗艦を除く）"
+],
+"在人机对战、剧情和任务模式中取胜，并达到条件就能获得，可以重复获得。沙盒和联机对战不计。人机段位按难度换算：黄金算普通，翡翠、白金算困难，钻石、大师算极难，宗师算不可能。": [
+"Win a battle vs AI, a campaign mission or a mission and meet the condition to earn a medal. Medals can be earned again and again. Sandbox and online battles don’t count. Ranked tiers count as difficulties: Gold is Normal, Emerald and Platinum are Hard, Diamond and Master are Extreme, Grandmaster is Impossible.",
+"AI 戦・キャンペーン・ミッションで勝利し、条件を満たすと獲得できる。何度でも獲得可能。サンドボックスとオンライン対戦は対象外。AI 戦のランクは難易度に換算する：ゴールドはノーマル、エメラルドとプラチナはハード、ダイヤモンドとマスターはエクストリーム、グランドマスターはインポッシブル。"
+],
+"黑铁": [
+"Iron",
+"アイアン"
+],
+"青铜": [
+"Bronze",
+"ブロンズ"
+],
+"白银": [
+"Silver",
+"シルバー"
+],
+"翡翠": [
+"Emerald",
+"エメラルド"
+],
+"钻石": [
+"Diamond",
+"ダイヤモンド"
+],
+"大师": [
+"Master",
+"マスター"
+],
+"宗师": [
+"Grandmaster",
+"グランドマスター"
+],
+"联合舰队": [
+"Allied fleet",
+"多国籍艦隊"
+],
+"已登顶": [
+"All tiers cleared",
+"全ランク制覇"
+],
+"已通过": [
+"Cleared",
+"クリア済み"
+],
+"首胜奖励 {0} 银币": [
+"First win: {0} silver",
+"初勝利で銀貨 {0}"
+],
+"晋级": [
+"Promoted",
+"ランクアップ"
+],
+"登顶": [
+"Ladder completed",
+"全ランク制覇"
+],
+"再次通过": [
+"Cleared again",
+"再びクリア"
+],
+"段位不变": [
+"Tier unchanged",
+"ランクは変わらない"
+],
+"挑战下一级": [
+"Next level",
+"次のランクへ"
+],
+"段位 ×{0}": [
+"Tier ×{0}",
+"ランク ×{0}"
+],
+"首胜 +{0}": [
+"First win +{0}",
+"初勝利 +{0}"
+],
+"选择段位": [
+"Choose a tier",
+"ランクを選ぶ"
+],
+"全部段位": [
+"All tiers",
+"一覧"
+],
+"人机段位": [
+"Ranked ladder",
+"AI 戦のランク"
+],
+"人机对战改为段位赛：黑铁、青铜、白银、黄金、翡翠、白金、钻石、大师、宗师，每个段位 5 级，共 45 级，从黑铁 1 开始。": [
+"Battles vs AI are now a ranked ladder: Iron, Bronze, Silver, Gold, Emerald, Platinum, Diamond, Master and Grandmaster, with 5 levels each — 45 in all, starting at Iron 1.",
+"AI 戦がランク制になった。アイアン、ブロンズ、シルバー、ゴールド、エメラルド、プラチナ、ダイヤモンド、マスター、グランドマスターの各 5 段階、全 45 段階で、アイアン 1 から始まる。"
+],
+"每一级的敌方舰队固定不变，点主界面的段位卡片可以查看和选择。段位越高，敌舰越多、越强，电脑也打得更准、更狠；宗师会同时出动多艘旗舰。": [
+"Each level has its own fixed enemy fleet. Tap the tier card on the main screen to see them and choose one. Higher tiers bring more and stronger ships and an AI that aims better and hits harder; Grandmaster fleets field several flagships at once.",
+"敵艦隊は段階ごとに固定。メイン画面のランクカードから確認・選択できる。ランクが上がるほど敵艦は増えて強くなり、AI の命中も威力も上がる。グランドマスターでは複数の旗艦が同時に出撃する。"
+],
+"取胜就解锁下一级，失败不会降级。首次取胜另有银币奖励，打完每个段位的第 5 级奖励更多。": [
+"A win unlocks the next level; a loss never drops you back. The first win on each level pays extra silver, and more for level 5 of a tier.",
+"勝てば次の段階が解放され、負けても下がらない。各段階の初勝利には銀貨の追加報酬があり、各ランクの 5 段階目はさらに多い。"
+],
+"冷战和现代航母的甲板标线、升降机会画到海面上。": [
+"Deck markings and elevators of Cold War and modern carriers were drawn out over the water.",
+"冷戦期・現代の空母で、甲板の標示線やエレベーターが海面にはみ出していた。"
+],
+"没有弹射器的航母（例如的黎波里、出云、辽宁）被画上了弹射器。": [
+"Carriers without catapults (such as Tripoli, Izumo and Liaoning) were drawn with them.",
+"カタパルトのない空母（トリポリ、いずも、遼寧など）にカタパルトが描かれていた。"
+],
+"航母上停放的飞机会挡住舷号，并伸出甲板。": [
+"Aircraft parked on carriers covered the hull number and stuck out over the edge.",
+"空母に駐機中の機体が艦番号を隠し、甲板からはみ出していた。"
+],
+"阿利·伯克、提康德罗加、新泽西等战舰的导弹发射筒和部分战舰的鱼雷管伸出船舷。": [
+"Missile launchers on Arleigh Burke, Ticonderoga, New Jersey and others, and torpedo tubes on some ships, stuck out over the side.",
+"アーレイ・バーク、タイコンデロガ、ニュージャージーなどのミサイル発射筒や、一部の艦の魚雷発射管が舷側からはみ出していた。"
+],
+"潜艇的尾舵和艇身分离。": [
+"Submarine tail fins floated apart from the hull.",
+"潜水艦の尾舵が艇体から離れて表示されていた。"
+],
+"重新绘制 20 艘冷战和现代航母：甲板轮廓、斜角甲板、弹射器、滑跃甲板、舰岛和舷号都更接近实舰，飞机改为沿右舷停放。": [
+"20 Cold War and modern carriers have been redrawn: deck outline, angled deck, catapults, ski jump, island and hull number are closer to the real ships, and aircraft now park along the starboard edge.",
+"冷戦期・現代の空母 20 隻を描き直した。甲板の輪郭、アングルドデッキ、カタパルト、スキージャンプ、艦橋、艦番号が実艦に近くなり、機体は右舷側に並ぶ。"
+],
+"冷战和现代潜艇改为圆钝的艇首和细长的艇尾，朱姆沃尔特重新建模。": [
+"Cold War and modern submarines now have a blunt bow and a long tapering stern, and Zumwalt has been remodelled.",
+"冷戦期・現代の潜水艦は丸い艦首と細長い艦尾になり、ズムウォルトも作り直した。"
+],
+"人机对战不再选择难度；任务、沙盒和联机合作仍有五档难度。": [
+"Battles vs AI no longer ask for a difficulty; missions, sandbox and online co-op keep the five difficulties.",
+"AI 戦では難易度を選ばなくなった。ミッション、サンドボックス、オンライン協力戦には従来どおり 5 段階の難易度がある。"
+],
+"可以和 1.4.3 版本一起联机，存档可以继续使用。所有玩家的段位都从黑铁 1 开始。": [
+"Works online together with version 1.4.3, and your save carries over. Everyone starts the ladder at Iron 1.",
+"バージョン 1.4.3 とオンラインで遊べ、セーブデータもそのまま使える。ランクは全員アイアン 1 から始まる。"
+],
+"每一级的敌方舰队是固定的。取胜后解锁下一级，失败不会降级，通过的段位可以重复挑战。段位越高，敌舰越多、越强，电脑命中和伤害越高，装填越快。": [
+"Each level has its own fixed enemy fleet. A win unlocks the next level, a loss never drops you back, and cleared levels can be played again. Higher tiers bring more and stronger ships, and an AI that aims better, hits harder and reloads faster.",
+"敵艦隊は段階ごとに固定。勝てば次の段階が解放され、負けても下がらない。クリアした段階は何度でも挑戦できる。ランクが上がるほど敵艦は増えて強くなり、AI の命中・威力・装填も上がる。"
+],
+"：人机对战从黑铁 1 开始，依次是黑铁、青铜、白银、黄金、翡翠、白金、钻石、大师、宗师，每个段位 5 级，共 45 级。每一级的敌方舰队是固定的：低段位只有几艘驱逐舰，白银以后有航母，白金以后是冷战舰船，宗师会同时出动多艘旗舰。取胜就解锁下一级，首次取胜另有银币奖励，打完第 5 级奖励更多；失败不会降级。点主界面的段位卡片可以重新挑战已通过的段位。": [
+": battles vs AI start at Iron 1 and climb through Iron, Bronze, Silver, Gold, Emerald, Platinum, Diamond, Master and Grandmaster, with 5 levels each — 45 in all. Each level has its own fixed enemy fleet: just a few destroyers at the bottom, carriers from Silver on, Cold War ships from Platinum on, and several flagships at once in Grandmaster. A win unlocks the next level; the first win pays extra silver, more for level 5. A loss never drops you back. Tap the tier card on the main screen to replay cleared levels.",
+"：AI 戦はアイアン 1 から始まり、アイアン、ブロンズ、シルバー、ゴールド、エメラルド、プラチナ、ダイヤモンド、マスター、グランドマスターと進む。各 5 段階、全 45 段階。敵艦隊は段階ごとに固定で、低いランクは駆逐艦が数隻だけ、シルバー以降は空母、プラチナ以降は冷戦期の艦、グランドマスターでは複数の旗艦が同時に出撃する。勝てば次の段階が解放され、初勝利には銀貨の追加報酬があり、5 段階目はさらに多い。負けても下がらない。メイン画面のランクカードから、クリアした段階にも再挑戦できる。"
+],
+"：任务、沙盒和联机合作有简单、普通、困难、极难、不可能五档。极难和不可能的敌方预算更高，会出动冷战舰船，敌舰自带 2 级或 3 级升级，命中更准、伤害更高，银币奖励也更多（×2、×3）。": [
+": missions, sandbox and online co-op have five difficulties: Easy, Normal, Hard, Extreme and Impossible. On Extreme and Impossible the enemy gets a bigger budget, fields Cold War ships, has level 2 or 3 upgrades, aims better and hits harder — and silver rewards are higher (×2, ×3).",
+"：ミッション、サンドボックス、オンライン協力戦には、イージー・ノーマル・ハード・エクストリーム・インポッシブルの 5 段階がある。エクストリームとインポッシブルでは敵の予算が増え、冷戦期の艦が出撃し、強化レベル 2〜3 を備え、命中も威力も上がる。そのぶん銀貨報酬も多い（×2、×3）。"
 ]
 }
