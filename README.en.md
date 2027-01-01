@@ -13,12 +13,13 @@ The whole game is one HTML file. It runs in a desktop or phone browser, in Chine
 - **273 warships**: 157 from WWII, 78 from the Cold War and 38 flagships, from the US, Japan, Germany, the UK, the USSR, France, Italy, China and Russia, plus the Netherlands, Poland, Sweden, Canada, Australia, Spain, South Korea and India.
 - **Five modes**: battles against the AI (5 difficulty levels), a campaign (4 fronts, 38 missions), missions (a daily challenge and random missions), a sandbox (up to 40 v 40) and online battles for 2–4 players.
 - **Online**: free-for-all, 2v2 teams, or co-op against the computer; teammates share sight and can mark the map and send quick signals.
-- **Weapons and detection**: guns, torpedoes, missiles, depth charges, mines, carrier squadrons, anti-submarine helicopters, submarines, smoke, radar and sonar.
+- **Weapons and detection**: guns, torpedoes, missiles (Cold War ships and later), depth charges, mines, carrier squadrons, anti-submarine helicopters, submarines, smoke, radar and sonar.
 - **35 maps**: 23 of them follow the shape of real waters, such as Ironbottom Sound, Surigao Strait, the Sunda Strait, the Hawaiian Islands, Scapa Flow and the Strait of Gibraltar.
 - **Harbours**: one near every starting point; ships are repaired there and carriers get new aircraft.
 - **Close-ups**: zoom in to see details of ships, shells, waves, trees and villages.
 - **Dockyard**: search ships by name; filter by nation, trait, equipment and era.
 - **Capture points**, module damage and damage control, day/night and weather, 29 captains, ranks and national traits.
+- **Medals and achievements**: 17 battle medals and 13 long-term achievements in three steps.
 - **Room rules**: online, the host can decide how torpedoes, missiles and aircraft are controlled, and limit ship types, eras, fleet size, map size and more.
 - **Battle report**: damage, hit rate, spotting and kills of every ship on both sides.
 - Every hotkey can be changed. All sound and music is synthesised at run time.
@@ -74,5 +75,5 @@ This rebuilds `index.html` and `steam-app/app/index.html` from `source/game.html
 ## Notes
 
 - Ship data is based on public World of Warships figures and historical sources, simplified for this game. This is an unofficial fan game. It is not affiliated with Wargaming and uses none of its art, models or sounds.
-- Gold is only an in-game number. No payment service is connected and it cannot be bought.
+- Gold is only an in-game number. It cannot be obtained at the moment and has no use yet; no payment service is connected and it cannot be bought.
 - See [THIRD_PARTY.md](THIRD_PARTY.md) for third-party licences and [CHANGELOG.md](CHANGELOG.md) for changes. Older versions are kept in their own `version/…` branches.

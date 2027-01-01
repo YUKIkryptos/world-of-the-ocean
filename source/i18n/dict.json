@@ -276,7 +276,7 @@
 "対空ミサイル"
 ],
 "防空": [
-"SAM",
+"Anti-air",
 "対空"
 ],
 "驱逐舰、巡洋舰、战列舰、航母可装备。自动拦截 7 km 内来袭的敌方导弹，没有导弹时攻击敌机。": [
@@ -1172,7 +1172,7 @@
 "{0}km以内の敵ミサイル・命中率 {1}%"
 ],
 "对空": [
-"Anti-air",
+"SAM",
 "対空"
 ],
 "没有导弹时攻击 {0} km 内的敌机": [
@@ -8306,5 +8306,433 @@
 "改动": [
 "Changed",
 "変更"
+],
+"最多 4 人。先用分享按钮，以好友的 Claude 账号邀请对方（通过公开链接打开的访客连不上房间）。然后大家同时打开本页，一人创建房间，把房间号发给其他人加入。房主选择混战、2V2 组队或合作。联机对战可以使用全部舰船，升级可直接用到 3 级（仍占用点数）；房主可以分别设置每个人的预算，也可以在「房间规则」里规定手动或自动发射鱼雷、允许使用的舰船等。混战和 2V2 不发银币，合作会发。对战由房主的设备计算，房主请保持本页在前台。": [
+"Up to 4 players. Use the Share button to invite friends with their Claude accounts (visitors via a public link can't join rooms). Then everyone opens this page, one person creates a room and sends the room number to the others. The host picks free-for-all, 2v2 teams or co-op. Online battles allow every ship, and upgrades go straight to level 3 (they still cost points); the host can set each player's budget separately. Free-for-all and 2v2 give no silver; co-op does. The battle runs on the host's device, so the host should keep this page in the foreground.",
+"最大4人。共有ボタンで友だちのClaudeアカウントを招待します（公開リンクの訪問者はルームに入れません）。全員がこのページを開き、1人がルームを作って番号を他の人に伝えます。対戦形式（個人戦・2対2・協力）はホストが選びます。オンライン対戦では全艦を使え、強化はレベル3まで使えます（ポイントは消費）。ホストは各プレイヤーの予算を個別に設定できます。個人戦と2対2では銀貨は得られず、協力では得られます。対戦はホストの端末で計算されるので、ホストはこのページを前面に表示したままにしてください。"
+],
+"二战与冷战名舰即时战略海战。编组舰队，按隐蔽性互相侦测，用雷达、水听、舰载机找出藏在迷雾里的敌人；打赢战斗赚银币，解锁更多战舰和升级。": [
+"Real-time naval strategy with famous WWII and Cold War warships. Build a fleet, spot the enemy by concealment, and use radar, hydrophones and aircraft to find ships hidden in the fog. Win battles to earn silver and unlock more ships and upgrades.",
+"第二次大戦と冷戦期の名艦によるリアルタイム海戦ストラテジー。艦隊を編成し、見つかりにくさを生かして互いを探り合い、レーダー・ソナー・艦載機で霧の中の敵を見つけ出そう。勝利で銀貨を稼ぎ、艦や強化を解放できる。"
+],
+"：四条战线共 38 关：美国海军、日本海军（太平洋），皇家海军、德意海军（大西洋和地中海），按时间顺序重现珊瑚海、中途岛、莱特湾、丹麦海峡、北角等著名海战。除了全歼敌舰，还有坚守、突围、护送运输船等目标。每过一关解锁一艘本方战舰（正式模式里也能用），并逐步开放鱼雷、雷达、烟幕和各项强化。没有的舰艇会用同级或相近的舰艇代表。": [
+": 38 missions on four fronts — the US and Japanese navies in the Pacific, and the Royal Navy and the German & Italian navies in the Atlantic and Mediterranean — following famous battles in order: the Coral Sea, Midway, Leyte Gulf, the Denmark Strait, the North Cape and more. Besides sinking every enemy you will hold out, break through and escort transports. Each first clear unlocks a ship of that side (usable in standard modes too) and gradually opens torpedoes, radar, smoke and fleet-wide upgrades. Ships not in the game are played by sister or similar ships.",
+"：4 つの戦線、全 38 ステージ。米海軍・日本海軍（太平洋）、イギリス海軍・独伊海軍（大西洋と地中海）で、珊瑚海、ミッドウェー、レイテ沖、デンマーク海峡、北岬沖などの有名な海戦を時系列で再現する。敵の全滅のほか、一定時間の防衛、突破、輸送船護衛などの目標もある。初クリアごとにその陣営の艦が解放され（通常モードでも使用可）、魚雷・レーダー・煙幕と各種の強化も順に開放される。ゲームにない艦は同型艦や近い艦が代役を務める。"
+],
+"：所有战舰免费使用，升级可直接用到 3 级（仍占用点数），预算可以自定义为 500–30000 点。双方各最多 40 艘，船坞里可以一次加入 5 艘或 10 艘；点「调整」展开单艘的设置。地图大小可选小型、标准、大型、超大型。普通难度下敌舰数量与你相同、总点数相当；简单约为 0.75 倍，困难 1.25 倍，极难 1.5 倍，不可能 2 倍。你带冷战舰船时，敌方也会出动冷战舰船。沙盒舰队单独保存，打完不发银币。": [
+": Every ship is free, upgrades go straight to level 3 (they still cost points), and the budget can be set from 500 to 30000 points. Each side can have up to 40 ships, and the Dockyard can add 5 or 10 at once; tap “Adjust” to open one ship’s settings. Map size can be small, standard, large or extra large. On Normal the enemy has as many ships as you and about the same total points; Easy has about 0.75×, Hard 1.25×, Extreme 1.5× and Impossible 2× your number. If you bring Cold War ships, the enemy brings some too. The sandbox fleet is saved separately and earns no silver.",
+"：全艦艇が無料。強化はレベル 3 まで使え（ポイントは消費）、予算は 500〜30000 点で自由に設定できる。両軍とも最大 40 隻で、ドックで 5 隻・10 隻まとめて追加できる。「調整」をタップすると 1 隻ずつ設定を開く。マップの広さは小型・標準・大型・超大型から選べる。「ノーマル」では敵艦の数が自軍と同じで、合計ポイントもほぼ同じ。「イージー」は約 0.75 倍、「ハード」1.25 倍、「エクストリーム」1.5 倍、「インポッシブル」2 倍の隻数になる。冷戦期の艦を使うと、敵も冷戦期の艦を出す。サンドボックスの艦隊は別に保存され、銀貨はもらえない。"
+],
+"：2–4 人，使用全部舰船，由房主选择对战方式、海图、胜利条件、时间与天气、水雷区，并分别设置每个人的预算。混战时每人各自为战：3–4 人使用大型地图、从四个角出发，打到只剩一方；先被全歼的房主会进入观战；两岸夹海的海图只用于 2 人混战。混战和 2V2 不发银币。": [
+": 2–4 players with every ship. The host picks the way of playing, map, victory condition, time, weather and mines, and sets each player's budget separately. In a free-for-all everyone fights alone: with 3–4 players the map is large, everyone starts from a corner and the last fleet left wins. A host whose fleet is wiped out keeps watching as a spectator. Maps with land on both sides are only for 2-player free-for-alls. Free-for-all and 2v2 give no silver.",
+"：2～4 人で、全艦を使える。対戦形式、マップ、勝利条件、時間帯と天候、機雷原、各プレイヤーの予算はホストが決める。個人戦では全員が敵同士。3～4 人なら大型マップの四隅から出撃し、最後の 1 人になるまで戦う。先に全滅したホストは観戦を続ける。両岸を陸に挟まれたマップは 2 人の個人戦専用。個人戦と 2対2 では銀貨は得られない。"
+],
+"：房主可以在房间里打开「房间规则」，统一规定鱼雷和反舰导弹是手动还是自动发射、舰载机和损管由谁操作，限定舰船时代，设置每人最多舰船、地图大小和战斗节奏，以及是否允许潜艇、航母、布雷、舰长、升级和加速。其他玩家能看到全部规则；不符合规则的舰船会标红，换掉以后才能开始。规则会保存在房主的设备上，下次建房自动沿用。": [
+": the host can open “Room rules” in the room to decide for everyone whether torpedoes and anti-ship missiles are launched by hand or automatically and how aircraft and damage control work, to limit the era of the ships, to set the maximum number of ships per player, the map size and the pace, and to allow or forbid submarines, carriers, minelaying, captains, upgrades and speeding up. The other players see all the rules; ships that break them are marked in red and must be replaced before the battle can start. The rules are saved on the host's device and used again next time.",
+"：ホストはルームで「ルームのルール」を開き、魚雷と対艦ミサイルを手動にするか自動にするか、艦載機と応急修理の扱い、艦の時代、1人あたりの最大隻数、マップの広さ、戦闘のテンポを決められる。潜水艦、空母、機雷設置、艦長、強化、早送りを許可するかどうかも選べる。ほかのプレイヤーもすべてのルールを確認でき、ルールに合わない艦は赤で表示され、入れ替えるまで開始できない。ルールはホストの端末に保存され、次回も使われる。"
+],
+"：「我的舰队」上方有 5 个编队方案，点一下就能切换，每套舰队、升级和舰长分别保存。人机对战与剧情、沙盒、联机对战各有自己的 5 套。可以在「名称」里给当前方案改名。切换后超出预算或还没解锁的舰艇会被移除。": [
+": Above “My fleet” there are 5 fleet presets; tap one to switch. Each keeps its own ships, upgrades and captains. Battles vs AI, sandbox and online battles each have their own 5 presets. Rename the current preset in “Name”. After switching, ships over budget or not yet unlocked are removed.",
+"：「マイ艦隊」の上に 5 つの編成プリセットがあり、タップで切り替えられる。艦艇・強化・艦長はプリセットごとに保存される。AI 戦、サンドボックス、オンライン対戦はそれぞれ別の 5 つを持つ。「名前」で現在のプリセット名を変更できる。切り替え後、予算超過やまだ解放していない艦艇は外される。"
+],
+"：已拥有的战舰可以用银币解锁四项升级，每项最多 3 级：火力（每级装填 −5%、伤害 +5%）、装甲（血量 +6%）、机动（航速 +3%、隐蔽距离 −4%）、防空（防空炮伤害 +12%、射程 +4%，防空导弹装填 −5%；潜艇没有这一项）。出战时在「我的舰队」里逐艘开启，每级占用该舰约 5% 的舰队点数（最少 10 点）。": [
+": owned ships have four upgrades unlocked with silver, up to level 3 each: firepower (per level reload −5%, damage +5%), armour (HP +6%), mobility (speed +3%, detection range −4%) and anti-air (AA gun damage +12%, range +4%, anti-air missile reload −5%; not for submarines). For each battle you switch them on per ship under \"My fleet\"; every level costs about 5% of that ship's fleet points (at least 10).",
+"：所有艦は銀貨で4種の強化を解放でき、各最大レベル3：火力（1レベルごとに装填−5%、ダメージ+5%）、装甲（HP+6%）、機動（速度+3%、見つかる距離−4%）、対空（対空砲のダメージ+12%・射程+4%、対空ミサイルの装填−5%。潜水艦にはなし）。出撃時に「マイ艦隊」で艦ごとに設定し、1レベルごとにその艦の艦隊ポイントの約5%（最低10）を使う。"
+],
+"：共 78 艘，来自美、苏、英、法、德、意、日、中、瑞典、加拿大和澳大利亚，包括阿利·伯克、提康德罗加、基洛夫、肯达级、谢菲尔德、让·巴尔（1955）、福莱斯特、尼米兹、基洛级、鹦鹉螺等。数值明显高于二战舰船，多数自带反舰导弹或防空导弹，核潜艇可以一直潜航，冷战航母使用更快、更耐打的喷气式飞机。正式模式中用银币解锁，沙盒和联机对战可以免费使用。黄金目前没有获取方式，也没有用途。": [
+": 78 ships from the US, USSR, UK, France, West Germany, Italy, Japan, China, Sweden, Canada and Australia, including Arleigh Burke, Ticonderoga, Kirov, Kynda, Sheffield, Jean Bart (1955), Forrestal, Nimitz, Kilo and Nautilus. Their stats are well above WWII ships; most carry built-in anti-ship or anti-air missiles, nuclear submarines can stay submerged indefinitely, and Cold War carriers fly faster, tougher jets. In standard modes they are unlocked with silver; sandbox and online battles can use them for free. Gold cannot be obtained at the moment and has no use yet.",
+"：米・ソ・英・仏・西独・伊・日・中・スウェーデン・カナダ・オーストラリアの全78隻。アーレイ・バーク、タイコンデロガ、キーロフ、キンダ級、シェフィールド、ジャン・バール（1955）、フォレスタル、ニミッツ、キロ級、ノーチラスなど。性能は第二次大戦の艦艇を大きく上回り、多くは対艦・対空ミサイルを標準搭載。原潜は潜航し続けられ、冷戦期の空母はより速く頑丈なジェット機を運用する。通常モードでは銀貨で解放し、サンドボックスとオンライン対戦では無料で使える。金貨は現在入手方法がなく、使い道もない。"
+],
+"舰船数据参考《战舰世界》公开资料与史实，部分为近似值，并按本游戏比例简化：伤害按 30% 计算，鱼雷航速按 80% 计算（页面上显示的数值都已换算）。冷战舰船的数值按公开资料大幅简化，只求相对强弱合理。本作是非官方的同人小游戏。": [
+"Ship data is based on public World of Warships information and history; some values are approximate and simplified to this game's scale: damage is counted at 30% and torpedo speed at 80% (all numbers shown on this page are already converted). Cold War ship stats are heavily simplified from public sources, aiming only for sensible relative strength. This is an unofficial fan game.",
+"艦船データは『World of Warships』の公開情報と史実を参考にした近似値で、本作の尺度に合わせて簡略化している：ダメージは30%、魚雷速度は80%で計算（ページ上の数値はすべて換算済み）。冷戦期の艦の数値は公開資料から大きく簡略化し、相対的な強さが妥当になるようにしただけ。本作は非公式のファンゲームです。"
+],
+"防空炮伤害 +12%、射程 +4% · 防空导弹装填 −5%": [
+"AA gun damage +12%, range +4% · anti-air missile reload −5%",
+"対空砲のダメージ +12%、射程 +4%・対空ミサイルの装填 −5%"
+],
+"铜": [
+"Bronze",
+"銅"
+],
+"银": [
+"Silver",
+"銀"
+],
+"金": [
+"Gold",
+"金"
+],
+"白金": [
+"Platinum",
+"プラチナ"
+],
+"完璧归航": [
+"Flawless Return",
+"全艦帰還"
+],
+"普通及以上难度，击沉至少 6 艘敌舰，没有损失任何战舰。": [
+"On Normal or harder, sink at least 6 enemy ships without losing any of yours.",
+"ノーマル以上で、1 隻も失わずに敵艦を 6 隻以上撃沈する。"
+],
+"毫发无伤": [
+"Untouched",
+"ほぼ無傷"
+],
+"普通及以上难度，击沉至少 6 艘敌舰，全舰队承受的伤害不超过总血量的 8%。": [
+"On Normal or harder, sink at least 6 enemy ships while your fleet takes no more damage than 8% of its total HP.",
+"ノーマル以上で敵艦を 6 隻以上撃沈し、艦隊が受けたダメージを合計 HP の 8% 以下に抑える。"
+],
+"以少胜多": [
+"Against the Odds",
+"寡兵の勝利"
+],
+"在人机对战或任务模式中，普通及以上难度，用不超过敌方一半点数的舰队取胜。": [
+"In a battle vs AI or a mission on Normal or harder, win with a fleet worth no more than half the enemy’s points.",
+"AI 戦かミッションのノーマル以上で、敵の半分以下のポイントの艦隊で勝利する。"
+],
+"逆风破浪": [
+"Into the Wind",
+"逆風を越えて"
+],
+"在人机对战或任务模式中，以极难难度取胜。": [
+"Win a battle vs AI or a mission on Extreme.",
+"AI 戦かミッションのエクストリームで勝利する。"
+],
+"化不可能为可能": [
+"Impossible, Done",
+"不可能を可能に"
+],
+"在人机对战或任务模式中，以不可能难度取胜。": [
+"Win a battle vs AI or a mission on Impossible.",
+"AI 戦かミッションのインポッシブルで勝利する。"
+],
+"孤舰奋战": [
+"Last Ship Standing",
+"最後の 1 隻"
+],
+"带至少 5 艘战舰出战，最后只剩 1 艘，仍然取胜。": [
+"Start with at least 5 ships and win with only 1 left.",
+"5 隻以上で出撃し、残り 1 隻になっても勝利する。"
+],
+"独当一面": [
+"One-Ship Fleet",
+"一騎当千"
+],
+"同一艘战舰在一场战斗中击沉至少 5 艘敌舰。": [
+"Sink at least 5 enemy ships with the same ship in one battle.",
+"1 隻の艦が 1 回の戦闘で敵艦を 5 隻以上撃沈する。"
+],
+"人人有功": [
+"Everyone Counts",
+"全艦に戦果"
+],
+"带至少 5 艘战舰出战，每一艘都击沉过敌舰。": [
+"Start with at least 5 ships and have every one of them sink an enemy ship.",
+"5 隻以上で出撃し、すべての艦が敵艦を 1 隻以上撃沈する。"
+],
+"神炮手": [
+"Sharpshooter",
+"名砲手"
+],
+"一场战斗中主炮至少发射 300 发，命中率达到 55%。": [
+"Fire at least 300 main gun shells in one battle with a hit rate of 55% or more.",
+"1 回の戦闘で主砲を 300 発以上撃ち、命中率 55% 以上を記録する。"
+],
+"雷击专家": [
+"Torpedo Expert",
+"雷撃の達人"
+],
+"一场战斗中鱼雷命中至少 25 次。": [
+"Score at least 25 torpedo hits in one battle.",
+"1 回の戦闘で魚雷を 25 本以上命中させる。"
+],
+"制海之翼": [
+"Wings over the Sea",
+"海を制する翼"
+],
+"普通及以上难度，舰载机造成的伤害占全舰队的 60% 以上。": [
+"On Normal or harder, have carrier aircraft deal at least 60% of your fleet’s damage.",
+"ノーマル以上で、艦隊の与えたダメージの 60% 以上を艦載機で稼ぐ。"
+],
+"防空屏障": [
+"Flak Wall",
+"鉄壁の対空網"
+],
+"一场战斗中击落至少 100 架飞机和导弹。": [
+"Shoot down at least 100 aircraft and missiles in one battle.",
+"1 回の戦闘で航空機とミサイルを合計 100 以上撃墜する。"
+],
+"水下陷阱": [
+"Hidden Danger",
+"海中の罠"
+],
+"一场战斗中，己方布设的水雷命中敌舰至少 3 次。": [
+"Have mines laid by your ships hit enemies at least 3 times in one battle.",
+"1 回の戦闘で、自軍の敷設した機雷を敵艦に 3 回以上命中させる。"
+],
+"不沉之舰": [
+"Unsinkable",
+"不沈艦"
+],
+"一艘战舰承受的伤害超过自身血量的 1.2 倍，战斗结束时仍未沉没。": [
+"Have a ship take more than 1.2× its own HP in damage and still be afloat at the end.",
+"1 隻の艦が自身の HP の 1.2 倍以上のダメージを受け、戦闘終了まで生き残る。"
+],
+"闪电战": [
+"Lightning Strike",
+"電撃戦"
+],
+"普通及以上难度，6 分钟内取胜，并击沉至少 6 艘敌舰。": [
+"On Normal or harder, win within 6 minutes and sink at least 6 enemy ships.",
+"ノーマル以上で、6 分以内に敵艦を 6 隻以上撃沈して勝利する。"
+],
+"狼群战术": [
+"Wolfpack",
+"群狼戦術"
+],
+"普通及以上难度，只用潜艇取胜。": [
+"On Normal or harder, win with submarines only.",
+"ノーマル以上で、潜水艦だけで勝利する。"
+],
+"小舰大志": [
+"Small Ships, Big Plans",
+"小さな艦の大仕事"
+],
+"困难及以上难度，只用驱逐舰取胜。": [
+"On Hard or harder, win with destroyers only.",
+"ハード以上で、駆逐艦だけで勝利する。"
+],
+"海上猎手": [
+"Sea Hunter",
+"海の狩人"
+],
+"累计击沉 {0} 艘敌舰": [
+"Sink {0} enemy ships in total",
+"敵艦を累計 {0} 隻撃沈する"
+],
+"常胜将军": [
+"Proven Winner",
+"常勝提督"
+],
+"累计取胜 {0} 场": [
+"Win {0} battles in total",
+"累計 {0} 回勝利する"
+],
+"长空守望": [
+"Sky Watch",
+"空の守り"
+],
+"累计击落 {0} 架飞机和导弹": [
+"Shoot down {0} aircraft and missiles in total",
+"航空機とミサイルを累計 {0} 撃墜する"
+],
+"无惧强敌": [
+"Undaunted",
+"強敵に挑む者"
+],
+"以极难或不可能难度取胜 {0} 场（剧情除外）": [
+"Win {0} battles on Extreme or Impossible (campaign excluded)",
+"エクストリームかインポッシブルで {0} 回勝利する（キャンペーンを除く）"
+],
+"历史见证者": [
+"Witness to History",
+"歴史の目撃者"
+],
+"通过 {0} 个剧情关卡": [
+"Clear {0} campaign missions",
+"キャンペーンを {0} ステージクリアする"
+],
+"每日之星": [
+"Daily Star",
+"毎日の星"
+],
+"在 {0} 天的每日挑战中拿满三颗星": [
+"Earn all three stars in the daily challenge on {0} days",
+"デイリーチャレンジで {0} 日分の三つ星を獲得する"
+],
+"风雨无阻": [
+"Rain or Shine",
+"皆勤"
+],
+"连续 {0} 天完成每日挑战": [
+"Complete the daily challenge {0} days in a row",
+"デイリーチャレンジを {0} 日連続で達成する"
+],
+"舰队收藏家": [
+"Fleet Collector",
+"艦隊コレクター"
+],
+"解锁 {0} 艘战舰": [
+"Unlock {0} ships",
+"艦を {0} 隻解放する"
+],
+"万国海军": [
+"Navies of the World",
+"万国の海軍"
+],
+"精益求精": [
+"Fully Fitted",
+"究極の整備"
+],
+"把 {0} 艘战舰的全部升级提到 3 级": [
+"Raise every upgrade to level 3 on {0} ships",
+"{0} 隻の艦で、すべての強化をレベル 3 にする"
+],
+"名将云集": [
+"Hall of Captains",
+"名将ぞろい"
+],
+"培养出 {0} 位 10 级舰长": [
+"Train {0} captains to level 10",
+"艦長を {0} 人レベル 10 まで育てる"
+],
+"步步高升": [
+"Rising Through the Ranks",
+"出世街道"
+],
+"晋升到{0}": [
+"Reach the rank of {0}",
+"{0}に昇進する"
+],
+"勋章满堂": [
+"Full Display Case",
+"勲章の間"
+],
+"获得 {0} 种战斗勋章": [
+"Earn {0} different battle medals",
+"戦闘勲章を {0} 種類獲得する"
+],
+"导弹选配已取消，退还 {0} 银币": [
+"Optional missiles were removed: {0} silver refunded",
+"ミサイルの追加装備は廃止：銀貨 {0} 枚を返却"
+],
+"达成 {0} 项成就，奖励 {1} 银币": [
+"{0} achievements reached: +{1} silver",
+"実績を {0} 件達成：銀貨 +{1}"
+],
+"达成成就「{0}」，奖励 {1} 银币": [
+"Achievement “{0}”: +{1} silver",
+"実績「{0}」を達成：銀貨 +{1}"
+],
+"获得 {0} 次": [
+"Earned {0}×",
+"獲得 {0} 回"
+],
+"首次获得奖励 {0} 银币": [
+"First time: +{0} silver",
+"初回報酬：銀貨 {0} 枚"
+],
+"奖励 {0} 银币": [
+"Reward: {0} silver",
+"報酬：銀貨 {0} 枚"
+],
+"在人机对战、剧情和任务模式中取胜，并达到条件就能获得，可以重复获得。沙盒和联机对战不计。": [
+"Win a battle vs AI, a campaign mission or a mission and meet the condition to earn a medal. Medals can be earned again and again. Sandbox and online battles don’t count.",
+"AI 戦・キャンペーン・ミッションで勝利し、条件を満たすと獲得できる。何度でも獲得可能。サンドボックスとオンライン対戦は対象外。"
+],
+"已全部达成": [
+"All steps reached",
+"すべて達成"
+],
+"勋章": [
+"Medal",
+"勲章"
+],
+"成就": [
+"Achievement",
+"実績"
+],
+"再次获得": [
+"Again",
+"再獲得"
+],
+"火力强化 1 级": [
+"Firepower +1 level",
+"火力強化 1 段階"
+],
+"防空强化 1 级": [
+"Anti-air +1 level",
+"対空強化 1 段階"
+],
+"装甲强化 1 级": [
+"Armour +1 level",
+"装甲強化 1 段階"
+],
+"勋章与成就：战斗中达成特定目标可获得 17 种战斗勋章（例如不损失任何战舰取胜），另有 13 项分三档的生涯成就，首次达成奖励银币。点主菜单右上角的勋章图标查看。": [
+"Medals and achievements: 17 battle medals for special feats, such as winning without losing a ship, and 13 long-term achievements in three steps. The first time pays silver. Tap the medal icon at the top right of the main menu.",
+"勲章と実績：「1 隻も失わずに勝利」など特別な目標で獲得できる戦闘勲章 17 種と、3 段階の長期実績 13 種を追加。初回は銀貨がもらえます。メインメニュー右上の勲章アイコンから確認できます。"
+],
+"战舰升级新增第四项「防空」，共三档：提高防空炮的伤害和射程，并缩短防空导弹的装填时间。潜艇没有这一项。": [
+"A fourth ship upgrade, “Anti-air”, with three levels: more damage and range for AA guns and faster reload for anti-air missiles. Submarines don’t have it.",
+"艦の強化に 4 つ目の「対空」を追加（3 段階）。対空砲のダメージと射程が上がり、対空ミサイルの装填が速くなります。潜水艦にはありません。"
+],
+"冷战舰船改用银币解锁。黄金保留显示，目前没有获取方式，也没有用途。": [
+"Cold War ships are now unlocked with silver. Gold is still shown, but it can’t be obtained and has no use for now.",
+"冷戦期の艦は銀貨で解放できるようになりました。金貨の表示は残りますが、現在は入手方法も使い道もありません。"
+],
+"取消导弹选配：二战舰船不再装备导弹，只有冷战以后的舰船自带导弹。已解锁的导弹按原价退还银币。": [
+"Optional missiles are gone: WWII ships no longer carry missiles, only ships from the Cold War onwards have them built in. Missiles you had unlocked are refunded in silver at full price.",
+"ミサイルの追加装備を廃止。第二次大戦の艦はミサイルを積まなくなり、冷戦期以降の艦だけが標準で搭載します。解放済みのミサイルは銀貨で全額返却します。"
+],
+"剧情模式中原来奖励导弹的关卡，改为奖励火力、防空和装甲强化。": [
+"Campaign missions that used to give missiles now give firepower, anti-air and armour upgrades.",
+"キャンペーンでミサイルがもらえたステージの報酬は、火力・対空・装甲の強化に変わりました。"
+],
+"电脑的二战舰船也不再携带导弹，省下的点数用来增加战舰和升级。": [
+"The computer’s WWII ships carry no missiles either; the points saved go into ships and upgrades.",
+"AI の第二次大戦艦もミサイルを積まなくなり、浮いたポイントは艦と強化に回されます。"
+],
+"房间规则去掉了「允许加装导弹」。": [
+"The room rule “Allow extra missiles” was removed.",
+"ルームのルールから「ミサイルの追加装備を許可」を削除しました。"
+],
+"舰船规则有变化，联机时所有人都需要更新到 1.4.3。存档可以继续使用。": [
+"Ship rules have changed, so everyone needs version 1.4.3 to play online together. Your progress carries over.",
+"艦のルールが変わったため、オンラインで遊ぶには全員が 1.4.3 に更新する必要があります。セーブデータはそのまま使えます。"
+],
+"勋章与成就": [
+"Medals & achievements",
+"勲章と実績"
+],
+"战斗勋章": [
+"Battle medals",
+"戦闘勲章"
+],
+"生涯成就": [
+"Achievements",
+"長期実績"
+],
+"反舰": [
+"ASM",
+"対艦"
+],
+"：火力、装甲、机动、防空都可直接用到 3 级，在「当前编队」里逐艘开启（每级": [
+": firepower, armour, mobility and anti-air can all go straight to level 3 — switch them on per ship under \"Line-up\" (",
+"：火力・装甲・機動・対空はすべてレベル3まで使える。「編成」で艦ごとに設定（1レベル"
+],
+"：点主菜单右上角的勋章图标查看。战斗勋章在人机对战、剧情和任务模式中取胜并达到条件时获得，可以重复获得；生涯成就按累计进度分铜、银、金三档。首次达成都会奖励银币。": [
+": tap the medal icon at the top right of the main menu. Battle medals are earned by winning a battle vs AI, a campaign mission or a mission while meeting a condition, and can be earned repeatedly. Achievements follow your overall progress in three steps: bronze, silver and gold. Each pays silver the first time.",
+"：メインメニュー右上の勲章アイコンで確認できる。戦闘勲章は AI 戦・キャンペーン・ミッションで勝利し、条件を満たすと獲得でき、何度でも獲得できる。長期実績は累計の進み具合に応じて銅・銀・金の 3 段階。どちらも初回は銀貨がもらえる。"
+],
+"冷战舰船": [
+"Cold War ships",
+"冷戦期の艦"
+],
+"：只有冷战以后的舰船带有导弹，型号和备弹写在战舰卡片上，不能更换；二战舰船没有导弹。反舰导弹会追踪已发现的目标，敌方防空炮和防空导弹都能把它打下来；防空导弹自动拦截来袭导弹和敌机。": [
+": only ships from the Cold War onwards carry missiles. The type and number are on the ship card and can’t be changed; WWII ships have none. Anti-ship missiles home in on spotted targets, and enemy AA guns and anti-air missiles can shoot them down. Anti-air missiles automatically intercept incoming missiles and aircraft.",
+"：ミサイルを積むのは冷戦期以降の艦だけ。種類と搭載数は艦のカードに書かれていて、変更はできない。第二次大戦の艦にはない。対艦ミサイルは発見済みの目標を追尾し、敵の対空砲や対空ミサイルで撃ち落とされることがある。対空ミサイルは飛来するミサイルと敵機を自動迎撃する。"
+],
+"冷战舰船（斯普鲁恩斯、基洛夫、尼米兹等）现在用银币解锁。": [
+"Cold War ships (Spruance, Kirov, Nimitz and others) are now unlocked with silver.",
+"冷戦期の艦（スプルーアンス、キーロフ、ニミッツなど）は銀貨で解放できます。"
+],
+"黄金目前没有获取方式，也没有用途，只保留显示。": [
+"Gold can’t be obtained at the moment and has no use yet; it is only shown.",
+"金貨は現在入手方法も使い道もなく、表示だけを残しています。"
+],
+"拥有 {0} 个国家的战舰（旗舰不计）": [
+"Own ships from {0} nations (flagships don’t count)",
+"{0} か国の艦を所有する（旗艦を除く）"
 ]
 }
