@@ -37,6 +37,11 @@ $('srvStop').addEventListener('click',()=>{NET.busy=null;oceanNet.cancel();lobby
 $('presets').addEventListener('click',""")
 # waking the server starts as soon as the online tab is opened
 rep("setMode(b.dataset.mode);if(G.mode==='pvp'&&","setMode(b.dataset.mode);if(G.mode==='pvp')oceanNet.wake();if(G.mode==='pvp'&&")
+# player count: what the page is doing, and a switch in the settings
+rep('''    <h3 id="keyH">键盘快捷键（电脑）</h3>''','''    <div id="setStR" hidden><h3 style="margin-bottom:10px">人数统计</h3>
+    <label class="tg"><input type="checkbox" id="setSt"><span><b>参与匿名人数统计</b><small>游戏打开时每分钟向服务器报到一次，只用来计算有多少人在玩。发送的是每天更换的随机编号，以及你在主界面、战斗还是联机，不包含姓名和存档。</small></span></label></div>
+    <h3 id="keyH">键盘快捷键（电脑）</h3>''')
+rep("$('srv').value=oceanNet.norm(","oceanNet.phase=()=>G.phase==='battle'?(G.pvp?2:1):0;$('setStR').hidden=!oceanNet.stat.avail();$('setSt').checked=oceanNet.stat.on();$('setSt').addEventListener('change',e=>oceanNet.stat.set(e.target.checked));\n$('srv').value=oceanNet.norm(")
 # 3. save location text
 rep("off:'进度保存在本设备的浏览器里。'","off:'进度保存在本机。'")
 tmp_src=os.path.join(H,'_standalone_src.html');tmp_out=os.path.join(H,'_standalone_built.html')
@@ -53,7 +58,7 @@ assert o.count('<script>')==1
 o=o.replace('<script>','<script>\n'+ad+'\n</script>\n<script>',1)
 # default relay server for the web version; the desktop version reads its own config.json
 srv=json.load(open(os.path.join(H,'server.json'),encoding='utf-8')).get('default','')
-web=o.replace('<script>','<script>window.NUTAO_DEFAULT_SERVER='+json.dumps(srv).replace('<','\\u003c')+'</script>\n<script>',1) if srv else o
+web=o.replace('<script>','<script>window.NUTAO_STATS=1;window.NUTAO_DEFAULT_SERVER='+json.dumps(srv).replace('<','\\u003c')+'</script>\n<script>',1) if srv else o
 open(os.path.join(R,'index.html'),'w',encoding='utf-8').write(web)
 print('standalone ok',len(web),'default server:',srv or 'ws://localhost:8787')
 # desktop (Electron) copy: bundled fonts instead of Google Fonts

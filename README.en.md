@@ -27,6 +27,8 @@ The whole game is one HTML file. It runs in a desktop or phone browser, in Chine
 
 Download the repository and open `index.html`. Progress is saved in your browser.
 
+While the web version is open it checks in with the online server once a minute, only to count players: a random number that changes every day, and whether you are in the menu, a battle or an online battle. Turn it off under Settings → Player count. The numbers are at https://world-of-the-ocean.onrender.com/stats.
+
 ## Folders
 
 | Path | Purpose |

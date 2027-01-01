@@ -80,6 +80,18 @@
    await Promise.race([r._wait,new Promise((_,rej)=>setTimeout(()=>rej(new Error('join timeout')),7000))]).catch(e=>{rooms.delete(name);throw e});
    return r},
   peers:()=>[],presence:async()=>{},onPeers:()=>()=>{},emit:async()=>{},on:()=>()=>{},connected:()=>!!ws&&ws.readyState===1,onConnection:()=>()=>{}};
- window.oceanNet={norm,wake,cancel,def:DEF,local:()=>isLocal(SRV())};
+ // ---- anonymous player count (web version only) ----
+ // Once a minute while the page is visible: a random number that is thrown away every day, and menu / battle / online battle.
+ const stat=(()=>{const DAY=()=>Math.floor((Date.now()+324e5)/864e5),get=k=>{try{return JSON.parse(localStorage.getItem('nutao3-'+k))}catch(e){return null}},put=(k,v)=>{try{localStorage.setItem('nutao3-'+k,JSON.stringify(v))}catch(e){}};
+  let id=null,last=0;const avail=()=>!!window.NUTAO_STATS&&!isLocal(DEF()),on=()=>{if(!avail())return false;const v=get('stat');return v==null?!navigator.globalPrivacyControl:!!v};
+  const url=()=>DEF().replace(/^ws/i,'http')+'/beat';
+  const post=(i,m)=>{try{fetch(url(),{method:'POST',mode:'no-cors',cache:'no-store',credentials:'omit',referrerPolicy:'no-referrer',keepalive:true,body:i+' '+m}).catch(()=>{})}catch(e){}};
+  function me_(){const d=DAY();if(!id)id=get('day');if(!id||id.d!==d||!/^[a-z0-9]{8,24}$/.test(id.i)){if(id&&last&&id.i)post(id.i,9);id={d,i:Math.random().toString(36).slice(2,10).padEnd(8,'0')+Math.random().toString(36).slice(2,8)};put('day',id)}return id.i}
+  function beat(){if(!on()||document.hidden)return;let m=0;try{m=window.oceanNet.phase()}catch(e){}const i=me_();last=Date.now();post(i,m)}
+  function bye(){if(!last||!id)return;last=0;const b=id.i+' 9';try{if(navigator.sendBeacon&&navigator.sendBeacon(url(),b))return}catch(e){}post(id.i,9)}
+  setTimeout(beat,3000);setInterval(beat,60000);
+  document.addEventListener('visibilitychange',()=>{if(!document.hidden&&Date.now()-last>20000)beat()});addEventListener('pagehide',bye);addEventListener('pageshow',e=>{if(e.persisted)beat()});
+  return{avail,on,set(v){put('stat',v?1:0);if(v)beat();else bye()}}})();
+ window.oceanNet={norm,wake,cancel,def:DEF,local:()=>isLocal(SRV()),stat,phase:()=>0};
  window.claude={use:async n=>n==='room'?room:null};
 })();

@@ -8246,5 +8246,17 @@
 "：共 78 艘，来自美、苏、英、法、德、意、日、中、瑞典、加拿大和澳大利亚，包括阿利·伯克、提康德罗加、基洛夫、肯达级、谢菲尔德、让·巴尔（1955）、福莱斯特、尼米兹、基洛级、鹦鹉螺等。数值明显高于二战舰船，多数自带反舰导弹或防空导弹（不能再另装导弹），核潜艇可以一直潜航，冷战航母使用更快、更耐打的喷气式飞机。正式模式中需要用黄金解锁；目前无法充值黄金，沙盒和联机对战可以免费使用。": [
 ": 78 ships from the US, USSR, UK, France, West Germany, Italy, Japan, China, Sweden, Canada and Australia, including Arleigh Burke, Ticonderoga, Kirov, Kynda, Sheffield, Jean Bart (1955), Forrestal, Nimitz, Kilo and Nautilus. Their stats are well above WWII ships; most carry built-in anti-ship or anti-air missiles (no extra missiles can be fitted), nuclear submarines can stay submerged indefinitely, and Cold War carriers fly faster, tougher jets. In standard modes they are unlocked with gold; gold cannot be purchased at the moment, and sandbox and online battles can use them for free.",
 "：米・ソ・英・仏・西独・伊・日・中・スウェーデン・カナダ・オーストラリアの全78隻。アーレイ・バーク、タイコンデロガ、キーロフ、キンダ級、シェフィールド、ジャン・バール（1955）、フォレスタル、ニミッツ、キロ級、ノーチラスなど。性能は第二次大戦の艦艇を大きく上回り、多くは対艦・対空ミサイルを標準搭載（追加のミサイルは装備不可）。原潜は潜航し続けられ、冷戦期の空母はより速く頑丈なジェット機を運用する。通常モードでは金貨で解放。現在金貨は購入できず、サンドボックスとオンライン対戦では無料で使える。"
+],
+"人数统计": [
+"Player count",
+"人数の集計"
+],
+"参与匿名人数统计": [
+"Take part in the anonymous player count",
+"匿名の人数集計に参加する"
+],
+"游戏打开时每分钟向服务器报到一次，只用来计算有多少人在玩。发送的是每天更换的随机编号，以及你在主界面、战斗还是联机，不包含姓名和存档。": [
+"While the game is open it checks in with the server once a minute, only to count how many people are playing. It sends a random number that changes every day and whether you are in the menu, a battle or an online battle; no name and no save data.",
+"ゲームを開いている間、1分に1回サーバーへ知らせる。遊んでいる人数を数えるためだけに使う。送るのは毎日変わるランダムな番号と、メイン画面・戦闘・オンライン対戦のどれかで、名前やセーブデータは含まない。"
 ]
 }
