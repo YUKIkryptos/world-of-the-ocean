@@ -73,14 +73,17 @@ body.battle .hud{display:block}
 .sigp{position:absolute;right:138px;top:62px;width:min(300px,calc(100vw - 148px));max-height:calc(100dvh - 74px);overflow-y:auto;background:#0b2b44;border:1px solid rgba(255,255,255,.18);border-radius:16px;padding:10px;pointer-events:auto;z-index:4;box-shadow:0 12px 34px rgba(0,0,0,.45)}.sigp[hidden]{display:none}.sigp h4{margin:0 2px 6px;font-size:13px;color:#ffd27a}.sigp h4:nth-of-type(2){margin-top:11px}
 .sgm{display:grid;gap:5px}.sgm button,.sgq button{min-height:44px;border:0;border-radius:11px;background:rgba(255,255,255,.09);color:#fff;font-size:15px;font-weight:700;line-height:1.2;display:flex;align-items:center;gap:9px;padding:4px 10px;text-align:left}.sgm svg{width:24px;height:24px;flex:none}.sgm span{flex:1}.sgq{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:5px}.sgq button{justify-content:center;text-align:center;padding:4px 6px;gap:6px}.sigp kbd{display:none;font:600 13px/1 var(--num);color:var(--soft)}@media(hover:hover) and (pointer:fine){.sigp kbd{display:inline}}
 @media(max-width:350px){#cdiffs button{font-size:13px;padding:4px 1px}}
+@media(max-height:480px){#mm{width:96px;height:96px}#bsig{right:114px;top:62px}.sigp{right:calc(114px + var(--bw,84px) + 8px)!important;width:min(430px,calc(100vw - 222px))!important}.hud .capb{width:calc(100vw - 226px)}.hud .coach:not([hidden]){width:calc(100vw - 226px);max-width:560px;flex-direction:row;align-items:center;gap:12px;padding:8px 10px}.hud .coach p{margin:0;flex:1;align-self:stretch;font-size:14px;line-height:1.4}.hud .coach .row{flex-direction:column-reverse;flex-wrap:nowrap;gap:6px}.hud .coach button{min-height:38px}.sigf{max-width:calc(100vw - 226px)}}
 @media(max-height:560px){.sigf button:nth-last-child(n+3){display:none}.sigp{width:min(430px,calc(100vw - 148px))}.sgm{grid-template-columns:repeat(2,minmax(0,1fr))}.sgq{grid-template-columns:repeat(3,minmax(0,1fr))}.sgm button,.sgq button{min-height:40px}}
 .capb{position:absolute;left:10px;top:calc(var(--st,44px) + 18px);width:calc(100vw - 154px);max-width:360px;background:var(--panel);border-radius:12px;padding:7px 10px 8px;display:grid;gap:7px;pointer-events:auto}.capb[hidden]{display:none}
 .cs{display:grid;gap:4px}.cs div{display:grid;grid-template-columns:2.6em 1fr;align-items:center;gap:8px;font:600 15px/1 var(--num)}.cs i{display:block;height:7px;border-radius:4px;background:rgba(255,255,255,.14);overflow:hidden}.cs u{display:block;height:100%;background:var(--c)}.cs b{color:var(--c);font-weight:600;text-align:right}
 .cpr{display:flex;gap:6px;flex-wrap:wrap}.cpr button{width:36px;height:36px;border:0;border-radius:50%;padding:3px;background:conic-gradient(var(--b) calc(var(--p)*1%),rgba(255,255,255,.18) 0);flex:none}.cpr span{display:grid;place-items:center;width:100%;height:100%;border-radius:50%;background:var(--c);color:#06202f;font:700 15px/1 var(--num)}.cpr .no{background:#1c3a4e;color:#dfe9f0}.cpr .ct{animation:hl 1.2s infinite}
+.coach:not([hidden]){display:flex;flex-direction:column;max-height:calc(100dvh - var(--st,44px) - 176px)}
 .coach{position:fixed;left:10px;top:calc(var(--st,44px) + 18px);width:calc(100vw - 154px);max-width:420px;background:rgba(8,30,48,.95);border:2px solid #ffd27a;border-radius:16px;padding:10px 12px;z-index:8;pointer-events:auto}
-.coach p{margin:0 0 8px;font-size:15px;line-height:1.45}
+.coach p{margin:0 0 8px;font-size:15px;line-height:1.45;min-height:0;overflow-y:auto;overscroll-behavior:contain}.coach .row{flex:none}
 .coach .row{display:flex;gap:8px;justify-content:flex-end;flex-wrap:wrap}
 .coach button{min-height:40px;border-radius:10px;border:0;padding:0 12px;font-weight:700}
+@media(max-width:350px){.hud .coach{padding:8px 9px;left:8px;width:calc(100vw - 146px)}.hud .coach p{font-size:14px;line-height:1.36}.hud .coach button{padding:0 9px;font-size:13px}.hud .coach .row{gap:6px}}
 #coachN{background:#ffd27a;color:#1a1a1a}#coachS{background:rgba(255,255,255,.14);color:#fff}
 .banner{position:absolute;left:0;right:0;top:32%;text-align:center;padding:14px 16px;background:linear-gradient(90deg,rgba(5,22,36,0),rgba(5,22,36,.82) 22%,rgba(5,22,36,.82) 78%,rgba(5,22,36,0));opacity:0;transition:opacity .35s;display:grid;gap:4px}
 .banner.show{opacity:1}
@@ -159,7 +162,7 @@ body.battle .hud{display:block}
 .cav{flex:none;width:44px;height:44px;border-radius:50%;display:grid;place-items:center;font-size:20px;font-weight:800;color:#fff;background:var(--c);border:2px solid rgba(255,255,255,.35)}
 .qa{width:46px;height:46px;margin-right:6px;border-radius:12px;border:2px solid rgba(255,255,255,.3);background:none;color:#fff;font-size:22px;font-weight:700;line-height:1;padding:0}
 .sr>.ac,.sr>.capc{grid-column:1/-1;border:0;background:none;border-radius:0;padding:2px 10px 12px}.sr>.capc{grid-template-columns:minmax(0,1fr)}.sr>.capc>.cav,.sr>.capc>div>b:first-child{display:none}
-#optp,#helpp{z-index:8;padding:12px}.box.optb{max-width:600px;text-align:left;max-height:calc(100dvh - 24px);overflow-y:auto;overscroll-behavior:contain;padding:12px 14px 18px;gap:10px;align-content:start;border-radius:18px}.box.optb h2{font-family:inherit;font-weight:700;font-size:20px;line-height:1.2}.opth{display:flex;justify-content:space-between;align-items:center;gap:10px}
+#optp,#helpp{z-index:8;padding:12px}.box.optb{max-width:600px;text-align:left;border-radius:18px}.optb>.opth{flex:none;padding:12px 14px 8px}.optb>.bxs{padding:2px 14px 18px;gap:10px}.box.optb h2{font-family:inherit;font-weight:700;font-size:20px;line-height:1.2}.opth{display:flex;justify-content:space-between;align-items:center;gap:10px}
 .optb p{font-size:14px;line-height:1.55}.optb p.hint2,.optb .note{font-size:13px;margin-top:8px}.optb .hint2{color:var(--soft)}
 .hg{background:rgba(255,255,255,.06);border-radius:12px}.hg summary{min-height:48px;padding:0 14px;display:flex;align-items:center;justify-content:space-between;font-weight:700;cursor:pointer;list-style:none}.hg summary::-webkit-details-marker{display:none}.hg summary::after{content:'▸';color:#ffd27a}.hg[open] summary::after{content:'▾'}.hg .keys{margin:0;padding:0 14px 14px}
 .optb .credit{margin:4px 0 0}
@@ -175,7 +178,7 @@ body.battle .hud{display:block}
 .tkl .dyh b{font-size:17px}.tkl .dyh i{flex:none;font-style:normal;font:600 17px/1 var(--num);color:#ffd27a;display:flex;align-items:center;gap:4px}.tkl .dyh .coin{width:14px;height:14px}.tkl span.ob{font-size:14px;color:#e3edf4}@media(max-width:759px){.tkl button[aria-pressed=false] .ob{display:none}.tkl button{padding:7px 12px 8px}}.tkl small{font-size:13px;color:var(--soft)}.tkl small em{font-style:normal;color:#ffb3a6}
 .tiles button.rr::after{display:none}.tiles button.rr{padding-right:12px}
 .stars{display:grid;gap:4px;background:rgba(0,0,0,.24);border-radius:14px;padding:10px 12px}
-@media(max-height:520px){#end .box{gap:8px;padding:14px 18px;max-width:560px;max-height:calc(100dvh - 24px);overflow-y:auto}}
+@media(max-height:520px){#end .box{max-width:600px}#end .bxf{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr)}#end .bxf>*{grid-column:auto}#end h2{font-size:30px}#end .bxs{grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-flow:row dense}#end .bxs>*{grid-column:1/-1}#end .stats,#end .rw,#end .xpb,#end .mvp{grid-column:auto}#end .stats div{align-content:center;display:grid}}
 .mis{display:grid;gap:6px;margin-top:8px;grid-template-columns:repeat(2,minmax(0,1fr))}@media(min-width:760px){.mis{grid-template-columns:repeat(3,minmax(0,1fr))}.mis button{min-height:50px;padding:5px 12px}}@media(max-width:560px){.mis{grid-template-columns:repeat(7,minmax(0,1fr));gap:5px}.mis button span{display:none}.mis button{justify-content:center;padding:0!important;min-height:44px!important;border-radius:11px!important}}
 .mis button{display:flex;align-items:center;gap:12px;text-align:left;border:2px solid rgba(255,255,255,.14);background:rgba(0,0,0,.28);color:#fff;border-radius:14px;padding:8px 12px;min-height:56px}
 .mis button b{font:600 22px/1 var(--num);width:26px;text-align:center;color:#8ce6ff;flex:none}
@@ -233,12 +236,11 @@ body.battle .hud{display:block}
 .rankb i,.xpb i,.capc i{display:block;height:4px;border-radius:2px;background:rgba(255,255,255,.15);overflow:hidden}.rankb i u,.xpb i u,.capc i u{display:block;height:100%;background:#ffd27a}
 .rankb i{width:46px}
 .ins{flex:none;display:block}
-.rankbox{max-height:86vh;overflow:auto}
 .rkl{display:grid;gap:6px;margin:8px 0}
 .rkl .rr{display:flex;gap:10px;align-items:center;padding:6px 8px;border-radius:10px;background:rgba(0,0,0,.2)}
 .rkl .rr.cur{outline:2px solid #ffd27a}.rkl .rr.no{opacity:.55}
 .rkl .rr span{display:grid;font-size:14px;text-align:left}.rkl .rr small{color:var(--soft);font-size:12px}
-.xpb{display:grid;gap:4px;margin:8px 0 0}.xpb .xpt{display:flex;align-items:center;gap:6px}.xpb .xpt b{font:600 22px var(--num);color:#ffd27a}.xpb .xpt small{margin-left:auto;color:var(--soft);font-size:13px}
+.xpb{display:grid;gap:4px;margin:8px 0 0}.xpb .xpt{display:flex;flex-wrap:wrap;align-items:center;gap:2px 6px}.xpb .xpt span,.xpb .xpt small{white-space:nowrap}.xpb .xpt b{font:600 22px var(--num);color:#ffd27a}.xpb .xpt small{margin-left:auto;color:var(--soft);font-size:13px}
 .capc{display:grid;grid-template-columns:48px 1fr;gap:10px;padding:10px;border-radius:16px;background:rgba(255,255,255,.06);border:2px solid rgba(255,255,255,.1)}
 .capc.lock{opacity:.6}.capc .cav{width:48px;height:48px;border-radius:50%;display:grid;place-items:center;font-size:22px;font-weight:800;color:#fff;background:var(--c);border:2px solid rgba(255,255,255,.35)}
 .capc b{font-size:16px}.capc small{color:var(--soft);font-size:12px}.capc p{margin:4px 0;font-size:13px;line-height:1.5}
@@ -384,8 +386,9 @@ i.cw{font-style:normal;color:#ffd27a;font-weight:700}
   <div class="pgf"><div class="pgi"><span id="cnt"></span><span id="bud"></span></div><div class="budget"><b id="budb"></b></div><button id="fleetOk" class="cta">完成</button></div>
 </section>
 <section id="optp" class="dim" hidden role="dialog" aria-labelledby="optH">
-  <div class="box optb">
+  <div class="box sp optb">
     <div class="opth"><h2 id="optH"></h2><button id="optX" class="bk" aria-label="关闭"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" d="M6 6l12 12M18 6L6 18"/></svg></button></div>
+   <div class="bxs">
     <div id="aiBox" data-op="diff"><div class="seg3" id="diffs" role="group" aria-label="难度"></div></div>
     <div id="sbBox" data-op="bud"><div class="budin" role="group" aria-label="沙盒预算"><button data-sbd="-1000">−1000</button><button data-sbd="-100">−100</button><input id="sbIn" type="number" inputmode="numeric" min="500" max="30000" step="100" aria-label="沙盒预算点数"><button data-sbd="100">＋100</button><button data-sbd="1000">＋1000</button></div><p class="hint2">可设为 500–30000 点。双方各最多 40 艘。普通难度下敌舰数量与你相同；简单更少，困难、极难、不可能依次更多。敌方达到 40 艘后，多出的点数用来换更强的战舰和升级。</p><p class="note">沙盒模式：全部战舰和导弹免费使用，升级可以随意调整。沙盒的舰队和升级单独保存，不影响正式进度；沙盒战斗不发银币。</p></div>
     <div id="coBox"><div data-op="cdiff"><div class="seg3" id="cdiffs" role="group" aria-label="合作难度"></div><p class="hint2">敌方总点数按所有玩家舰队的点数之和计算，难度越高越多。</p></div><div data-op="cobj"><div class="seg3 two" id="cobjs" role="group" aria-label="合作目标"></div></div></div>
@@ -397,11 +400,13 @@ i.cw{font-style:normal;color:#ffd27a;font-weight:700}
       <div data-op="envw"><div class="seg3 maps" id="envW" role="group" aria-label="天气"></div><p class="hint2">选「随机」时，天气会在战斗中变化。夜间和大雾缩短侦察距离，暴风雨中舰载机无法起飞。</p></div>
       <div data-op="mf"><div class="seg3" id="mfs" role="group" aria-label="水雷区"></div><p class="hint2">预设的水雷对双方都有危险，靠近后才能发现。水听、飞机能提早发现，驱逐舰可以扫雷。</p></div>
     </div>
+   </div>
   </div>
 </section>
 <section id="helpp" class="dim" hidden role="dialog" aria-labelledby="helpH">
-  <div class="box optb">
+  <div class="box sp optb">
     <div class="opth"><h2 id="helpH">游戏说明</h2><button id="helpX" class="bk" aria-label="关闭"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" d="M6 6l12 12M18 6L6 18"/></svg></button></div>
+   <div class="bxs">
     <p>二战与冷战名舰即时战略海战。编组舰队，按隐蔽性互相侦测，用雷达、水听、舰载机找出藏在迷雾里的敌人；打赢战斗赚银币，解锁更多战舰、升级和导弹。</p>
     <details class="hg"><summary>入门与操作</summary><ul class="keys">
       <li><b>侦测</b>：敌舰在你任何单位进入它的「隐蔽距离」后才会出现。驱逐舰最隐蔽，战列舰远远就会被看到；主炮开火后隐蔽距离会暂时扩大。</li>
@@ -460,13 +465,22 @@ i.cw{font-style:normal;color:#ffd27a;font-weight:700}
       <li><b>海图</b>：共 20 张。通用海图 8 张：热带群岛岛屿多、适合伏击；珊瑚环礁的潟湖缺口适合埋伏；海峡是两岸大陆夹出的水道；峡湾中央横着山地，只有几条窄水道能穿过（3–4 人时变成十字形山地）；沙漠海湾的两道半岛之间是宽阔的中央水道；北极冰海散布冰岛和浮冰；开阔大洋几乎没有掩护；火山列岛中央的火山岛挡住直线航路。历史海域 12 张：铁底湾、苏里高海峡、塞班岛、特鲁克环礁、中途岛环礁、冲绳岛、对马海峡、丹麦海峡、多佛尔海峡、直布罗陀海峡、西西里海峡、马塔潘角，按真实海岸线绘制，其中几张旋转过方向，让双方都从开阔水面出发；剧情模式里对应的海战也在这些海图上进行。舰艇会自动绕开陆地寻路。</li>
     </ul></details>
     <p class="credit">舰船数据参考《战舰世界》公开资料与史实，部分为近似值，并按本游戏比例简化：伤害按 30% 计算，鱼雷航速按 80% 计算（页面上显示的数值都已换算）。二战舰船的导弹是本作虚构的装备；冷战舰船的数值按公开资料大幅简化，只求相对强弱合理。本作是非官方的同人小游戏。</p>
+   </div>
   </div>
 </section>
 
 <style>
-.dim{position:fixed;inset:0;z-index:20;background:rgba(4,18,30,.7);display:grid;place-items:center;padding:16px}
+.dim{position:fixed;inset:0;z-index:20;background:rgba(4,18,30,.7);display:flex;flex-direction:column;align-items:center;justify-content:center;padding:max(16px,env(safe-area-inset-top,0px)) 16px max(16px,env(safe-area-inset-bottom,0px))}
+/* a dialog is never taller than the screen: .bxs scrolls, .bxf (the buttons) always stays in view */
+.dim>.box{flex:0 1 auto;min-height:0;max-height:100%;overflow-y:auto;overscroll-behavior:contain}
+.dim>.box.sp{display:flex;flex-direction:column;gap:0;padding:0;overflow:hidden}
+:lang(en) .bxs h2{font-size:34px}
+.bxs{flex:0 1 auto;min-height:0;overflow-y:auto;overscroll-behavior:contain;-webkit-overflow-scrolling:touch;display:grid;grid-template-columns:minmax(0,1fr);gap:14px;align-content:start;padding:24px 20px 16px;background:linear-gradient(rgba(11,43,68,0),#0b2b44 70%) 0 100%/100% 34px no-repeat local,linear-gradient(rgba(2,12,21,0),rgba(2,12,21,.62)) 0 100%/100% 16px no-repeat scroll}
+.bxf{flex:none;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;padding:12px 20px 18px;border-top:1px solid rgba(255,255,255,.1)}.bxf>*{grid-column:1/-1}.bxf .ghost{line-height:1.2;padding:4px 8px}
+@media(max-height:820px){.bxs{padding-top:18px;gap:12px}.bxf{padding:10px 20px 14px}}
+@media(max-height:620px){.bxs{padding:14px 16px 12px;gap:10px}.bxf{padding:8px 16px 10px;gap:8px}.bxf .cta{min-height:48px;font-size:18px}.bxf .ghost{min-height:44px}.dim{padding:10px}}
 .box{width:100%;max-width:380px;background:#0b2b44;border-radius:22px;padding:26px 20px;text-align:center;display:grid;gap:14px;box-shadow:0 20px 50px rgba(0,0,0,.4)}
-.setb{text-align:left;max-height:90vh;overflow:auto;max-width:440px}
+.setb{text-align:left;max-width:440px}
 .setb h3{margin:6px 0 0;font-size:15px;color:var(--soft)}
 .tg{display:flex;gap:12px;align-items:flex-start;padding:10px 0;border-top:1px solid rgba(255,255,255,.1);cursor:pointer}
 .tg.fix{opacity:.55;cursor:default}.tg input{width:24px;height:24px;margin:2px 0 0;accent-color:#ffd27a;flex:none}
@@ -481,6 +495,7 @@ i.cw{font-style:normal;color:#ffd27a;font-weight:700}
 .klist h4{grid-column:1/-1;margin:8px 0 0;font-size:13px;font-weight:700;color:#ffd27a}.kr.chg button:not(.on){border-color:#ffd27a;color:#ffd27a}
 .krow{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
 .krow button{min-height:40px;border-radius:10px;border:1.5px solid rgba(255,255,255,.25);background:none;color:#fff;font-weight:700;padding:0 14px}
+.bxf.nx>#again,.bxf.nx>#home{grid-column:auto}
 .unl{margin:0;color:#ffd27a;font-weight:700;line-height:1.5}
 .box h2{font:400 42px/1.05 var(--disp)}
 .box p{margin:0;color:#d5e3ee}
@@ -490,7 +505,7 @@ i.cw{font-style:normal;color:#ffd27a;font-weight:700}
 .stats span{font-size:13px;color:var(--soft)}
 .mvp{background:rgba(255,210,122,.1);border:1.5px solid rgba(255,210,122,.4);border-radius:12px;padding:9px 12px;display:grid;gap:2px;text-align:left}
 .mvp span{font-size:12px;color:#ffd27a}.mvp b{font-size:17px}.mvp small{font-size:13px;color:var(--soft);line-height:1.45}
-.repb{max-width:620px;max-height:calc(100dvh - 32px);overflow-y:auto;padding:20px 14px;gap:12px;align-content:start}
+.repb{max-width:620px}.repb>.bxs{padding:18px 14px 12px;gap:12px}.repb>.bxf{padding-left:14px;padding-right:14px}
 .repb h2{font-size:32px}
 .rpt{display:flex;gap:8px;flex-wrap:wrap}.rpt button{flex:1;min-width:84px;min-height:44px;border-radius:10px;border:1.5px solid rgba(255,255,255,.2);background:rgba(0,0,0,.22);color:#fff;font-size:15px;font-weight:700}
 .rpt button[aria-pressed=true]{background:#fff;color:#0b2b44;border-color:#fff}
@@ -504,6 +519,7 @@ i.cw{font-style:normal;color:#ffd27a;font-weight:700}
 #repL summary{list-style:none;cursor:pointer;padding:9px 10px;min-height:44px;box-sizing:border-box}#repL summary::-webkit-details-marker{display:none}
 #repL summary b{display:block;font-family:inherit;font-weight:700;font-size:14px;line-height:1.25;overflow-wrap:anywhere}#repL summary small{display:block;font-size:12px;font-weight:500;color:var(--soft)}
 #repL dl{margin:0;padding:2px 10px 10px;display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 12px;font-size:13px}#repL dt{color:var(--soft)}#repL dd{margin:0;text-align:right;font-variant-numeric:tabular-nums}
+@media(max-width:350px){.rpg{grid-template-columns:minmax(0,1fr) 52px 40px 44px 30px}.rpg.hd button{font-size:12px}}
 .rpn{font-size:12.5px!important;color:var(--soft)!important;text-align:left;line-height:1.5}
 .rw{background:rgba(255,210,122,.1);border-radius:14px;padding:10px 8px;display:grid;gap:4px}
 .rw div{display:flex;justify-content:center;align-items:baseline;gap:6px}
@@ -521,7 +537,8 @@ i.cw{font-style:normal;color:#ffd27a;font-weight:700}
   </div>
 </section>
 <section id="settings" class="dim" hidden>
-  <div class="box setb">
+  <div class="box sp setb">
+   <div class="bxs">
     <h2>设置</h2>
     <h3 data-noi id="langH">语言 · Language · 言語</h3>
     <div class="seg3" id="langs" style="--n:3" data-noi><button data-lang="zh" aria-pressed="false">中文</button><button data-lang="en" aria-pressed="false">English</button><button data-lang="ja" aria-pressed="false">日本語</button></div>
@@ -545,29 +562,41 @@ i.cw{font-style:normal;color:#ffd27a;font-weight:700}
     <p class="hint">方向键默认也能移动视角，Esc 默认用于取消。鼠标操作和滚轮缩放固定不变。</p>
     <p class="hint">编队：选中单位后，按住「存为编队」键再按编队键保存；之后按编队键选中该编队，连按两次镜头跳过去。战舰和卡片上会显示所属编队的编号，没编队的战舰没有编号。部分浏览器把 Ctrl＋数字留给切换标签页，这时可用 Alt＋编队键，或把「存为编队」改成别的键。</p>
     <p class="hint ver" data-noi></p>
+   </div>
+   <div class="bxf">
     <button id="setClose" class="cta">完成</button>
+   </div>
   </div>
 </section>
 <section id="rankp" class="dim" hidden>
-  <div class="box rankbox">
+  <div class="box sp rankbox">
+   <div class="bxs">
     <h2>军衔</h2>
     <p class="hint2">人机对战、剧情任务和新手教程会获得经验；每次晋升奖励银币，并解锁新舰长和旗舰。沙盒和联机对战不计经验。</p>
     <div class="rkl" id="rankList"></div>
+   </div>
+   <div class="bxf">
     <button id="rankClose" class="cta">知道了</button>
+   </div>
   </div>
 </section>
 <section id="goldp" class="dim" hidden>
-  <div class="box goldb">
+  <div class="box sp goldb">
+   <div class="bxs">
     <h2>关于黄金</h2>
     <p>黄金用于解锁冷战时期的舰船（斯普鲁恩斯、基洛夫、尼米兹等）。</p>
     <p><b>目前无法充值。</b></p>
     <p>这个页面没有接入任何支付服务，不会收取任何费用，也不会要求你输入付款信息。</p>
     <p>沙盒模式和联机对战可以免费使用全部冷战舰船。</p>
+   </div>
+   <div class="bxf">
     <button id="goldClose" class="cta">知道了</button>
+   </div>
   </div>
 </section>
 <section id="end" class="dim" hidden>
-  <div class="box">
+  <div class="box sp">
+   <div class="bxs">
     <h2 id="et">全歼敌舰</h2>
     <p id="es"></p>
     <div class="stats">
@@ -581,20 +610,27 @@ i.cw{font-style:normal;color:#ffd27a;font-weight:700}
     <p class="unl" id="eun" hidden></p>
     <div class="mvp" id="mvp" hidden><span>最佳战舰</span><b id="mvpN"></b><small id="mvpD"></small></div>
     <button id="repBtn" class="ghost">查看详细战报</button>
+   </div>
+   <div class="bxf" id="endF">
     <button id="next" class="cta" hidden>下一关</button>
     <button id="again" class="cta">同一舰队再战</button>
     <button id="home" class="ghost">回到编队</button>
+   </div>
   </div>
 </section>
 <section id="repp" class="dim" hidden role="dialog" aria-labelledby="repH">
-  <div class="box repb">
+  <div class="box sp repb">
+   <div class="bxs">
     <h2 id="repH">详细战报</h2>
     <div class="rpt" id="repT" role="group" aria-label="选择舰队"></div>
     <div id="repS"></div>
     <div class="rpg hd" id="repC"></div>
     <div id="repL"></div>
     <p class="rpn">点一艘船可以展开各种武器的数据。「侦察」是由它发现、被其他友舰打出的伤害。「最佳战舰」按伤害加一半侦察计算，每次占领据点加 4,000，每击落一架飞机或一枚导弹加 300。</p>
+   </div>
+   <div class="bxf">
     <button id="repX" class="cta">关闭</button>
+   </div>
   </div>
 </section>
 
@@ -607,7 +643,7 @@ function i18nDOM(){document.documentElement.lang=LANG==='zh'?'zh-CN':LANG;docume
  const w=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT),L=[];while(w.nextNode())L.push(w.currentNode);
  for(const n of L){if(n.parentElement&&n.parentElement.closest('[data-noi],script,style'))continue;const t=n.nodeValue.trim();if(t&&/[\u3400-\u9fff]/.test(t)){const r=T(t);if(r!==t)n.nodeValue=n.nodeValue.replace(t,r)}}
  for(const el of document.querySelectorAll('[aria-label],[placeholder]'))for(const a of['aria-label','placeholder']){const v=el.getAttribute(a);if(v&&/[\u3400-\u9fff]/.test(v))el.setAttribute(a,T(v))}}
-const $=id=>document.getElementById(id),VERSION='1.4.1';for(const e of document.querySelectorAll('.ver'))e.textContent='v'+VERSION;
+const $=id=>document.getElementById(id),VERSION='1.4.2';for(const e of document.querySelectorAll('.ver'))e.textContent='v'+VERSION;
 const cv=$('cv'),ctx=cv.getContext('2d'),mm=$('mm'),mx=mm.getContext('2d');
 let FK=12;const PI=Math.PI,TAU=PI*2,KM=60,KN=.85,RK=1.2,TK=.8,MV=.78;let WORLD=6000,WS=WORLD/4800,FN=WORLD/FK;
 const clamp=(v,a,b)=>v<a?a:v>b?b:v,rnd=(a,b)=>a+Math.random()*(b-a),hyp=Math.hypot;
@@ -2024,7 +2060,7 @@ const TUT=[
  {t:'选中驱逐舰弗莱彻，点下方武器栏里的「烟幕」，放出烟幕隐藏自己。',c:()=>OW[1].dead||OW[1].smk>0,h:'[data-sys=smoke]'},
  {t:'最后一步：击沉全部敌舰，完成教程！'}];
 function tutStep(){const st=TUT[G.tut.i];document.querySelectorAll('.hl').forEach(e=>e.classList.remove('hl'));if(!st){$('coach').hidden=true;return}
- $('coachT').textContent=`${G.tut.i+1}/${TUT.length} · ${st.t}`;$('coachN').hidden=!st.n;$('coach').hidden=false;tutHl()}
+ $('coachT').textContent=`${G.tut.i+1}/${TUT.length} · ${st.t}`;$('coachT').scrollTop=0;$('coachN').hidden=!st.n;$('coach').hidden=false;tutHl()}
 function tutHl(){document.querySelectorAll('.hl').forEach(e=>e.classList.remove('hl'));const st=G.tut&&TUT[G.tut.i];if(st&&st.h){const e=document.querySelector(st.h);if(e)e.classList.add('hl')}}
 function tutTick(){if(!G.tut||G.phase!=='battle')return;const st=TUT[G.tut.i];if(st&&st.c&&st.c()){G.tut.i++;buzz(20);tutStep()}}
 const owns=k=>isFree()||STARTER.includes(k)||prof.own.includes(k)||(!!SHIPS[k].fl&&rankOf(prof.xp)>=SHIPS[k].rk),capOK=id=>!!CAPS[id]&&(isFree()||rankOf(prof.xp)>=CAPS[id].rk),capUseLv=id=>isFree()?10:capLvOf(prof.cap[id]||0),hasM=m=>isFree()||prof.msl.includes(m),lvOf=k=>isFree()?[3,3,3]:(prof.upg[k]||[0,0,0]);
@@ -3435,7 +3471,7 @@ function endGame(win,why){G.phase='end';if(G.net!=='guest')for(const s of SH)s.l
  $('es').textContent=(G.sandbox?'沙盒战斗不发银币。':G.pvp&&!G.coop?'联机对战使用沙盒规则，不发银币。':'')+(why?'对战提前结束。':win?(G.lost?`以损失 ${G.lost} 艘的代价赢下了这场海战。`:'无一损失，完美的指挥！'):G.byS?`击沉了 ${G.kills} 艘敌舰，但敌方先达到了目标积分。`:G.why&&BAN[G.why]?BAN[G.why]()[1]:`击沉了 ${G.kills} 艘敌舰，但我方舰队被击败了。`)+(G.cap?' '+scoreTxt():'');
  $('ek').textContent=G.kills;$('el').textContent=G.lost;$('etm').textContent=`${t/60|0}:${String(t%60).padStart(2,'0')}`;
  {const q=G.stars;$('starB').hidden=!q;if(q)$('starB').innerHTML=q.L.map((x,i)=>`<p class="${q.m>>i&1?'on':''}"><b aria-hidden="true">★</b><span>${starText(x)}</span><i>${q.nw>>i&1?'+'+x.r:q.m>>i&1?'✓':''}</i></p>`).join('')}
- $('again').hidden=G.pvp||!!(G.scn&&G.scn.task&&!G.scn.task.day&&G.win);$('again').textContent=G.scn?'重新挑战':'同一舰队再战';$('end').hidden=false;$('repp').hidden=true;repUI()}
+ $('again').hidden=G.pvp||!!(G.scn&&G.scn.task&&!G.scn.task.day&&G.win);$('again').textContent=G.scn?'重新挑战':'同一舰队再战';$('endF').classList.toggle('nx',!$('next').hidden);$('again').className=$('next').hidden?'cta':'ghost';$('end').hidden=false;$('repp').hidden=true;repUI();document.querySelector('#end .bxs').scrollTop=0}
 // ---------- report after the battle ----------
 const REP={t:1,k:'d'};
 const sum=a=>a.reduce((x,y)=>x+y,0),logD=l=>sum(l.d),logF=l=>sum(l.f.slice(0,6)),logH=l=>sum(l.h.slice(0,6)),pct=(h,f)=>f?Math.round(h/f*100)+'%':'–';
@@ -3455,7 +3491,7 @@ function repUI(){if(G.phase!=='end')return;const b=repBest();$('mvp').hidden=!b;
  $('repL').innerHTML=L.sort((a,b)=>V(b.log)-V(a.log)).map(s=>{const l=s.log,rows=LOGN.map((n,i)=>l.d[i]>=1||l.f[i]?[n,[i===7||l.d[i]>=1?fmt(R(l.d[i])):'0',i<7&&l.f[i]?(i===6?`布设 ${l.f[6]} · 触发 ${l.h[6]}`:`命中 ${l.h[i]} / ${l.f[i]}（${pct(l.h[i],l.f[i])}）`):''].filter(Boolean).join(' · ')]:null).filter(Boolean);
   if(l.a)rows.push(['击落飞机和导弹',l.a]);if(l.cp)rows.push(['占领据点',`${l.cp} 次`]);rows.push(['承受伤害',fmt(R(l.tk))]);
   return`<details data-g="${s.gid}" class="${finOf(s)?'':'out'}"${op.has(String(s.gid))?' open':''}><summary class="rpg"><span><b>${s.C.n}</b><small>${G.gm&&s.slot!==AISLOT&&!s.C.civ?`<i style="color:${SLL[s.slot]};font-style:normal">${plNm(s.slot)}</i> · `:''}${finOf(s)?`剩余血量 ${finOf(s)}%`:`${mmss(l.dt)} 沉没`}</small></span><span>${fmt(R(logD(l)))}</span><span>${pct(logH(l),logF(l))}</span><span>${fmt(R(l.sp))}</span><span>${l.k}</span></summary><dl>${rows.map(([a,b])=>`<dt>${a}</dt><dd>${b}</dd>`).join('')}</dl></details>`}).join('')}
-$('repBtn').addEventListener('click',()=>{REP.t=1;$('repp').hidden=false;repUI();document.querySelector('.repb').scrollTop=0});$('repX').addEventListener('click',()=>{$('repp').hidden=true});
+$('repBtn').addEventListener('click',()=>{REP.t=1;$('repp').hidden=false;repUI();document.querySelector('.repb>.bxs').scrollTop=0});$('repX').addEventListener('click',()=>{$('repp').hidden=true});
 $('repT').addEventListener('click',e=>{const b=e.target.closest('[data-rt]');if(b){REP.t=+b.dataset.rt;repUI()}});$('repC').addEventListener('click',e=>{const b=e.target.closest('[data-rk]');if(b){REP.k=b.dataset.rk;repUI()}});
 // online battles keep running behind the menu; giving up withdraws your fleet, a host who already lost can close the room
 const hostOut=()=>G.net==='host'&&(G.out[1]||!aliveOf(1).length||!!G.gone[0]||(!!G.gm&&!OWA.some(s=>s.slot===MYSLOT)));
@@ -4075,7 +4111,7 @@ function taskOut(){const M=tkDef(BRD.s[BRD.i]),L=tkFleet(M,fleetSpec()),n=fleet.
 let lastFocus=null;
 const cobD=k=>k==='all'?'击沉全部敌舰':k==='cap'?'占点得分，先到目标积分获胜':k==='rnd'?'从八种任务里随机选一种':T(TKT[k].d);
 function openOpt(k){if(k==='cdiff')$('cdiffs').innerHTML=DIFF.map((x,i)=>`<button data-cdf="${i}" aria-pressed="${i===rules().cd}">${x.n}<small>${`银币 ×${x.rw}`}</small></button>`).join('');if(k==='cobj')$('cobjs').innerHTML=COB.map((x,i)=>`<button data-cob="${i}" aria-pressed="${i===rules().co}">${COBN(x)}<small>${cobD(x)}</small></button>`).join('');
- lastFocus=document.activeElement;for(const e of document.querySelectorAll('[data-op]'))e.hidden=e.dataset.op!==k;$('optH').textContent=OPTN[k]();$('optp').hidden=false;const b=document.querySelector('.optb');b.scrollTop=0;const c=document.querySelector(`[data-op="${k}"] [aria-pressed=true]`)||$('optX');c.focus({preventScroll:true})}
+ lastFocus=document.activeElement;for(const e of document.querySelectorAll('[data-op]'))e.hidden=e.dataset.op!==k;$('optH').textContent=OPTN[k]();$('optp').hidden=false;const b=document.querySelector('.optb>.bxs');b.scrollTop=0;const c=document.querySelector(`[data-op="${k}"] [aria-pressed=true]`)||$('optX');c.focus({preventScroll:true})}
 function openFleet(v){lastFocus=document.activeElement;fleetView(v||(fleet.length?'f':'s'));$('fleetp').hidden=false;$('fleetX').focus({preventScroll:true});requestAnimationFrame(drawPreviews)}
 function fleetView(v){$('pgb').dataset.v=v;for(const b of document.querySelectorAll('[data-ft]'))b.setAttribute('aria-pressed',String(b.dataset.ft===v));requestAnimationFrame(drawPreviews)}
 // ---------- marks on the map and quick signals ----------
@@ -4228,7 +4264,7 @@ $('misList').addEventListener('click',e=>{const b=e.target.closest('[data-mis]')
 const setUI=()=>{for(const[id,k]of[['setMt','mt'],['setMm','mm'],['setMa','ma'],['setAd','ad']]){const f=!!(G.pvp&&G.rules&&G.rules[k]);$(id).disabled=f;$(id).closest('.tg').classList.toggle('fix',f)}$('ruFix').hidden=!(G.pvp&&G.rules&&['mt','mm','ma','ad','pc'].some(k=>k==='pc'?G.rules[k]>=0:G.rules[k]));for(const b of document.querySelectorAll('[data-lang]'))b.setAttribute('aria-pressed',String(b.dataset.lang===LANG));for(const[id,k]of[['setMt','mt'],['setMm','mm'],['setMa','ma'],['setAd','ad']])$(id).checked=manual(MYSLOT,k);$('setMu').checked=!!SET.mu;for(const[a,k]of[['Vs','vs'],['Vm','vm']]){$('set'+a).value=SET[k];$('o'+a).textContent=SET[k]+'%'}$('paces').innerHTML=PACES.map((q,i)=>`<button data-pc="${i}" aria-pressed="${i===(SET.pc|0)}">${q[0]}<small>×${q[1]}</small></button>`).join('')};
 const setMute=()=>{SET.mu=SET.mu?0:1;store.set('set',SET);$('setMu').checked=!!SET.mu;auVol();muteUI();toast(SET.mu?'已静音':'声音已打开')};
 const muteUI=()=>{const b=$('bmu');b.classList.toggle('off',!!SET.mu);b.setAttribute('aria-pressed',String(!!SET.mu))};
-const openSet=toKeys=>{setUI();KEYWAIT=null;keyUI();const bt=G.phase==='battle';$('langH').hidden=$('langs').hidden=bt;$('settings').hidden=false;const bx=document.querySelector('.setb');bx.scrollTop=toKeys?$('keyH').offsetTop-bx.offsetTop-12:0;if(toKeys&&$('keyH').getBoundingClientRect().top-bx.getBoundingClientRect().top>40)$('keyH').scrollIntoView({block:'start'})};
+const openSet=toKeys=>{setUI();KEYWAIT=null;keyUI();const bt=G.phase==='battle';$('langH').hidden=$('langs').hidden=bt;$('settings').hidden=false;const bx=document.querySelector('.setb>.bxs');bx.scrollTop=toKeys?$('keyH').offsetTop-bx.offsetTop-12:0;if(toKeys&&$('keyH').getBoundingClientRect().top-bx.getBoundingClientRect().top>40)$('keyH').scrollIntoView({block:'start'})};
 const closeSet=()=>{KEYWAIT=null;$('settings').hidden=true;if(G.phase==='battle')hud()};
 $('setBtn').addEventListener('click',()=>openSet(false));$('keyBtn').addEventListener('click',()=>openSet(true));$('pset').addEventListener('click',()=>openSet(true));$('goldBtn').addEventListener('click',()=>{$('goldp').hidden=false});$('rankBtn').addEventListener('click',()=>{rankListUI();$('rankp').hidden=false});$('rankClose').addEventListener('click',()=>{$('rankp').hidden=true});$('goldClose').addEventListener('click',()=>{$('goldp').hidden=true});$('setClose').addEventListener('click',closeSet);
 $('paces').addEventListener('click',e=>{const b=e.target.closest('[data-pc]');if(!b)return;SET.pc=+b.dataset.pc;store.set('set',SET);if(G.net!=='guest')setPace();setUI()});
