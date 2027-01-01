@@ -26,7 +26,7 @@ class P(HTMLParser):
         t=data.strip()
         if t and CJK.search(t):hk.append(t)
 P().feed(body)
-keys=list(dict.fromkeys(json.load(open('i18n/jskeys_b.json',encoding='utf-8'))+hk+['美国','日本','德国','英国','苏联','俄罗斯','中国','法国','意大利']))
+keys=list(dict.fromkeys(json.load(open('i18n/jskeys_b.json',encoding='utf-8'))+hk+['美国','日本','德国','英国','苏联','俄罗斯','中国','法国','意大利','荷兰','波兰','瑞典','加拿大','澳大利亚','西班牙','韩国','印度']))
 D=json.load(open('i18n/dict.json',encoding='utf-8'))
 miss=[k for k in keys if k not in D]
 if miss:print('MISSING',miss);sys.exit(1)

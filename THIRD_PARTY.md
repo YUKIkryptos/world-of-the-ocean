@@ -8,3 +8,4 @@
 | [electron-builder](https://github.com/electron-userland/electron-builder) | 桌面版打包（npm 安装，不在本仓库内） | MIT |
 | [cross-env](https://github.com/kentcdodds/cross-env) | 桌面版测试脚本（npm 安装，不在本仓库内） | MIT |
 | [steamworks.js](https://github.com/ceifa/steamworks.js) | Steam 接入，可选（npm 安装，不在本仓库内） | MIT |
+| [Natural Earth](https://www.naturalearthdata.com/)（经 npm 包 `world-atlas` 取得） | 1.4.0 新增真实海域的海岸线（简化后写在游戏数据里） | 公有领域 Public domain |

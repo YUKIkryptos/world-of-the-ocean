@@ -7394,5 +7394,857 @@
 "：屏幕下方第一行是舰艇卡片，第二行是选中单位的武器系统（主炮弹种、鱼雷、导弹、雷达、烟幕、下潜、编队等，点一下即可使用）；选中航母时第二行显示它的各个中队。单指拖动平移，双指缩放（放大后能看清战舰、炮弹和岸上的细节），点小地图跳转，点左上角状态栏定位。电脑：左键拖框，滚轮缩放，方向键或 WASD 平移；Q 全选、T 同类、R 雷达、C 烟幕、Z 潜航、V 弹种、G 手动鱼雷、M 手动导弹、X 停船、1–9 选中编队、P 损管、I 回港、K 布雷、J 扫雷、H 航点、N 下一艘、Y 选舰载机、＋／－ 缩放、B 游戏速度、空格暂停，这些按键都能在设置里改。": [
 ": the first row at the bottom holds your ship cards; the second row shows the weapon systems of the selection (ammo type, torpedoes, missiles, radar, smoke, dive, groups and so on — tap to use). With a carrier selected, the second row lists its squadrons. Drag with one finger to pan, pinch to zoom (close up you can see the details of ships, shells and the shore), tap the minimap to jump, tap the status bar to centre. Computer: drag-select with the left button, wheel to zoom, arrows or WASD to pan; Q all, T same type, R radar, C smoke, Z dive, V ammo, G manual torpedo, M manual missile, X stop, 1–9 select a group, P damage control, I return to harbour, K lay mines, J sweep, H waypoints, N next ship, Y aircraft, + / − zoom, B game speed, Space pause — all of these keys can be changed in settings.",
 "：画面下の1段目は艦カード、2段目は選択中ユニットの武器（弾種、魚雷、ミサイル、レーダー、煙幕、潜航、グループなど。タップで使用）。空母を選ぶと2段目に各飛行隊が並ぶ。1本指ドラッグで移動、ピンチでズーム（拡大すると艦や砲弾、岸の細部まで見える）、ミニマップをタップでジャンプ、左上のステータスで選択中へ移動。PC：左ドラッグで範囲選択、ホイールでズーム、矢印キーかWASDで移動。Q 全選択、T 同種、R レーダー、C 煙幕、Z 潜航、V 弾種、G 手動魚雷、M 手動ミサイル、X 停止、1〜9 グループを選択、P 応急修理、I 帰港、K 機雷設置、J 機雷除去、H ルート、N 次の艦、Y 艦載機、＋／－ ズーム、B ゲーム速度、Space 一時停止。これらのキーは設定で変更できる。"
+],
+"波特": [
+"Porter",
+"ポーター"
+],
+"美国大型驱逐舰：4 座双联 127mm 炮，对舰火力强，但主炮不能对空，防空弱。": [
+"Large US destroyer: four twin 127 mm mounts hit surface ships hard, but the guns cannot engage aircraft, so AA is weak.",
+"アメリカの大型駆逐艦：127mm連装砲4基で対艦火力が高い。ただし主砲は対空射撃ができず、対空は弱い。"
+],
+"布鲁克林": [
+"Brooklyn",
+"ブルックリン"
+],
+"美国轻巡洋舰：5 座三联 152mm 炮，一次齐射 15 发，舰尾设有飞机库。": [
+"US light cruiser: five triple 152 mm turrets fire 15 shells per salvo; an aircraft hangar sits in the stern.",
+"アメリカの軽巡洋艦：152mm三連装砲5基で一度に15発を撃つ。艦尾に航空機の格納庫がある。"
+],
+"彭萨科拉": [
+"Pensacola",
+"ペンサコーラ"
+],
+"美国早期的重巡洋舰：前后各有一座双联和一座三联炮塔，共 10 门 203mm 炮，装甲很薄。": [
+"Early US heavy cruiser: a twin and a triple turret at each end give ten 203 mm guns, but the armour is very thin.",
+"アメリカの初期の重巡洋艦：前後に連装砲と三連装砲を1基ずつ置き、203mm砲は計10門。装甲はとても薄い。"
+],
+"宾夕法尼亚": [
+"Pennsylvania",
+"ペンシルベニア"
+],
+"美国战列舰：4 座三联 356mm 炮；珍珠港遭袭时停在船坞里，损伤较轻，后来换装大量 127mm 高平两用炮。": [
+"US battleship: four triple 356 mm turrets. She sat in dry dock during the attack on Pearl Harbor and was only lightly damaged; later refitted with many 127 mm dual-purpose guns.",
+"アメリカの戦艦：356mm三連装砲4基。真珠湾攻撃のときはドックの中にいて損傷は軽く、のちに127mm両用砲を多数積んだ。"
+],
+"游骑兵": [
+"Ranger",
+"レンジャー"
+],
+"美国第一艘从一开始就按航母设计的军舰：个头不大却能带 4 个中队，六根烟囱可以放倒，但防护弱。": [
+"The first US ship designed as a carrier from the start: small, yet with 4 squadron slots; its six funnels fold down. Poorly protected.",
+"アメリカで初めて、最初から空母として設計された艦：小型だが飛行隊枠は4。6本の煙突は倒せる。防御は弱い。"
+],
+"独角鲸": [
+"Narwhal",
+"ナーワル"
+],
+"美国大型巡洋潜艇：带两门 152mm 甲板炮，浮在水面时可以炮击，但航速慢、比较容易被发现。": [
+"Large US cruiser submarine: two 152 mm deck guns can fire while surfaced, but she is slow and fairly easy to spot.",
+"アメリカの大型巡洋潜水艦：152mm甲板砲2門で、浮上中は砲撃できる。ただし遅く、見つかりやすい。"
+],
+"睦月": [
+"Mutsuki",
+"睦月"
+],
+"日本最早装备 610mm 鱼雷的驱逐舰：隐蔽好、造价低，主炮和防空弱。": [
+"The first Japanese destroyers with 610 mm torpedoes: stealthy and cheap, with weak guns and AA.",
+"日本で最初に610mm魚雷を積んだ駆逐艦：隠蔽がよく安いが、主砲と対空は弱い。"
+],
+"阿贺野": [
+"Agano",
+"阿賀野"
+],
+"日本水雷战队的旗舰：6 门 152mm 炮、8 枚 610mm 鱼雷，航速 35 节，装甲薄。": [
+"Flagship of a Japanese destroyer squadron: six 152 mm guns, eight 610 mm torpedoes, 35 knots, thin armour.",
+"日本の水雷戦隊の旗艦：152mm砲6門と610mm魚雷8本、35ノット。装甲は薄い。"
+],
+"北上": [
+"Kitakami",
+"北上"
+],
+"日本重雷装舰：两舷共 10 座四联装发射管，一次齐射 20 枚 610mm 鱼雷；主炮少，几乎没有装甲。": [
+"Japanese torpedo cruiser: ten quadruple launchers on both sides, 20 torpedoes of 610 mm in one broadside; few guns and hardly any armour.",
+"日本の重雷装艦：両舷に四連装発射管が計10基あり、610mm魚雷を一度に20本撃つ。主砲は少なく、装甲はほとんどない。"
+],
+"天城": [
+"Amagi",
+"天城"
+],
+"日本 1920 年代设计的战列巡洋舰（没有完工）：5 座双联 410mm 炮，航速 30 节；同级的赤城号改建成了航母。": [
+"Japanese battlecruiser design of the 1920s (never completed): five twin 410 mm turrets and 30 knots. Her sister Akagi became a carrier.",
+"1920年代に日本が設計した巡洋戦艦（未完成）：410mm連装砲5基、30ノット。同型の赤城は空母に改装された。"
+],
+"龙骧": [
+"Ryūjō",
+"龍驤"
+],
+"日本轻型航母：没有舰岛，舰桥藏在飞行甲板前端下面；个头小、隐蔽好，但不耐打。": [
+"Japanese light carrier: no island, the bridge sits under the front of the flight deck; small and stealthy, but fragile.",
+"日本の軽空母：アイランドがなく、艦橋は飛行甲板の前端の下にある。小型で隠蔽がよいが、打たれ弱い。"
+],
+"伊-201": [
+"I-201",
+"伊201"
+],
+"日本高速潜艇：水下航速 19 节，比水面还快；1945 年服役，没有赶上实战。": [
+"Fast Japanese submarine: 19 knots submerged, faster than on the surface; commissioned in 1945, too late for combat.",
+"日本の高速潜水艦：水中で19ノットと、水上より速い。1945年に就役し、実戦には間に合わなかった。"
+],
+"萤火虫": [
+"Glowworm",
+"グローウォーム"
+],
+"英国驱逐舰：带两座五联装鱼雷发射管；1940 年 4 月在挪威外海重伤后撞向希佩尔海军上将号，随后沉没。": [
+"British destroyer with two quintuple torpedo mounts; in April 1940, badly damaged off Norway, she rammed Admiral Hipper and then sank.",
+"イギリスの駆逐艦：五連装発射管を2基持つ。1940年4月、ノルウェー沖で大破しながらアドミラル・ヒッパーに体当たりし、その後沈んだ。"
+],
+"黛朵": [
+"Dido",
+"ダイドー"
+],
+"英国防空巡洋舰：5 座双联 133mm 高平两用炮，防空强，能放烟幕；地中海护航的主力之一。": [
+"British anti-air cruiser: five twin 133 mm dual-purpose turrets, strong AA and a smoke screen; a mainstay of the Mediterranean convoys.",
+"イギリスの防空巡洋艦：133mm両用連装砲5基で対空が強く、煙幕も張れる。地中海の船団護衛で活躍した。"
+],
+"阿贾克斯": [
+"Ajax",
+"エイジャックス"
+],
+"英国轻巡洋舰：4 座双联 152mm 炮，只有一根大烟囱；1939 年在拉普拉塔河口海战中担任旗舰。": [
+"British light cruiser: four twin 152 mm turrets and a single large funnel; flagship at the Battle of the River Plate in 1939.",
+"イギリスの軽巡洋艦：152mm連装砲4基、大きな煙突が1本。1939年のラプラタ沖海戦で旗艦を務めた。"
+],
+"皇家橡树": [
+"Royal Oak",
+"ロイヤル・オーク"
+],
+"英国战列舰：8 门 381mm 炮，造价较低但航速慢；1939 年 10 月在斯卡帕湾锚地被 U-47 击沉。": [
+"British battleship: eight 381 mm guns at a modest price, but slow; sunk at anchor in Scapa Flow by U-47 in October 1939.",
+"イギリスの戦艦：381mm砲8門で比較的安いが、遅い。1939年10月、スカパ・フローの泊地でU-47に沈められた。"
+],
+"暴怒": [
+"Furious",
+"フューリアス"
+],
+"英国早期航母：由大型巡洋舰改装，主飞行甲板前面还有一段较低的起飞甲板，没有大型舰岛。": [
+"Early British carrier converted from a large cruiser: a lower take-off deck lies ahead of the main flight deck, and there is no large island.",
+"イギリスの初期の空母：大型巡洋艦から改装。主飛行甲板の前に低い発艦甲板があり、大きなアイランドはない。"
+],
+"纽伦堡": [
+"Nürnberg",
+"ニュルンベルク"
+],
+"德国轻巡洋舰：3 座三联 150mm 炮，防护和防空比柯尼斯堡强；战后移交苏联。": [
+"German light cruiser: three triple 150 mm turrets, better protected and with stronger AA than Königsberg; handed to the USSR after the war.",
+"ドイツの軽巡洋艦：150mm三連装砲3基。ケーニヒスベルクより防御と対空が強い。戦後はソ連に引き渡された。"
+],
+"石勒苏益格-荷尔斯泰因": [
+"Schleswig-Holstein",
+"シュレスヴィヒ・ホルシュタイン"
+],
+"1908 年服役的德国老式战列舰：造价很低，只有 4 门 280mm 炮、18 节航速；1939 年 9 月 1 日炮击维斯特普拉特。": [
+"Old German battleship commissioned in 1908: very cheap, with only four 280 mm guns and 18 knots; shelled Westerplatte on 1 September 1939.",
+"1908年に就役したドイツの旧式戦艦：とても安いが、280mm砲は4門だけで18ノット。1939年9月1日にヴェステルプラッテを砲撃した。"
+],
+"德国 Z 计划中的大型战列舰：8 门 406mm 炮，血量很高；1939 年开工后不久就停建，没有完工。": [
+"Large battleship of Germany’s Plan Z: eight 406 mm guns and a huge pool of HP; work stopped soon after it began in 1939, and she was never completed.",
+"ドイツのZ計画の大型戦艦：406mm砲8門、HPがとても高い。1939年の起工後すぐに建造が止まり、完成しなかった。"
+],
+"德国 XXIII 型近海潜艇：个头最小、很难发现，每次只能发射 2 枚鱼雷；1945 年 5 月取得了 U 艇的最后战果。": [
+"German Type XXIII coastal submarine: the smallest of all and very hard to spot, but only 2 torpedoes per salvo; scored the last U-boat successes in May 1945.",
+"ドイツのXXIII型沿岸潜水艦：最も小さく、とても見つかりにくいが、一度に撃てる魚雷は2本だけ。1945年5月、Uボート最後の戦果を挙げた。"
+],
+"奥格涅沃伊": [
+"Ognevoy",
+"オグネヴォイ"
+],
+"苏联驱逐舰：两座双联 130mm 炮塔，防空比愤怒强；首舰 1945 年才交付。": [
+"Soviet destroyer: two twin 130 mm turrets and better AA than Gnevny; the lead ship was only delivered in 1945.",
+"ソ連の駆逐艦：130mm連装砲塔2基、グネフヌイより対空が強い。1番艦の引き渡しは1945年だった。"
+],
+"红色克里木": [
+"Krasny Krym",
+"クラスヌイ・クルィム"
+],
+"苏联老式轻巡洋舰：15 门单装 130mm 炮，同一舷能用 8 门；战时多次突入被围的塞瓦斯托波尔运送援兵。": [
+"Old Soviet light cruiser: fifteen single 130 mm guns, eight usable on each side; she broke through to besieged Sevastopol with reinforcements many times.",
+"ソ連の旧式軽巡洋艦：130mm単装砲15門、片舷で8門を使える。戦時中、包囲されたセヴァストポリへ何度も増援を運んだ。"
+],
+"苏联布雷潜艇：艇尾有布雷管，能布水雷；战时在波罗的海布雷取得过不少战果。": [
+"Soviet minelaying submarine: mine tubes in the stern let her lay mines; her minefields in the Baltic claimed many victims.",
+"ソ連の機雷敷設潜水艦：艦尾の敷設管から機雷を敷ける。戦時中はバルト海での機雷敷設で多くの戦果を挙げた。"
+],
+"信阳": [
+"Hsin Yang",
+"信陽"
+],
+"中国驱逐舰：原日本护航驱逐舰初梅，1947 年移交中国；个头小、造价低，航速只有 27.8 节。": [
+"Chinese destroyer: the former Japanese escort destroyer Hatsuume, handed to China in 1947; small and cheap, but only 27.8 knots.",
+"中国の駆逐艦：元は日本の護衛駆逐艦「初梅」で、1947年に中国へ引き渡された。小型で安いが、27.8ノットしか出ない。"
+],
+"平海": [
+"Ping Hai",
+"平海"
+],
+"宁海的姊妹舰：由江南造船所建造，没有搭载飞机，防空稍强；1937 年 9 月在江阴作为舰队旗舰与日机激战后沉没。": [
+"Sister of Ning Hai, built at Shanghai’s Jiangnan yard: no aircraft, slightly better AA; fleet flagship at Jiangyin in September 1937, where she sank after fierce air attacks.",
+"寧海の姉妹艦で、上海の江南造船所で建造。航空機は積まず、対空が少し強い。1937年9月、江陰で艦隊旗艦として日本機と激しく戦い、沈んだ。"
+],
+"逸仙": [
+"Yat Sen",
+"逸仙"
+],
+"中国自行建造的轻巡洋舰：造价极低，只有前后两门大口径炮；1937 年在江阴作战中沉没，1946 年归还中国。": [
+"Light cruiser built in China: extremely cheap, with just one large gun at each end; sunk at Jiangyin in 1937 and returned to China in 1946.",
+"中国が自国で建造した軽巡洋艦：とても安いが、大口径砲は前後に1門ずつだけ。1937年に江陰で沈み、1946年に中国へ返還された。"
+],
+"美洲豹": [
+"Jaguar",
+"ジャグアル"
+],
+"法国 1920 年代的大型驱逐舰：三根烟囱，5 门 130mm 炮，血量较高，防空弱。": [
+"Large French destroyer of the 1920s: three funnels, five 130 mm guns and plenty of HP, but weak AA.",
+"1920年代のフランスの大型駆逐艦：3本煙突、130mm砲5門。HPは高めだが対空は弱い。"
+],
+"迪凯纳": [
+"Duquesne",
+"デュケーヌ"
+],
+"法国第一代重巡洋舰：8 门 203mm 炮，航速 34 节，但几乎没有装甲。": [
+"The first French heavy cruiser type: eight 203 mm guns and 34 knots, but almost no armour.",
+"フランス最初の重巡洋艦：203mm砲8門、34ノット。ただし装甲はほとんどない。"
+],
+"库尔贝": [
+"Courbet",
+"クールベ"
+],
+"一战前建成的法国老式战列舰：同一舷能用 10 门 305mm 炮，造价低；1944 年在诺曼底自沉充当防波堤。": [
+"Old French battleship completed before WWI: ten 305 mm guns can fire to one side; cheap. Scuttled off Normandy in 1944 to serve as a breakwater.",
+"第一次大戦前に完成したフランスの旧式戦艦：片舷で305mm砲10門を使え、安い。1944年にノルマンディー沖で自沈し、防波堤になった。"
+],
+"尼科洛索·达·雷科": [
+"Nicoloso da Recco",
+"ニコロソ・ダ・レッコ"
+],
+"意大利航海家级大型驱逐舰：3 座双联 120mm 炮，能布雷；全级 12 艘中只有它撑到了战争结束。": [
+"Large Italian destroyer of the Navigatori class: three twin 120 mm mounts, and she can lay mines; the only one of twelve to survive the war.",
+"イタリアのナヴィガトーリ級大型駆逐艦：120mm連装砲3基で、機雷も敷ける。同級12隻のうち終戦まで残ったのはこの艦だけ。"
+],
+"巴尔托洛梅奥·科莱奥尼": [
+"Bartolomeo Colleoni",
+"バルトロメオ・コレオーニ"
+],
+"意大利轻巡洋舰：航速达到 40 节，代价是几乎没有装甲；1940 年 7 月在斯帕达角海战中沉没。": [
+"Italian light cruiser: 40 knots, paid for with almost no armour; sunk at the Battle of Cape Spada in July 1940.",
+"イタリアの軽巡洋艦：40ノットの高速と引き換えに、装甲はほとんどない。1940年7月のスパダ岬沖海戦で沈んだ。"
+],
+"德·鲁伊特尔": [
+"De Ruyter",
+"デ・ロイテル"
+],
+"荷兰轻巡洋舰：7 门 150mm 炮，没有鱼雷；1942 年 2 月作为盟军舰队旗舰参加爪哇海海战，中雷沉没。": [
+"Dutch light cruiser: seven 150 mm guns and no torpedoes; flagship of the Allied fleet at the Battle of the Java Sea in February 1942, where a torpedo sank her.",
+"オランダの軽巡洋艦：150mm砲7門、魚雷はない。1942年2月のスラバヤ沖海戦で連合軍艦隊の旗艦を務め、魚雷を受けて沈んだ。"
+],
+"闪电": [
+"Błyskawica",
+"ブリスカヴィカ"
+],
+"波兰驱逐舰：航速 39 节，8 门 102mm 高平两用炮；1939 年战争爆发前驶往英国，现在是格丁尼亚的博物馆舰。": [
+"Polish destroyer: 39 knots and eight 102 mm dual-purpose guns; sailed for Britain just before war broke out in 1939 and is now a museum ship in Gdynia.",
+"ポーランドの駆逐艦：39ノット、102mm両用砲8門。1939年の開戦直前にイギリスへ向かい、今はグディニャで博物館になっている。"
+],
+"雄鹰": [
+"Orzeł",
+"オジェウ"
+],
+"波兰潜艇：共有 12 具鱼雷发射管；1939 年 9 月从塔林突围，在没有海图的情况下驶抵英国。": [
+"Polish submarine with 12 torpedo tubes in all; in September 1939 she escaped from Tallinn and reached Britain without charts.",
+"ポーランドの潜水艦：発射管は全部で12門。1939年9月にタリンから脱出し、海図なしでイギリスにたどり着いた。"
+],
+"三王冠": [
+"Tre Kronor",
+"トレ・クロノール"
+],
+"瑞典轻巡洋舰：7 门 152mm 自动装填炮，射速快，也能对空射击；1943 年开工，战后才服役。": [
+"Swedish light cruiser: seven autoloading 152 mm guns fire quickly and can also engage aircraft; laid down in 1943, commissioned after the war.",
+"スウェーデンの軽巡洋艦：自動装填の152mm砲7門は発射が速く、対空射撃もできる。1943年に起工し、戦後に就役した。"
+],
+"海达": [
+"Haida",
+"ハイダ"
+],
+"加拿大部族级驱逐舰：3 座双联 120mm 炮，防空更强；加拿大海军战果最多的军舰，现在是博物馆舰。": [
+"Canadian Tribal-class destroyer: three twin 120 mm mounts and stronger AA; the most successful ship of the Canadian navy, now a museum ship.",
+"カナダのトライバル級駆逐艦：120mm連装砲3基、対空が強化されている。カナダ海軍で最も多くの戦果を挙げた艦で、今は博物館。"
+],
+"悉尼": [
+"Sydney",
+"シドニー"
+],
+"澳大利亚轻巡洋舰：两根烟囱分开布置；1940 年击沉科莱奥尼号，1941 年与德国袭击舰鸬鹚号交战后沉没。": [
+"Australian light cruiser with two widely spaced funnels; sank Colleoni in 1940 and was lost in 1941 after a fight with the German raider Kormoran.",
+"オーストラリアの軽巡洋艦：2本の煙突が離れて立つ。1940年にコレオーニを沈め、1941年にドイツの仮装巡洋艦コルモランと交戦して沈んだ。"
+],
+"加那利群岛": [
+"Canarias",
+"カナリアス"
+],
+"西班牙重巡洋舰：在英国郡级的基础上设计，一根巨大的烟囱是它的标志；1941 年参加过搜救俾斯麦号的落水者。": [
+"Spanish heavy cruiser based on the British County class, known for her one enormous funnel; in 1941 she helped search for survivors of Bismarck.",
+"スペインの重巡洋艦：イギリスのカウンティ級をもとに設計。巨大な1本煙突が目印。1941年にはビスマルクの生存者の捜索に加わった。"
+],
+"基德": [
+"Kidd",
+"キッド"
+],
+"美国导弹驱逐舰：原本为伊朗建造，1981 年起在美国海军服役；前后各有一座双臂导弹发射架。": [
+"US guided-missile destroyer: built for Iran but taken over by the US Navy from 1981; one twin-arm missile launcher at each end.",
+"アメリカのミサイル駆逐艦：もとはイラン向けに造られ、1981年からアメリカ海軍で就役。前後に連装ミサイル発射機を1基ずつ持つ。"
+],
+"加利福尼亚": [
+"California",
+"カリフォルニア"
+],
+"美国核动力导弹巡洋舰：前后各一门 127mm 炮和一座单臂防空导弹发射架，不需要加油，适合伴随核动力航母。": [
+"US nuclear-powered missile cruiser: a 127 mm gun and a single-arm SAM launcher at each end; needing no fuel, she suits nuclear carrier groups.",
+"アメリカの原子力ミサイル巡洋艦：前後に127mm砲と単装の対空ミサイル発射機を1基ずつ持つ。燃料補給がいらず、原子力空母の護衛に向く。"
+],
+"企业（1961）": [
+"Enterprise (1961)",
+"エンタープライズ（1961）"
+],
+"世界第一艘核动力航母：8 座反应堆，航速 34 节；方形舰岛四面贴着平板雷达。": [
+"The world’s first nuclear-powered carrier: eight reactors and 34 knots; flat radar panels cover the four sides of her square island.",
+"世界初の原子力空母：原子炉8基、34ノット。四角いアイランドの4面に平らなレーダーが並ぶ。"
+],
+"鲟鱼级": [
+"Sturgeon",
+"スタージョン級"
+],
+"美国攻击核潜艇：1960–1970 年代的主力，共建造 37 艘；围壳上的水平舵能竖起来，方便破冰上浮。": [
+"US nuclear attack submarine: the mainstay of the 1960s and 1970s with 37 boats; the planes on the sail turn upright to break through ice.",
+"アメリカの攻撃型原潜：1960～70年代の主力で37隻を建造。セイルの舵を立てて氷を割って浮上できる。"
+],
+"初雪级": [
+"Hatsuyuki",
+"はつゆき型"
+],
+"日本驱逐舰：全部使用燃气轮机，鱼叉、海麻雀、反潜鱼雷和直升机都齐全，共建造 12 艘。": [
+"Japanese destroyer: all gas turbines, with Harpoon, Sea Sparrow, anti-submarine torpedoes and a helicopter; 12 built.",
+"日本の護衛艦：すべてガスタービンで動き、ハープーン、シースパロー、対潜魚雷、ヘリコプターがそろう。12隻を建造。"
+],
+"诺福克": [
+"Norfolk",
+"ノーフォーク"
+],
+"英国 23 型护卫舰：外形倾斜、不容易被发现，垂直发射的海狼导弹反应快，拖曳声呐能听到很远的潜艇。": [
+"British Type 23 frigate: sloped sides make her hard to spot, vertical-launch Sea Wolf reacts fast, and a towed sonar hears distant submarines.",
+"イギリスの23型フリゲート：傾いた船体で見つかりにくい。垂直発射のシーウルフは反応が速く、曳航ソナーは遠くの潜水艦も聞き取る。"
+],
+"布里斯托尔": [
+"Bristol",
+"ブリストル"
+],
+"英国 82 型大型驱逐舰：只建造了一艘，有三根烟囱；海标枪防空导弹也能攻击水面目标，伤害不高但飞得很快。": [
+"Large British Type 82 destroyer, the only one built, with three funnels; her Sea Dart missiles can also strike ships: low damage but very fast.",
+"イギリスの82型大型駆逐艦：1隻だけ建造され、煙突は3本。対空ミサイル「シーダート」は水上目標も攻撃でき、威力は低いがとても速い。"
+],
+"奥伯龙级": [
+"Oberon",
+"オベロン級"
+],
+"英国常规潜艇：以安静著称，出口到加拿大、澳大利亚、巴西和智利；电池有限，需要上浮充电。": [
+"British conventional submarine famed for being quiet, exported to Canada, Australia, Brazil and Chile; the battery is limited and needs surfacing to recharge.",
+"イギリスの通常動力潜水艦：静かなことで知られ、カナダ、オーストラリア、ブラジル、チリに輸出された。バッテリーに限りがあり、浮上して充電する必要がある。"
+],
+"汉堡级": [
+"Hamburg",
+"ハンブルク級"
+],
+"西德自行建造的驱逐舰：3 门 100mm 速射炮，后来加装飞鱼反舰导弹；没有防空导弹。": [
+"West German-built destroyer: three rapid-fire 100 mm guns, later given Exocet anti-ship missiles; no SAMs.",
+"西ドイツが自国で建造した駆逐艦：100mm速射砲3門、のちに対艦ミサイル「エグゾセ」を追加。対空ミサイルはない。"
+],
+"克里瓦克级": [
+"Krivak",
+"クリヴァク級"
+],
+"苏联反潜护卫舰：舰首一座四联装反潜导弹发射架，改进后的导弹也能攻击水面舰艇。": [
+"Soviet anti-submarine frigate: a quadruple anti-submarine missile launcher at the bow; the improved missile can also hit surface ships.",
+"ソ連の対潜フリゲート：艦首に四連装の対潜ミサイル発射機がある。改良型のミサイルは水上艦も攻撃できる。"
+],
+"卡拉级": [
+"Kara",
+"カーラ級"
+],
+"苏联大型反潜舰：燃气轮机动力、航速 33 节，防空导弹多，两舷的反潜导弹也能攻击水面舰艇。": [
+"Large Soviet anti-submarine ship: gas turbines and 33 knots, plenty of SAMs; the anti-submarine missiles on both sides can also hit surface ships.",
+"ソ連の大型対潜艦：ガスタービンで33ノット、対空ミサイルが多い。両舷の対潜ミサイルは水上艦も攻撃できる。"
+],
+"莫斯科": [
+"Moskva (1967)",
+"モスクワ"
+],
+"苏联反潜直升机巡洋舰：前半是导弹和舰桥，后半是大片飞行甲板；反潜和防空很强，但缺少对舰武器。": [
+"Soviet anti-submarine helicopter cruiser: missiles and bridge in front, a wide flight deck behind; excellent against submarines and aircraft, but short of anti-ship weapons.",
+"ソ連の対潜ヘリコプター巡洋艦：前半はミサイルと艦橋、後半は広い飛行甲板。対潜と対空はとても強いが、対艦武器が少ない。"
+],
+"维克托 III 级": [
+"Victor III",
+"ヴィクターIII級"
+],
+"苏联攻击核潜艇：水下 30 节，比早期型号安静得多；尾舵顶端的水滴形吊舱里收着拖曳声呐。": [
+"Soviet nuclear attack submarine: 30 knots submerged and far quieter than earlier types; the teardrop pod on the tail holds a towed sonar.",
+"ソ連の攻撃型原潜：水中30ノットで、初期の型よりずっと静か。尾部のしずく形のポッドに曳航ソナーを収める。"
+],
+"台风级": [
+"Typhoon",
+"タイフーン級"
+],
+"世界上最大的潜艇：两个耐压壳并排，非常耐打，但体型大、容易被发现；在游戏里只使用鱼雷。": [
+"The largest submarine in the world: two pressure hulls side by side make her very tough, but she is big and easy to spot; here she uses torpedoes only.",
+"世界最大の潜水艦：2つの耐圧殻が並び、とても打たれ強いが、大きくて見つかりやすい。ゲームでは魚雷だけを使う。"
+],
+"鞍山": [
+"Anshan",
+"鞍山"
+],
+"人民海军的第一批驱逐舰之一：1954 年从苏联购入，后来拆掉鱼雷管，换上两座双联装上游-1 反舰导弹。": [
+"One of the first destroyers of the People’s Liberation Army Navy: bought from the USSR in 1954, later her torpedo tubes gave way to two twin launchers for SY-1 anti-ship missiles.",
+"中国人民解放軍海軍の最初の駆逐艦の1隻：1954年にソ連から購入。のちに魚雷発射管を外し、対艦ミサイル「上游1」の連装発射機2基に替えた。"
+],
+"深圳（051B 型）": [
+"Shenzhen (Type 051B)",
+"深圳（051B型）"
+],
+"中国导弹驱逐舰：1999 年服役时是中国最大的驱逐舰，16 枚鹰击-83 反舰导弹，可以搭载两架直升机。": [
+"Chinese guided-missile destroyer: the largest in the Chinese navy when commissioned in 1999, with 16 YJ-83 anti-ship missiles and room for two helicopters.",
+"中国のミサイル駆逐艦：1999年の就役時は中国最大の駆逐艦。対艦ミサイルYJ-83を16発積み、ヘリコプター2機を載せられる。"
+],
+"宋级（039 型）": [
+"Song (Type 039)",
+"宋級（039型）"
+],
+"中国常规潜艇：水滴形艇体、七叶大侧斜螺旋桨，能从水下发射反舰导弹；电池有限。": [
+"Chinese conventional submarine: teardrop hull and a seven-bladed skewed propeller; fires anti-ship missiles while submerged. Limited battery.",
+"中国の通常動力潜水艦：涙滴形の船体と7枚羽根のスクリューを持ち、水中から対艦ミサイルを撃てる。バッテリーに限りがある。"
+],
+"图维尔": [
+"Tourville",
+"トゥールヴィル"
+],
+"法国大型反潜驱逐舰：前甲板两门 100mm 炮，舰桥后方有 6 枚飞鱼导弹，能带两架直升机。": [
+"Large French anti-submarine destroyer: two 100 mm guns on the foredeck, six Exocets behind the bridge and two helicopters.",
+"フランスの大型対潜駆逐艦：前甲板に100mm砲2門、艦橋の後ろにエグゾセ6発、ヘリコプター2機を載せる。"
+],
+"德·格拉斯": [
+"De Grasse",
+"ド・グラース"
+],
+"法国防空巡洋舰：8 座双联 127mm 炮像雨点一样密集，防空火力极强；1938 年开工，1956 年才服役，没有导弹。": [
+"French anti-air cruiser: eight twin 127 mm mounts rain shells and the AA is extremely strong; laid down in 1938, commissioned only in 1956. No missiles.",
+"フランスの防空巡洋艦：127mm連装砲8基が雨のように撃ち、対空はきわめて強い。1938年に起工し、就役は1956年。ミサイルはない。"
+],
+"圣女贞德": [
+"Jeanne d’Arc",
+"ジャンヌ・ダルク"
+],
+"法国直升机巡洋舰：后半部是大片飞行甲板，一次能放出一大群反潜直升机；平时带着学员环球训练。": [
+"French helicopter cruiser: the rear half is a wide flight deck that sends up a large group of anti-submarine helicopters; in peacetime she took cadets around the world.",
+"フランスのヘリコプター巡洋艦：後半は広い飛行甲板で、対潜ヘリコプターを一度に多く出せる。平時は士官候補生を乗せて世界を回った。"
+],
+"阿戈斯塔级": [
+"Agosta",
+"アゴスタ級"
+],
+"法国常规潜艇：噪声小，鱼雷装填快，能从水下发射飞鱼导弹；电池有限。": [
+"French conventional submarine: quiet, reloads torpedoes quickly and fires Exocets while submerged. Limited battery.",
+"フランスの通常動力潜水艦：静かで魚雷の装填が速く、水中からエグゾセを撃てる。バッテリーに限りがある。"
+],
+"狼级": [
+"Lupo",
+"ルポ級"
+],
+"意大利护卫舰：个头小、航速 35 节，却带着 8 枚特塞奥反舰导弹和 127mm 炮，血量较低。": [
+"Italian frigate: small and 35 knots fast, yet armed with eight Teseo anti-ship missiles and a 127 mm gun; low HP.",
+"イタリアのフリゲート：小型で35ノットと速いが、対艦ミサイル「テセオ」8発と127mm砲を持つ。HPは低い。"
+],
+"加里波第（1961）": [
+"Giuseppe Garibaldi (1961)",
+"ジュゼッペ・ガリバルディ（1961）"
+],
+"由二战轻巡洋舰改装的导弹巡洋舰：舰尾是小猎犬防空导弹，还预留了 4 个弹道导弹发射筒，但从未装弹。": [
+"Missile cruiser converted from a WWII light cruiser: Terrier SAMs at the stern, plus four ballistic missile tubes that were never loaded.",
+"第二次大戦の軽巡洋艦を改装したミサイル巡洋艦：艦尾に対空ミサイル「テリア」。弾道ミサイルの発射筒も4本あるが、一度も使われなかった。"
+],
+"哈兰级": [
+"Halland",
+"ハランド級"
+],
+"瑞典驱逐舰：两座全自动双联 120mm 炮射速很快，是较早装备反舰导弹的西方驱逐舰，还带 8 枚鱼雷。": [
+"Swedish destroyer: two fully automatic twin 120 mm turrets fire very fast; one of the earlier Western destroyers with anti-ship missiles, and 8 torpedoes too.",
+"スウェーデンの駆逐艦：全自動の120mm連装砲2基は発射がとても速い。西側で早くから対艦ミサイルを積んだ駆逐艦の一つで、魚雷も8本。"
+],
+"哥特兰级": [
+"Gotland",
+"ゴトランド級"
+],
+"瑞典潜艇：靠斯特林发动机可以在水下停留数周；2005–2007 年在美国担任演习对手，多次避开航母编队的搜索。": [
+"Swedish submarine: Stirling engines let her stay submerged for weeks; as an exercise opponent in the USA in 2005–2007 she often slipped past carrier groups.",
+"スウェーデンの潜水艦：スターリングエンジンで何週間も潜っていられる。2005～2007年にアメリカで演習の相手役を務め、空母部隊の捜索を何度もかわした。"
+],
+"哈利法克斯级": [
+"Halifax",
+"ハリファックス級"
+],
+"加拿大巡逻护卫舰：1992 年起服役，共建造 12 艘；57mm 速射炮、鱼叉和海麻雀导弹，性能均衡。": [
+"Canadian patrol frigate: 12 ships in service from 1992; a 57 mm rapid-fire gun, Harpoon and Sea Sparrow make a balanced ship.",
+"カナダの哨戒フリゲート：1992年から12隻が就役。57mm速射砲、ハープーン、シースパローを持つバランス型。"
+],
+"墨尔本": [
+"Melbourne",
+"メルボルン"
+],
+"澳大利亚轻型航母：1955 年服役，带斜角甲板和蒸汽弹射器，3 个中队位的喷气式飞机；个头小，航速只有 24 节。": [
+"Australian light carrier commissioned in 1955: angled deck, steam catapult and 3 squadron slots of jets; small, and only 24 knots.",
+"オーストラリアの軽空母：1955年に就役。アングルドデッキと蒸気カタパルトを備え、ジェット機の飛行隊枠は3。小型で24ノットしか出ない。"
+],
+"的黎波里": [
+"Tripoli",
+"トリポリ"
+],
+"美利坚级两栖攻击舰：没有坞舱，省下的空间用来停放更多 F-35B；航速只有 22 节。": [
+"America-class amphibious assault ship: no well deck, so there is room for more F-35Bs; only 22 knots.",
+"アメリカ級強襲揚陸艦：ウェルドックがなく、その分F-35Bを多く積める。22ノットしか出ない。"
+],
+"最上（2022）": [
+"Mogami (2022)",
+"もがみ（2022）"
+],
+"日本新型护卫舰：舰体平整、不容易被发现，约 90 名舰员就能驾驶，桅杆是一根独角兽形状的天线。": [
+"New Japanese frigate: a smooth hull that is hard to spot, a crew of only about 90, and a unicorn-shaped antenna mast.",
+"日本の新型護衛艦：平らな船体で見つかりにくく、乗員は約90人だけ。マストには「ユニコーン」と呼ばれるアンテナが立つ。"
+],
+"巴登-符腾堡级": [
+"Baden-Württemberg",
+"バーデン・ヴュルテンベルク級"
+],
+"德国 125 型护卫舰：排水量 7200 吨，为长期海外部署设计，一次可以在海外停留两年；近程防空很密，航速偏慢。": [
+"German Type 125 frigate: 7,200 tonnes, designed to stay deployed overseas for two years; dense close-range missile defence, rather slow.",
+"ドイツの125型フリゲート：排水量7200トン、海外に2年間とどまれる設計。近距離の対空ミサイルが多いが、やや遅い。"
+],
+"守护级": [
+"Steregushchiy",
+"ステレグーシチイ級"
+],
+"俄罗斯轻型护卫舰：个头小、隐蔽好，8 枚天王星反舰导弹和垂直发射的防空导弹，晋升后最早可用的旗舰之一。": [
+"Light Russian frigate: small and stealthy, with 8 Uran anti-ship missiles and vertical-launch SAMs; one of the first flagships you can unlock.",
+"ロシアの軽フリゲート：小型で隠蔽がよく、対艦ミサイル「ウラン」8発と垂直発射の対空ミサイルを持つ。最も早く使える旗艦の一つ。"
+],
+"辽宁": [
+"Liaoning",
+"遼寧"
+],
+"中国第一艘航母：由没有完工的瓦良格号续建而成，2012 年服役；滑跃起飞，5 个中队位。": [
+"China’s first carrier: completed from the unfinished Varyag and commissioned in 2012; ski-jump take-off, 5 squadron slots.",
+"中国初の空母：未完成だったヴァリャーグを完成させ、2012年に就役。スキージャンプで発艦し、飛行隊枠は5。"
+],
+"徐州（054A 型）": [
+"Xuzhou (Type 054A)",
+"徐州（054A型）"
+],
+"中国导弹护卫舰：32 个垂直发射单元装海红旗-16 防空导弹；2011 年赴利比亚附近海域，为撤离侨民的船只护航。": [
+"Chinese guided-missile frigate: 32 vertical cells for HQ-16 SAMs; in 2011 she sailed to the waters off Libya to escort ships evacuating Chinese citizens.",
+"中国のミサイルフリゲート：垂直発射セル32基に対空ミサイルHQ-16を積む。2011年、リビア沖で自国民を退避させる船を護衛した。"
+],
+"阿基坦": [
+"Aquitaine",
+"アキテーヌ"
+],
+"法国多任务护卫舰：水听距离 12.5 km，反潜能力很强，隐蔽也好，还带飞鱼反舰导弹。": [
+"French multi-mission frigate: a 12.5 km hydrophone makes her a superb submarine hunter; stealthy, with Exocet anti-ship missiles.",
+"フランスの多目的フリゲート：ソナーの距離は12.5 kmで、対潜能力がとても高い。隠蔽もよく、対艦ミサイル「エグゾセ」を持つ。"
+],
+"的里雅斯特": [
+"Trieste",
+"トリエステ"
+],
+"意大利海军现役最大的军舰：2024 年服役，两座舰岛、滑跃甲板，能起降 F-35B；3 门 76mm 炮可以发射制导炮弹拦截导弹。": [
+"The largest ship in the Italian navy, commissioned in 2024: two islands, a ski-jump and F-35Bs; her three 76 mm guns fire guided shells that shoot down missiles.",
+"イタリア海軍で最大の現役艦：2024年に就役。アイランドが2つあり、スキージャンプでF-35Bを運用する。76mm砲3門は誘導砲弾でミサイルを迎撃できる。"
+],
+"七省": [
+"De Zeven Provinciën",
+"デ・ゼーヴェン・プロヴィンシェン"
+],
+"荷兰防空指挥舰：后部的大型黑色雷达能看到 17 km，标准防空导弹射程 15.5 km。": [
+"Dutch air-defence command ship: the big black radar aft sees 17 km, and her Standard SAMs reach 15.5 km.",
+"オランダの防空指揮艦：後部の大きな黒いレーダーは17 km先まで見え、対空ミサイル「スタンダード」の射程は15.5 km。"
+],
+"维斯比级": [
+"Visby",
+"ヴィスビュー級"
+],
+"瑞典隐身轻型护卫舰：碳纤维舰体满是斜面，被发现距离只有 4.3 km，航速快；没有防空导弹，血量低。": [
+"Swedish stealth corvette: a faceted carbon-fibre hull cuts detection to 4.3 km, and she is fast; no SAMs and low HP.",
+"スウェーデンのステルスコルベット：斜めの面でできた炭素繊維の船体で、被発見距離は4.3 kmだけ。速いが、対空ミサイルがなくHPは低い。"
+],
+"霍巴特": [
+"Hobart",
+"ホバート"
+],
+"澳大利亚宙斯盾驱逐舰：48 个垂直发射单元、16 km 雷达，以西班牙的护卫舰设计为基础建造。": [
+"Australian Aegis destroyer: 48 vertical cells and a 16 km radar, built to a design based on a Spanish frigate.",
+"オーストラリアのイージス駆逐艦：垂直発射セル48基、16 kmのレーダー。スペインのフリゲートをもとに設計された。"
+],
+"世宗大王": [
+"Sejong the Great",
+"世宗大王"
+],
+"韩国宙斯盾驱逐舰（按吨位归入巡洋舰）：128 个垂直发射单元，是携带导弹最多的水面战舰之一。": [
+"Korean Aegis destroyer (ranked as a cruiser by size): 128 vertical cells, among the most missiles carried by any surface warship.",
+"韓国のイージス駆逐艦（大きさから巡洋艦に分類）：垂直発射セル128基で、水上戦闘艦の中でもミサイルの数が特に多い。"
+],
+"加尔各答": [
+"Kolkata",
+"コルカタ"
+],
+"印度导弹驱逐舰：16 枚布拉莫斯超音速反舰导弹，飞得快、很难拦截，配巴拉克-8 防空导弹。": [
+"Indian guided-missile destroyer: 16 supersonic BrahMos anti-ship missiles are fast and very hard to intercept; Barak 8 SAMs.",
+"インドのミサイル駆逐艦：超音速の対艦ミサイル「ブラモス」16発は速く、迎撃がとても難しい。対空ミサイルは「バラク8」。"
+],
+"维克兰特": [
+"Vikrant",
+"ヴィクラント"
+],
+"印度自行建造的第一艘航母：2022 年服役，滑跃起飞、拦阻降落，5 个中队位的喷气式飞机。": [
+"The first carrier built in India: commissioned in 2022, ski-jump take-off and arrested landing, 5 squadron slots of jets.",
+"インドが初めて自国で建造した空母：2022年に就役。スキージャンプで発艦し、ワイヤーで着艦する。ジェット機の飛行隊枠は5。"
+],
+"荷兰": [
+"Netherlands",
+"オランダ"
+],
+"波兰": [
+"Poland",
+"ポーランド"
+],
+"瑞典": [
+"Sweden",
+"スウェーデン"
+],
+"加拿大": [
+"Canada",
+"カナダ"
+],
+"澳大利亚": [
+"Australia",
+"オーストラリア"
+],
+"西班牙": [
+"Spain",
+"スペイン"
+],
+"韩国": [
+"South Korea",
+"韓国"
+],
+"印度": [
+"India",
+"インド"
+],
+"其他国家": [
+"Other nations",
+"その他の国"
+],
+"黄蜂": [
+"Osa-M",
+"オサーM"
+],
+"风暴": [
+"Shtorm",
+"シュトルム"
+],
+"上游-1": [
+"SY-1",
+"上游1"
+],
+"鹰击-82": [
+"YJ-82",
+"YJ-82"
+],
+"小猎犬": [
+"Terrier",
+"テリア"
+],
+"拉姆": [
+"RAM",
+"RAM"
+],
+"天王星": [
+"Uran",
+"ウラン"
+],
+"海红旗-16": [
+"HQ-16",
+"HQ-16"
+],
+"达特": [
+"DART",
+"DART"
+],
+"海星": [
+"Haeseong",
+"海星"
+],
+"布拉莫斯": [
+"BrahMos",
+"ブラモス"
+],
+"巴拉克-8": [
+"Barak 8",
+"バラク8"
+],
+"石林海湾": [
+"Karst Bay",
+"奇岩の湾"
+],
+"上百座陡峭小岛挤在一起，水道曲折": [
+"Scores of steep islets crowd together, with winding channels between them",
+"切り立った小島が密集し、曲がりくねった水路が続く"
+],
+"河口沙洲": [
+"River Delta",
+"河口の砂州"
+],
+"浑浊的河口里横着一道道低矮沙洲": [
+"Low sandbars lie across the muddy river mouth",
+"濁った河口に低い砂州がいくつも横たわる"
+],
+"四岬内海": [
+"Four Capes",
+"四つの岬"
+],
+"四座半岛从四边伸向中央，四角各有一个海湾": [
+"Four headlands reach from the sides towards the centre; a bay in every corner",
+"四方の半島が中央へ伸び、四隅にそれぞれ湾がある"
+],
+"浮冰海域": [
+"Pack Ice",
+"流氷の海"
+],
+"大片浮冰之间留出纵横的水道": [
+"Lanes of open water run between large floes",
+"大きな流氷の間に水路が縦横に走る"
+],
+"巽他海峡": [
+"Sunda Strait",
+"スンダ海峡"
+],
+"苏门答腊岛与爪哇岛之间，喀拉喀托火山立在水道中央": [
+"Between Sumatra and Java, with the volcano Krakatoa in mid-channel",
+"スマトラ島とジャワ島の間。水路の中央にクラカタウ火山が立つ"
+],
+"新乔治亚群岛": [
+"New Georgia",
+"ニュージョージア諸島"
+],
+"所罗门群岛中部，北侧是被称为「槽海」的长水道": [
+"The central Solomons; to the north runs the long channel known as the Slot",
+"ソロモン諸島の中部。北側には「スロット」と呼ばれる長い水路がある"
+],
+"拉包尔": [
+"Rabaul",
+"ラバウル"
+],
+"新不列颠岛与新爱尔兰岛隔着狭窄的圣乔治海峡": [
+"New Britain and New Ireland face each other across the narrow St. George’s Channel",
+"ニューブリテン島とニューアイルランド島が、狭いセントジョージ海峡を挟んで向かい合う"
+],
+"夏威夷群岛": [
+"Hawaiian Islands",
+"ハワイ諸島"
+],
+"瓦胡岛、莫洛凯岛、毛伊岛一字排开，四周是深海": [
+"Oahu, Molokai and Maui in a row, with deep water all around",
+"オアフ島、モロカイ島、マウイ島が一列に並び、周りは深い海"
+],
+"渤海海峡": [
+"Bohai Strait",
+"渤海海峡"
+],
+"辽东半岛与山东半岛之间，庙岛群岛排在中间": [
+"Between the Liaodong and Shandong peninsulas, with the Miaodao Islands in the middle",
+"遼東半島と山東半島の間。中央に廟島群島が並ぶ"
+],
+"斯卡格拉克海峡": [
+"Skagerrak",
+"スカゲラク海峡"
+],
+"挪威与日德兰半岛之间，连接北海和波罗的海": [
+"Between Norway and Jutland, linking the North Sea and the Baltic",
+"ノルウェーとユトランド半島の間。北海とバルト海をつなぐ"
+],
+"罗弗敦群岛": [
+"Lofoten Islands",
+"ロフォーテン諸島"
+],
+"挪威北部的群岛像一道墙，背后是韦斯特峡湾": [
+"A wall of islands in northern Norway, with the Vestfjord behind it",
+"ノルウェー北部の島々が壁のように連なり、その奥にヴェストフィヨルドがある"
+],
+"斯卡帕湾": [
+"Scapa Flow",
+"スカパ・フロー"
+],
+"奥克尼群岛围住著名的舰队锚地，南面是彭特兰湾": [
+"The Orkney Islands enclose the famous fleet anchorage; the Pentland Firth lies to the south",
+"オークニー諸島が有名な艦隊泊地を囲む。南にはペントランド海峡"
+],
+"芬兰湾": [
+"Gulf of Finland",
+"フィンランド湾"
+],
+"赫尔辛基与塔林之间的狭长海湾": [
+"The long, narrow gulf between Helsinki and Tallinn",
+"ヘルシンキとタリンの間にある細長い湾"
+],
+"多德卡尼斯群岛": [
+"Dodecanese",
+"ドデカネス諸島"
+],
+"爱琴海东南部，大小岛屿连成一串": [
+"Chains of islands large and small in the south-eastern Aegean",
+"エーゲ海の南東部。大小の島々が連なる"
+],
+"拉普拉塔河口": [
+"River Plate",
+"ラプラタ川河口"
+],
+"浑浊的大河口，北岸是乌拉圭，开阔处少有掩护": [
+"A wide, muddy estuary with Uruguay to the north; little cover in the open",
+"濁った広い河口。北岸はウルグアイで、開けた海には隠れる場所が少ない"
+],
+"：船坞按国家（美国、日本、英国、德国、苏联/俄罗斯、中国、法国、意大利）分组显示，荷兰、波兰、瑞典、加拿大、澳大利亚、西班牙、韩国和印度的战舰放在「其他国家」里；也可以点上方的按钮只看一组。舰长也按国家分组。": [
+": The Dockyard groups ships by nation (US, Japan, UK, Germany, USSR/Russia, China, France, Italy); ships of the Netherlands, Poland, Sweden, Canada, Australia, Spain, South Korea and India are under “Other nations”. Tap a button above to show one group only. Captains are grouped by nation too.",
+"：ドックは国別（米国、日本、英国、ドイツ、ソ連/ロシア、中国、フランス、イタリア）に表示され、オランダ、ポーランド、スウェーデン、カナダ、オーストラリア、スペイン、韓国、インドの艦は「その他の国」に入る。上のボタンで 1 つのグループだけに絞れる。艦長も国別に表示される。"
+],
+"：37 艘冷战后期和现代战舰，来自 13 个国家（例如朱姆沃尔特、杰拉尔德·R·福特、福建、辽宁、昆明、摩耶、苍龙级、勇敢（45 型）、夏尔·戴高乐、纳希莫夫海军上将、世宗大王、维克兰特），每次作战只能带一艘。晋升到对应军衔后解锁，沙盒和联机对战可以直接使用。": [
+": 37 late Cold War and modern warships from 13 nations (for example Zumwalt, Gerald R. Ford, Fujian, Liaoning, Kunming, Maya, Sōryū class, Daring, Charles de Gaulle, Admiral Nakhimov, Sejong the Great and Vikrant). Only one per battle. They unlock as you reach the matching rank and are available right away in sandbox and online battles.",
+"：冷戦後期と現代の艦37隻、13か国（ズムウォルト、ジェラルド・R・フォード、福建、遼寧、昆明、まや、そうりゅう型、デアリング、シャルル・ド・ゴール、アドミラル・ナヒーモフ、世宗大王、ヴィクラントなど）。1回の出撃に1隻まで。対応する階級に昇進すると解放され、サンドボックスとオンライン対戦ではすぐに使える。"
+],
+"：共 75 艘，来自美、苏、英、法、德、意、日、中、瑞典、加拿大和澳大利亚，包括阿利·伯克、提康德罗加、基洛夫、肯达级、谢菲尔德、让·巴尔（1955）、福莱斯特、尼米兹、基洛级、鹦鹉螺等。数值明显高于二战舰船，多数自带反舰导弹或防空导弹（不能再另装导弹），核潜艇可以一直潜航，冷战航母使用更快、更耐打的喷气式飞机。正式模式中需要用黄金解锁；目前无法充值黄金，沙盒和联机对战可以免费使用。": [
+": 75 ships from the US, USSR, UK, France, West Germany, Italy, Japan, China, Sweden, Canada and Australia, including Arleigh Burke, Ticonderoga, Kirov, Kynda, Sheffield, Jean Bart (1955), Forrestal, Nimitz, Kilo and Nautilus. Their stats are well above WWII ships; most carry built-in anti-ship or anti-air missiles (no extra missiles can be fitted), nuclear submarines can stay submerged indefinitely, and Cold War carriers fly faster, tougher jets. In standard modes they are unlocked with gold; gold cannot be purchased at the moment, and sandbox and online battles can use them for free.",
+"：米・ソ・英・仏・西独・伊・日・中・スウェーデン・カナダ・オーストラリアの全75隻。アーレイ・バーク、タイコンデロガ、キーロフ、キンダ級、シェフィールド、ジャン・バール（1955）、フォレスタル、ニミッツ、キロ級、ノーチラスなど。性能は第二次大戦の艦艇を大きく上回り、多くは対艦・対空ミサイルを標準搭載（追加のミサイルは装備不可）。原潜は潜航し続けられ、冷戦期の空母はより速く頑丈なジェット機を運用する。通常モードでは金貨で解放。現在金貨は購入できず、サンドボックスとオンライン対戦では無料で使える。"
+],
+"：38 艘冷战后期和现代战舰，来自 13 个国家（例如朱姆沃尔特、杰拉尔德·R·福特、福建、辽宁、昆明、摩耶、苍龙级、勇敢（45 型）、夏尔·戴高乐、纳希莫夫海军上将、世宗大王、维克兰特），每次作战只能带一艘。晋升到对应军衔后解锁，沙盒和联机对战可以直接使用。": [
+": 38 late Cold War and modern warships from 13 nations (for example Zumwalt, Gerald R. Ford, Fujian, Liaoning, Kunming, Maya, Sōryū class, Daring, Charles de Gaulle, Admiral Nakhimov, Sejong the Great and Vikrant). Only one per battle. They unlock as you reach the matching rank and are available right away in sandbox and online battles.",
+"：冷戦後期と現代の艦38隻、13か国（ズムウォルト、ジェラルド・R・フォード、福建、遼寧、昆明、まや、そうりゅう型、デアリング、シャルル・ド・ゴール、アドミラル・ナヒーモフ、世宗大王、ヴィクラントなど）。1回の出撃に1隻まで。対応する階級に昇進すると解放され、サンドボックスとオンライン対戦ではすぐに使える。"
+],
+"：共 78 艘，来自美、苏、英、法、德、意、日、中、瑞典、加拿大和澳大利亚，包括阿利·伯克、提康德罗加、基洛夫、肯达级、谢菲尔德、让·巴尔（1955）、福莱斯特、尼米兹、基洛级、鹦鹉螺等。数值明显高于二战舰船，多数自带反舰导弹或防空导弹（不能再另装导弹），核潜艇可以一直潜航，冷战航母使用更快、更耐打的喷气式飞机。正式模式中需要用黄金解锁；目前无法充值黄金，沙盒和联机对战可以免费使用。": [
+": 78 ships from the US, USSR, UK, France, West Germany, Italy, Japan, China, Sweden, Canada and Australia, including Arleigh Burke, Ticonderoga, Kirov, Kynda, Sheffield, Jean Bart (1955), Forrestal, Nimitz, Kilo and Nautilus. Their stats are well above WWII ships; most carry built-in anti-ship or anti-air missiles (no extra missiles can be fitted), nuclear submarines can stay submerged indefinitely, and Cold War carriers fly faster, tougher jets. In standard modes they are unlocked with gold; gold cannot be purchased at the moment, and sandbox and online battles can use them for free.",
+"：米・ソ・英・仏・西独・伊・日・中・スウェーデン・カナダ・オーストラリアの全78隻。アーレイ・バーク、タイコンデロガ、キーロフ、キンダ級、シェフィールド、ジャン・バール（1955）、フォレスタル、ニミッツ、キロ級、ノーチラスなど。性能は第二次大戦の艦艇を大きく上回り、多くは対艦・対空ミサイルを標準搭載（追加のミサイルは装備不可）。原潜は潜航し続けられ、冷戦期の空母はより速く頑丈なジェット機を運用する。通常モードでは金貨で解放。現在金貨は購入できず、サンドボックスとオンライン対戦では無料で使える。"
 ]
 }
