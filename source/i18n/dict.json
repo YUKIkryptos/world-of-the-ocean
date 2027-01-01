@@ -8258,5 +8258,53 @@
 "游戏打开时每分钟向服务器报到一次，只用来计算有多少人在玩。发送的是每天更换的随机编号，以及你在主界面、战斗还是联机，不包含姓名和存档。": [
 "While the game is open it checks in with the server once a minute, only to count how many people are playing. It sends a random number that changes every day and whether you are in the menu, a battle or an online battle; no name and no save data.",
 "ゲームを開いている間、1分に1回サーバーへ知らせる。遊んでいる人数を数えるためだけに使う。送るのは毎日変わるランダムな番号と、メイン画面・戦闘・オンライン対戦のどれかで、名前やセーブデータは含まない。"
+],
+"更新公告": [
+"Patch notes",
+"更新情報"
+],
+"新增": [
+"New",
+"追加"
+],
+"修复": [
+"Fixed",
+"修正"
+],
+"主菜单新增「更新公告」，每次更新的内容都会写在这里。": [
+"“Patch notes” in the main menu: what changed in each update is listed here.",
+"メインメニューに「更新情報」を追加しました。今後のアップデート内容はここに掲載します。"
+],
+"手机上战斗结算页太长时，底部的按钮会跑到屏幕外，点不到。": [
+"On phones, a long battle result pushed the bottom buttons off the screen, out of reach.",
+"スマートフォンで戦闘結果の画面が長くなると、下のボタンが画面の外に出て押せないことがありました。"
+],
+"手机横屏时，「关于黄金」窗口的按钮点不到。": [
+"With the phone held sideways, the button in the “About gold” window could not be reached.",
+"スマートフォンを横向きにすると、「金貨について」の画面のボタンが押せませんでした。"
+],
+"手机横屏战斗时，「标记」按钮被底部的舰队栏挡住。": [
+"With the phone held sideways, the fleet bar covered the “Mark” button in battle.",
+"スマートフォンを横向きにすると、戦闘中に「マーカー」ボタンが下の艦隊バーに隠れていました。"
+],
+"小屏手机上，新手教程的提示框会挡住武器栏。": [
+"On small phones, the tutorial box covered the weapon row.",
+"画面の小さいスマートフォンで、チュートリアルの説明が武器欄に重なっていました。"
+],
+"结算、战报、设置等窗口不再超出屏幕：中间内容可以上下滑动，按钮固定显示。": [
+"Result, report, settings and other windows always fit the screen: the content scrolls and the buttons stay in view.",
+"戦闘結果、戦闘報告、設定などの画面が必ず画面内に収まるようになりました。内容はスクロールでき、ボタンは常に表示されます。"
+],
+"结算页的「下一关」改为主按钮，「重新挑战」和「回到编队」并排放在它下面。": [
+"“Next mission” is now the main button on the result screen, with “Try again” and “Back to fleet screen” side by side below it.",
+"戦闘結果では「次の任務」を一番目立つボタンにし、「再挑戦」と「編成画面へ戻る」をその下に並べました。"
+],
+"可以和 1.4.0、1.4.1 版本一起联机，存档可以继续使用。": [
+"Works online with versions 1.4.0 and 1.4.1. Your progress carries over.",
+"1.4.0、1.4.1 とオンラインで一緒に遊べます。セーブデータはそのまま使えます。"
+],
+"改动": [
+"Changed",
+"変更"
 ]
 }

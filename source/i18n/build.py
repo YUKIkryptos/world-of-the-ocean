@@ -1,6 +1,8 @@
 import json,re,subprocess,sys
 src,dst=sys.argv[1],sys.argv[2]
 subprocess.run([sys.executable,'i18n/transform.py',src,dst,'i18n/jskeys_b.json'],check=True)
+v=re.search(r"VERSION='([\d.]+)'",open(src,encoding='utf-8').read());n=re.search(r"const NOTES=\[\s*\{v:'([\d.]+)'",open(src,encoding='utf-8').read())
+if not v or not n or v[1]!=n[1]:print('PATCH NOTES missing for version',v and v[1]);sys.exit(1)
 from html.parser import HTMLParser
 s=open(dst,encoding='utf-8').read();body=s[:s.index('<script>')]
 CJK=re.compile(r'[\u3400-\u9fff]');hk=[]

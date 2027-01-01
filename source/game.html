@@ -143,6 +143,8 @@ body.battle .hud{display:block}
 .tiles button::after{content:'';position:absolute;right:13px;top:50%;width:7px;height:7px;border:solid var(--soft);border-width:0 2px 2px 0;transform:translateY(-70%) rotate(45deg)}.tiles button:disabled{opacity:.75}.tiles button:disabled::after{display:none}
 .tiles small{font-size:12px;color:var(--soft)}.tiles b{font-size:15px;overflow-wrap:anywhere}
 .links{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}.links button{flex:1 1 auto;min-height:44px;border-radius:12px;border:2px solid rgba(255,255,255,.2);background:none;color:#fff;font-weight:700;font-size:14px;padding:0 12px}
+.links button{position:relative}.links .dot::after{content:'';position:absolute;right:7px;top:7px;width:8px;height:8px;border-radius:50%;background:#ff7a5c}@media(max-width:350px){.links{gap:6px}.links button{padding:0 7px;font-size:13px}}
+.nw{display:grid;gap:4px;padding:0 14px 14px}.nw h3{margin:8px 0 0;font-size:14px;color:#ffd27a}.nw ul{margin:0;padding:0 0 0 18px;display:grid;gap:5px;font-size:14px;line-height:1.5;color:#e3edf4}.nw p{margin:8px 0 0}.hg summary small{margin-left:auto;margin-right:10px;font-weight:400;font-size:13px;color:var(--soft);font-variant-numeric:tabular-nums}
 .foot{margin:8px 0 0;display:flex;gap:10px;font-size:12px;line-height:1.45;color:var(--soft)}.foot .ver{flex:none}
 .cside{--n:4}.cside button{font-size:14px;min-height:46px}@media(max-width:560px){.cside small{display:none}}@media(max-width:350px){.cside button{font-size:12.5px;padding:2px}}
 .more summary{min-height:40px;display:flex;align-items:center;gap:7px;font-weight:700;font-size:14px;color:#ffd27a;cursor:pointer}.more summary::before{content:'▸'}.more[open] summary::before{content:'▾'}.more>.kv{margin:0 0 4px}
@@ -162,7 +164,7 @@ body.battle .hud{display:block}
 .cav{flex:none;width:44px;height:44px;border-radius:50%;display:grid;place-items:center;font-size:20px;font-weight:800;color:#fff;background:var(--c);border:2px solid rgba(255,255,255,.35)}
 .qa{width:46px;height:46px;margin-right:6px;border-radius:12px;border:2px solid rgba(255,255,255,.3);background:none;color:#fff;font-size:22px;font-weight:700;line-height:1;padding:0}
 .sr>.ac,.sr>.capc{grid-column:1/-1;border:0;background:none;border-radius:0;padding:2px 10px 12px}.sr>.capc{grid-template-columns:minmax(0,1fr)}.sr>.capc>.cav,.sr>.capc>div>b:first-child{display:none}
-#optp,#helpp{z-index:8;padding:12px}.box.optb{max-width:600px;text-align:left;border-radius:18px}.optb>.opth{flex:none;padding:12px 14px 8px}.optb>.bxs{padding:2px 14px 18px;gap:10px}.box.optb h2{font-family:inherit;font-weight:700;font-size:20px;line-height:1.2}.opth{display:flex;justify-content:space-between;align-items:center;gap:10px}
+#optp,#helpp,#newsp{z-index:8;padding:12px}.box.optb{max-width:600px;text-align:left;border-radius:18px}.optb>.opth{flex:none;padding:12px 14px 8px}.optb>.bxs{padding:2px 14px 18px;gap:10px}.box.optb h2{font-family:inherit;font-weight:700;font-size:20px;line-height:1.2}.opth{display:flex;justify-content:space-between;align-items:center;gap:10px}
 .optb p{font-size:14px;line-height:1.55}.optb p.hint2,.optb .note{font-size:13px;margin-top:8px}.optb .hint2{color:var(--soft)}
 .hg{background:rgba(255,255,255,.06);border-radius:12px}.hg summary{min-height:48px;padding:0 14px;display:flex;align-items:center;justify-content:space-between;font-weight:700;cursor:pointer;list-style:none}.hg summary::-webkit-details-marker{display:none}.hg summary::after{content:'▸';color:#ffd27a}.hg[open] summary::after{content:'▾'}.hg .keys{margin:0;padding:0 14px 14px}
 .optb .credit{margin:4px 0 0}
@@ -360,7 +362,7 @@ i.cw{font-style:normal;color:#ffd27a;font-weight:700}
     <button class="fcard" id="fleetBtn"><span class="fch"><b>我的舰队</b><small id="fcN"></small><i>编辑</i></span><span class="fcl" id="fcL"></span><span class="budget"><b id="fcB"></b></span><span class="fct"><span id="fcT"></span><span id="fcE" class="bad"></span></span></button>
     <div class="tiles" id="tiles" role="group" aria-label="战斗设置"></div>
     <p class="hint2" id="tileNote" hidden></p>
-    <div class="links"><button id="tutBtn">新手教程</button><button id="helpBtn">游戏说明</button><button class="kbtn" id="keyBtn">自定义快捷键</button></div>
+    <div class="links"><button id="tutBtn">新手教程</button><button id="helpBtn">游戏说明</button><button id="newsBtn">更新公告</button><button class="kbtn" id="keyBtn">自定义快捷键</button></div>
     <p class="foot"><span class="ver" data-noi></span><span id="sync">正在读取存档…</span></p>
     <div class="go"><button id="start" class="cta">出击</button></div>
   </div>
@@ -401,6 +403,12 @@ i.cw{font-style:normal;color:#ffd27a;font-weight:700}
       <div data-op="mf"><div class="seg3" id="mfs" role="group" aria-label="水雷区"></div><p class="hint2">预设的水雷对双方都有危险，靠近后才能发现。水听、飞机能提早发现，驱逐舰可以扫雷。</p></div>
     </div>
    </div>
+  </div>
+</section>
+<section id="newsp" class="dim" hidden role="dialog" aria-labelledby="newsH">
+  <div class="box sp optb">
+   <div class="opth"><h2 id="newsH">更新公告</h2><button id="newsX" class="bk" aria-label="关闭"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" d="M6 6l12 12M18 6L6 18"/></svg></button></div>
+   <div class="bxs" id="newsL"></div>
   </div>
 </section>
 <section id="helpp" class="dim" hidden role="dialog" aria-labelledby="helpH">
@@ -4144,7 +4152,17 @@ function drawMarks(c){const now=performance.now();for(const m of MKS){const a=(n
 // arrows at the edge of the screen for new marks that are out of sight
 function edgeMarks(c){const now=performance.now(),x0=30,x1=W-30,y0=74,y1=H-190;for(const m of MKS){if(now-m.t0>15000)continue;const sx=(m.x-cam.x)*scale+W/2,sy=(m.y-cam.y)*scale+H/2;if(sx>x0-10&&sx<x1+10&&sy>y0-10&&sy<y1+10)continue;const cx=W/2,cy=(y0+y1)/2,dx=sx-cx,dy=sy-cy,k=Math.min(dx?((dx>0?x1:x0)-cx)/dx:9,dy?((dy>0?y1:y0)-cy)/dy:9),x=cx+dx*k,y=cy+dy*k,a=Math.atan2(dy,dx);
   c.save();c.translate(x,y);c.fillStyle='rgba(5,22,36,.9)';c.strokeStyle=SLC[m.slot]||'#fff';c.lineWidth=2.4;c.beginPath();c.arc(0,0,15,0,TAU);c.fill();c.stroke();c.save();c.rotate(a);c.fillStyle=SLC[m.slot]||'#fff';c.beginPath();c.moveTo(25,0);c.lineTo(17,-6);c.lineTo(17,6);c.fill();c.restore();c.translate(-9.500,-9.500);c.scale(19/24,19/24);c.strokeStyle=SIGM[m.ty][1];c.lineWidth=2.6;c.lineJoin=c.lineCap='round';c.stroke(SIGQ[m.ty]);c.restore()}}
-const PANELS=['optp','helpp','fleetp'];
+// ---------- patch notes: one entry for every version, newest first (the build stops when the current version has none) ----------
+const NOTES=[
+ {v:'1.4.2',d:'2027-01-01',s:[
+  ['新增',['主菜单新增「更新公告」，每次更新的内容都会写在这里。']],
+  ['修复',['手机上战斗结算页太长时，底部的按钮会跑到屏幕外，点不到。','手机横屏时，「关于黄金」窗口的按钮点不到。','手机横屏战斗时，「标记」按钮被底部的舰队栏挡住。','小屏手机上，新手教程的提示框会挡住武器栏。']],
+  ['改动',['结算、战报、设置等窗口不再超出屏幕：中间内容可以上下滑动，按钮固定显示。','结算页的「下一关」改为主按钮，「重新挑战」和「回到编队」并排放在它下面。']]],
+  n:'可以和 1.4.0、1.4.1 版本一起联机，存档可以继续使用。'},
+];
+const newsDot=()=>$('newsBtn').classList.toggle('dot',store.get('news','')!==NOTES[0].v);newsDot();
+function openNews(){lastFocus=$('newsBtn');$('newsL').innerHTML=NOTES.map((x,i)=>`<details class="hg"${i?'':' open'}><summary>v${x.v}<small>${x.d}</small></summary><div class="nw">${x.s.map(([h,l])=>`<h3>${h}</h3><ul>${l.map(t=>`<li>${t}</li>`).join('')}</ul>`).join('')}${x.n?`<p class="hint2">${x.n}</p>`:''}</div></details>`).join('');$('newsp').hidden=false;$('newsL').scrollTop=0;store.set('news',NOTES[0].v);newsDot();$('newsX').focus({preventScroll:true})}
+const PANELS=['optp','helpp','newsp','fleetp'];
 function closePanel(id){$(id).hidden=true;if(lastFocus&&lastFocus.isConnected)lastFocus.focus({preventScroll:true});else if(id==='optp')$('tiles').querySelector('button')?.focus({preventScroll:true})}
 const closePanels=()=>{for(const id of PANELS)$(id).hidden=true};
 const optDone=()=>{if(!$('optp').hidden)closePanel('optp')};
@@ -4304,8 +4322,8 @@ $('tkSeg').addEventListener('click',e=>{const b=e.target.closest('[data-tv]');if
 $('tkRnd').addEventListener('click',e=>{const b=e.target.closest('[data-tk]');if(b){BRD.i=+b.dataset.tk;store.set('task',BRD);fleetUI();$('tkRnd').querySelector('[aria-pressed=true]')?.focus({preventScroll:true})}});
 $('fleetBtn').addEventListener('click',()=>openFleet());$('fleetX').addEventListener('click',()=>closePanel('fleetp'));$('fleetOk').addEventListener('click',()=>closePanel('fleetp'));
 $('ftabs').addEventListener('click',e=>{const b=e.target.closest('[data-ft]');if(b)fleetView(b.dataset.ft)});
-$('helpBtn').addEventListener('click',()=>{lastFocus=$('helpBtn');$('helpp').hidden=false;$('helpX').focus({preventScroll:true})});$('helpX').addEventListener('click',()=>closePanel('helpp'));$('optX').addEventListener('click',()=>closePanel('optp'));
-for(const id of['optp','helpp'])$(id).addEventListener('click',e=>{if(e.target===e.currentTarget)closePanel(id)});
+$('helpBtn').addEventListener('click',()=>{lastFocus=$('helpBtn');$('helpp').hidden=false;$('helpX').focus({preventScroll:true})});$('helpX').addEventListener('click',()=>closePanel('helpp'));$('optX').addEventListener('click',()=>closePanel('optp'));$('newsBtn').addEventListener('click',openNews);$('newsX').addEventListener('click',()=>closePanel('newsp'));
+for(const id of['optp','helpp','newsp'])$(id).addEventListener('click',e=>{if(e.target===e.currentTarget)closePanel(id)});
 addEventListener('keydown',e=>{if(e.key!=='Escape'||G.phase!=='hangar'||KEYWAIT)return;const id=PANELS.find(id=>!$(id).hidden);if(id&&['settings','rankp','goldp'].every(q=>$(q).hidden)){e.preventDefault();closePanel(id)}});
 $('tutNote').addEventListener('click',()=>$('tutBtn').click());
 $('adds').addEventListener('click',e=>{const b=e.target.closest('button');if(!b||b.disabled)return;const d=b.dataset;if(d.ftx!=null){ftClear();return}if(d.ex){shopTap(d.ex);return}
