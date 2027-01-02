@@ -38,7 +38,7 @@ function shipMat(u,o={}){const m=new THREE.MeshStandardMaterial({vertexColors:tr
 varying vec3 vO;varying vec3 vNo;varying vec2 vUv3;flat varying float vK;varying vec4 vI;uniform sampler2D uN;uniform float uNight;float gR=0.;float gE=0.;
 float ln(float x,float w){float f=fwidth(x);float d=abs(fract(x-.5)-.5);return (1.-smoothstep(w,w+f*1.2,d))*clamp(1.-f*3.,0.,1.);}
 float bar(float x,float w){float f=fwidth(x);float d=abs(fract(x-.5)-.5);return clamp((w-d)/max(f,1e-4)+.5,0.,1.);}`)
-  .replace('#include <color_fragment>',`float AO=pow(clamp(vColor.a,0.,1.),.5);diffuseColor.rgb=vColor.rgb;float lum=dot(vColor.rgb,vec3(.3,.6,.1));vec3 an=abs(normalize(vNo));vec2 w=vUv3;float K=floor(vK+.5);
+  .replace('#include <color_fragment>',`float AO=.10+.90*pow(clamp(vColor.a,0.,1.),.88);diffuseColor.rgb=vColor.rgb;float lum=dot(vColor.rgb,vec3(.3,.6,.1));vec3 an=abs(normalize(vNo));vec2 w=vUv3;float K=floor(vK+.5);
  if(K>3.5&&K<4.5){float a=max(max(bar(w.x/1.7,.022),step(.93,w.y)),max(1.-smoothstep(.03,.05,abs(w.y-.62)),1.-smoothstep(.03,.05,abs(w.y-.32))));float f=fwidth(w.x);float cov=mix(a,.17,smoothstep(.15,.6,f));if(f>1.6)discard;diffuseColor.a=cov;if(cov<.06)discard;}
  else if(K>4.5&&K<5.5){float fy=fract(w.y),e=fwidth(w.y)+fwidth(w.x);float a=max(max(step(w.x,.13),step(.87,w.x)),max(1.-smoothstep(.07,.10+e,abs(fy-w.x)),1.-smoothstep(.07,.10+e,abs(1.-fy-w.x))));a=max(a,step(fy,.1));diffuseColor.a=mix(a,.5,smoothstep(.2,.9,e));if(diffuseColor.a<.1)discard;}
  else if(K>11.5&&K<12.5){float e=fwidth(w.x)+fwidth(w.y);float a=max(bar(w.x/.42,.13),bar(w.y/.42,.13));diffuseColor.a=mix(a,.5,smoothstep(.15,.5,e));if(diffuseColor.a<.1)discard;}
@@ -53,7 +53,8 @@ float bar(float x,float w){float f=fwidth(x);float d=abs(fract(x-.5)-.5);return 
    float port=(1.-smoothstep(.17,.17+f*1.5,length(q)))*step(.36,h)*near;float door=step(.9,h)*(1.-smoothstep(.34,.34+f,abs(q.x)))*(1.-smoothstep(.85,.85+f,abs(fy-.98)))*near;port*=step(h,.9);diffuseColor.rgb=mix(diffuseColor.rgb,vec3(.012,.018,.024),port*.92);diffuseColor.rgb*=1.-.3*door*smoothstep(.20,.34,abs(q.x))-.22*door;diffuseColor.rgb*=1.-.2*(1.-smoothstep(.05,.05+f,abs(fy-2.6)))*near;gE=max(gE,port*step(.6,h));gR-=port*.4;}
   if(K>6.5&&K<7.5){float f=fwidth(w.x);float mu=max(bar(w.x/.95,.09),max(step(w.y,.1),step(.9,w.y)));diffuseColor.rgb=mix(vec3(.012,.02,.028),vec3(.16,.18,.19),mu*clamp(1.2-f,.25,1.));gR=-.42*(1.-mu);gE=max(gE,(1.-mu)*.8);}
   if(K>7.5&&K<8.5){vec2 q=abs(fract(w)-.5);float e=fwidth(w.x)+fwidth(w.y);float l=smoothstep(.43-e,.46,max(q.x,q.y));diffuseColor.rgb*=mix(1.15-.75*l,.8,clamp(e*1.2,0.,1.));}
-  if(K>8.5&&K<9.5||K>12.5){float a=step(.35,vO.y),row=floor(vO.y/2.05);diffuseColor.rgb*=1.-a*(.16*ln(vO.y/2.05,.010)+.14*ln(vO.x/8.6+row*.37,.0024));float ph=fract(sin(row*17.1+floor(vO.x/8.6+row*.37)*53.7)*9871.3);diffuseColor.rgb*=1.+a*(ph-.5)*.10;
+  if(K>13.5){float a=clamp(1.-lum*9.,0.,1.);diffuseColor.rgb*=1.-(.16+.24*a)*ln(vO.x/2.4,.012)-(.12+.22*a)*ln(atan(vO.y+4.,abs(vO.z))*5.,.02);diffuseColor.rgb*=.9+.2*big;gR+=.12;}
+  else if(K>8.5&&K<9.5||K>12.5){float a=step(.35,vO.y),row=floor(vO.y/2.05);diffuseColor.rgb*=1.-a*(.16*ln(vO.y/2.05,.010)+.14*ln(vO.x/8.6+row*.37,.0024));float ph=fract(sin(row*17.1+floor(vO.x/8.6+row*.37)*53.7)*9871.3);diffuseColor.rgb*=1.+a*(ph-.5)*.10;
    if(K>12.5){float f=fwidth(w.x);for(int i=0;i<2;i++){float d0=w.y-(1.5+float(i)*2.6);vec2 q=vec2(fract(w.x/2.3+float(i)*.5)*2.3-1.15,d0);float p=(1.-smoothstep(.19,.19+f*1.5,length(q)))*a*clamp(1.3-f*5.,0.,1.)*step(1.2,vO.y);diffuseColor.rgb=mix(diffuseColor.rgb,vec3(.012,.016,.02),p*.9);}}
    float salt=smoothstep(2.6,.2,vO.y+(big-.5)*2.4)*a;diffuseColor.rgb=mix(diffuseColor.rgb,vec3(.20,.215,.215),salt*.42*smoothstep(.35,.65,st));}
   if(plainK)gR=-.5;}

@@ -9002,5 +9002,49 @@
 "：在船坞里点战舰的图片，可以全屏查看 3D 模型并旋转、缩放。画面的清晰度在设置里的「画面」调整，觉得卡顿就选低一档，或换回旧版平面画面。": [
 ": tap a ship's picture in the dock to see its 3D model full screen, turn it and zoom in. Set the picture quality under Graphics in Settings; if it stutters, pick a lower step or go back to classic 2D.",
 "：ドックで艦の画像をタップすると、3Dモデルを全画面で回転・拡大して見られます。画質は設定の「画面表示」で変えられます。動きが重いときは一段下げるか、従来の2D表示に戻してください。"
+],
+"全部 273 艘战舰的模型重做细节，精细度与之前单独制作的大和样品一致：舷窗、舱门、爬梯、栏杆、索具、缆桩、锚链、救生筏、高炮平台等都做成了立体的。大和直接换成样品的模型。": [
+"All 273 ships have been remodelled in far finer detail, to the same standard as the separate Yamato sample: portholes, doors, ladders, railings, rigging, bollards, anchor chains, life rafts and AA platforms are now modelled in 3D. Yamato herself now uses the sample model.",
+"273隻すべてのモデルを細部まで作り直し、以前個別に制作した大和のサンプルと同じ精細さにしました。舷窓、扉、はしご、手すり、索具、ボラード、錨鎖、救命いかだ、対空砲座などもすべて立体です。大和はサンプルのモデルそのものに替わりました。"
+],
+"船坞的 3D 查看使用最精细的一档，多数战列舰约 10 万到 15 万个面。打开时先显示简化模型，随后换成精细模型。": [
+"The 3D viewer in the Dockyard uses the finest models: most battleships have about 100,000 to 150,000 polygons. A simpler model appears first and is then replaced by the detailed one.",
+"ドックの3D表示では最も精細なモデルを使います。多くの戦艦は約10万～15万ポリゴンです。開いた直後は簡易モデルを表示し、そのあと精細なモデルに切り替わります。"
+],
+"战斗画面放大后，战舰也比以前细致。": [
+"Ships are also more detailed when you zoom in during battle.",
+"戦闘中に拡大したときの艦も、以前より細かくなりました。"
+],
+"船坞里的战舰带着舰首波和尾迹航行，潜艇浮在水面上，可以看到艇身。": [
+"In the Dockyard viewer, ships now sail with a bow wave and wake, and submarines ride on the surface so you can see the hull.",
+"ドックの3D表示で、艦が艦首波と航跡を引いて進むようになりました。潜水艦は浮上した状態で、艇体が見えます。"
+],
+"炮口焰改为橙黄色的火焰和炮烟，不再是一团白光盖住炮塔。": [
+"Muzzle flashes are now orange flames with gun smoke instead of a white glare that hid the turrets.",
+"発砲炎を、砲塔を覆い隠す白い光から、オレンジ色の炎と砲煙に変更しました。"
+],
+"潜艇的艇身里外画反，看起来像空壳。": [
+"Submarine hulls were drawn inside out and looked like empty shells.",
+"潜水艦の艇体が裏返しに描かれ、中が空の殻のように見えていました。"
+],
+"阿库拉级的指挥塔画在了艇尾；洛杉矶级、汉级、红宝石级等十多艘潜艇的指挥塔太小或位置不对。": [
+"The Akula's sail was drawn at the stern, and more than ten other submarines, such as the Los Angeles, Han and Rubis classes, had a sail that was too small or in the wrong place.",
+"アクラ級のセイルが艦尾に描かれていました。また、ロサンゼルス級、漢級、リュビ級など10隻以上の潜水艦で、セイルが小さすぎたり位置がずれたりしていました。"
+],
+"部分战舰开火时，火光没有出现在炮口。": [
+"On some ships the flash did not appear at the gun muzzles when firing.",
+"一部の艦で、発砲時の炎が砲口の位置に出ていませんでした。"
+],
+"胡德的桅顶观测所悬在空中；朱姆沃尔特等隐身战舰的上层建筑超出了下面一层。": [
+"Hood's spotting top floated in mid-air, and the upper superstructure of stealth ships such as Zumwalt stuck out over the level below.",
+"フッドの檣楼トップが宙に浮いていました。また、ズムウォルトなどのステルス艦で、上部構造物が下の階からはみ出していました。"
+],
+"可以和 1.4.3 到 1.5.0 的版本一起联机，存档可以继续使用。如果觉得卡顿，请在「设置 · 画面」里选低一档。": [
+"You can play online with versions 1.4.3 to 1.5.0, and your save still works. If the game feels slow, choose a lower level under Settings · Graphics.",
+"1.4.3～1.5.0とのオンライン対戦ができ、セーブデータもそのまま使えます。動作が重いときは「設定 · 画面表示」で一段低い設定を選んでください。"
+],
+"炮塔会提前转向射程附近的敌舰，没有目标时转回原位。联机时，加入房间的玩家也能看到炮塔转动。": [
+"Turrets now turn towards enemy ships near gun range before firing, and return to rest when there is no target. In online battles, players who joined the room can see the turrets turn too.",
+"砲塔が、射程に近い敵艦の方をあらかじめ向くようになり、目標がなくなると元の位置に戻ります。オンライン対戦では、部屋に参加した側にも砲塔の動きが見えるようになりました。"
 ]
 }

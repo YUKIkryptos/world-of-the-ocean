@@ -1,7 +1,7 @@
 // ---------- the battle in three dimensions: seen from above, tilted a little to the south, never turned ----------
 // world: x to the east, y up, z to the south (the y of the game), one unit = one unit of the game
 const TILT=22*Math.PI/180,CT=Math.cos(TILT),ST=Math.sin(TILT),TT=ST/CT,HMT=46;// HMT: height of a mountain with elevation 1
-const QL={high:{pr:1,sh:2048,tree:1,a2:2,a1:1},mid:{pr:.85,sh:1024,tree:.75,a2:1e9,a1:1.25},low:{pr:.66,sh:0,tree:.45,a2:1e9,a1:2.2}};
+const QL={high:{pr:1,sh:2048,tree:1,a2:.95,a1:1},mid:{pr:.85,sh:1024,tree:.75,a2:1.3,a1:1.25},low:{pr:.66,sh:0,tree:.45,a2:1e9,a1:2.2}};
 const B3=GL3={on:false,ready:false,q:'mid',err:'',cost:0,mapDirty:true};
 let rd,sc,cam3,sunL,UU,matS,matG,depS,NT3,envS,envRT=null,pmg,cvG,pk=1,lastPR=0;
 const V3_=(x,y,z)=>new THREE.Vector3(x,y,z),col3=h=>{const c=Array.isArray(h)?h.map(v=>v/255):hexc(h).map(v=>v/255);return new THREE.Color(...c.map(v=>Math.pow(v,2.2)))};
@@ -110,7 +110,9 @@ function scaleOf(S,key){const[L,B]=DIM[key]||[S.L*2.2,S.Wd*1.1],k=S.L/L,z=cl3(S.
 const shipE=key=>{let e=SM3.get(key);if(!e){e={key,S:SHIPS[key],g:[null,null,null],m:[null,null,null,null],n:[0,0,0,0],sp:null,use:0,k:scaleOf(SHIPS[key],key)};SM3.set(key,e)}return e};
 let budget=0;
 function shipG(e,Q){if(e.g[Q])return Q;const t=performance.now();if(budget<=0&&(Q>0||e.g[0]||e.g[1]))return e.g[1]&&Q>1?1:e.g[0]?0:e.g[1]?1:e.g[2]?2:shipG2(e,0);shipG2(e,Q);budget-=performance.now()-t;return Q}
-function shipG2(e,Q){const g=buildShip(e.key,Q);if(g.spots){e.sp=g.spots;e.fd=g.fd}if(g.pad)e.pad=g.pad;e.g[Q]=geoOf(g);e.tri=e.tri||[];e.tri[Q]=g.ni/3|0;return Q}
+// main turrets of a model: place, and how far the muzzles reach (metres)
+function muzz(g){const R=g.piv.map((p,i)=>p[2]===1||p[2]===2?[p[0],p[1],0,i+1]:null),B={};for(const r of R)if(r)B[r[3]]=r;for(let i=0;i<g.nv;i++){const r=B[g.K[i*2+1]];if(r){const d=Math.hypot(g.P[i*3]-r[0],g.P[i*3+1]-r[1]);if(d>r[2])r[2]=d}}return R.filter(r=>r&&r[2]>1)}
+function shipG2(e,Q){const g=buildShip(e.key,Q);if(g.spots){e.sp=g.spots;e.fd=g.fd}if(g.pad)e.pad=g.pad;if(!e.mz||Q&&!e.mq){e.mq=Q;const T=(e.S.tur||[]).map(t=>t[0]).sort((a,b)=>b-a),R=muzz(g).sort((a,b)=>b[2]-a[2]);e.mz=(R.length>=T.length?R.slice(0,T.length):R).sort((a,b)=>b[0]-a[0]);e.mt=T}if(Q>2||!e.wlf)e.wlf=g.wlf;e.g[Q]=geoOf(g);e.tri=e.tri||[];e.tri[Q]=g.ni/3|0;return Q}
 function instM(e,Q,gh){const i=gh?3:Q;let m=e.m[i];if(m&&(gh?m.userData.Q===Q:true)&&m.userData.cap>e.n[i])return m;const cap=m?Math.max(CAPI,m.userData.cap*(m.userData.cap>e.n[i]?1:2)):CAPI,g=e.g[Q].clone();const A=new THREE.InstancedBufferAttribute(new Float32Array(cap*4),4);A.setUsage(THREE.DynamicDrawUsage);g.setAttribute('iA',A);const n=new THREE.InstancedMesh(g,gh?matG:matS,cap);n.instanceMatrix.setUsage(THREE.DynamicDrawUsage);n.frustumCulled=false;n.castShadow=!gh;n.receiveShadow=!gh;n.customDepthMaterial=depS;n.userData={cap,Q,A};if(gh)n.renderOrder=1;if(m){n.instanceMatrix.array.set(m.instanceMatrix.array.subarray(0,Math.min(m.instanceMatrix.array.length,cap*16)));A.array.set(m.userData.A.array.subarray(0,Math.min(m.userData.A.array.length,cap*4)));sc.remove(m);m.dispose()}sc.add(n);e.m[i]=n;return n}
 const wrapA=a=>{a%=TAU3;return a>Math.PI?a-TAU3:a<-Math.PI?a+TAU3:a};
 // puts one ship into the picture; returns its state for effects

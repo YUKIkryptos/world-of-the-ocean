@@ -40,7 +40,7 @@ function mkTrail(){const nv=TRS*TRN*2;trP=new Float32Array(nv*3);trU=new Float32
  const m=new THREE.Mesh(g,new THREE.ShaderMaterial({...opt,vertexShader:`attribute vec4 iP,iQ;varying vec2 l;varying vec2 w;varying vec4 q;varying float sp;void main(){l=vec2(position.x*iQ.x*1.34,position.z*(iQ.y*2.+iQ.x*.34));q=iQ;sp=iP.w;float c=cos(iP.z),s=sin(iP.z);w=iP.xy+vec2(l.x*c-l.y*s,l.x*s+l.y*c);gl_Position=projectionMatrix*viewMatrix*vec4(w.x,.12,w.y,1.);}`,
   fragmentShader:FS+`varying vec2 l;varying vec2 w;varying vec4 q;varying float sp;void main(){float L=q.x,B=q.y,d=(L*.495-l.x)/L,y=abs(l.y);vec2 nq=vec2(l.x+uT*sp*7.,l.y);float n1=texture2D(uN,nq*vec2(.05,.12)+q.z).g,n2=texture2D(uN,nq*vec2(.16,.3)+.3).b,n=n1*.6+n2*.4,f=0.;
  float t=clamp(d/q.w,0.,1.);float hw=B*(1.-pow(1.-t,1.7))*(1.-.35*smoothstep(.82,1.,d));
- if(d>-.02&&d<1.0){float e=y-hw,bw=B*(.10+.42*d*d+.34*smoothstep(0.,.08,d)*smoothstep(.32,.08,d));f=smoothstep(bw,0.,e+(n-.5)*bw*1.7)*(.34+.45*d)*step(-B*.3,e);}
+ if(d>-.02&&d<1.0){float e=y-hw,bw=B*(.10+.42*d*d+.34*smoothstep(0.,.08,d)*smoothstep(.32,.08,d));f=smoothstep(bw,0.,e+(n-.5)*bw*1.7)*(.34+.45*d)*step(-B*.3,e)*smoothstep(1.,.84,d);}
  if(d>0.){float k=d*L*.30,t2=hw*.3+k+B*.10;float wd=B*(.09+.34*d);f=max(f,smoothstep(wd,0.,abs(y-t2)+(n-.5)*B*.40)*smoothstep(.72,.06,d)*.8);f=max(f,smoothstep(t2,t2*.4,y)*smoothstep(.28,.02,d)*smoothstep(.40,.62,n)*.55);}
  f*=smoothstep(.02,.5,sp)*(.6+.75*smoothstep(.35,.7,n));`+OUT}));m.frustumCulled=false;m.renderOrder=0;hullF.m=m;sc.add(m)}
 let trS=0;
@@ -48,7 +48,7 @@ function trail(s,st,e,dt,see){if(s.C.st)return;const L=s.C.L,B=Math.min(DIM[e.ke
  st.sp+=(sp-st.sp)*Math.min(1,dt*1.5);const l=T[0];if(!l||hyp(l[0]-x,l[1]-y)>L*.085){if(l&&hyp(l[0]-x,l[1]-y)>L*2)T.length=0;T.unshift([x,y,G.t,st.sp,c,n]);if(T.length>TRN-2)T.pop()}while(T.length&&G.t-T[T.length-1][2]>LIFE)T.pop();
  if(!see||trS>=TRS)return;if(st.sp>.02&&hullF.n<TRS){const i=hullF.n++*4,A=hullF.a.array,C=hullF.b.array;A[i]=s.x;A[i+1]=s.y;A[i+2]=s.a;A[i+3]=st.sp;C[i]=L;C[i+1]=B;C[i+2]=st.ph;C[i+3]=s.C.c==='dd'?.46:s.C.c==='bb'?.34:.4}
  if(T.length<2)return;const b=trS*TRN*2;let j=0;const P=(px,py,cx,cy,age,str)=>{const w=B*(.62+1.5*Math.pow(age,.6)),i=(b+j*2);for(const g of[0,1]){const q=(i+g)*3,u=(i+g)*4,sg=g?1:-1;trP[q]=px-cy*w*sg;trP[q+1]=.1;trP[q+2]=py+cx*w*sg;trU[u]=sg;trU[u+1]=age;trU[u+2]=str;trU[u+3]=w}j++};
- P(x+c*L*.05,y+n*L*.05,c,n,0,st.sp);for(const q of T){const a=(G.t-q[2])/LIFE;if(j>=TRN)break;P(q[0],q[1],q[4],q[5],cl3(a,0,1),q[3])}const lx=trP[(b+j*2-2)*3],lz=trP[(b+j*2-2)*3+2];for(;j<TRN;j++)for(const g of[0,1]){const q=(b+j*2+g)*3,u=(b+j*2+g)*4;trP[q]=lx;trP[q+1]=.1;trP[q+2]=lz;trU[u]=0;trU[u+1]=1;trU[u+2]=0}trS++}
+ P(x+c*L*.13,y+n*L*.13,c,n,0,0);P(x+c*L*.02,y+n*L*.02,c,n,0,st.sp);for(const q of T){const a=(G.t-q[2])/LIFE;if(j>=TRN)break;P(q[0],q[1],q[4],q[5],cl3(a,0,1),q[3])}const lx=trP[(b+j*2-2)*3],lz=trP[(b+j*2-2)*3+2];for(;j<TRN;j++)for(const g of[0,1]){const q=(b+j*2+g)*3,u=(b+j*2+g)*4;trP[q]=lx;trP[q+1]=.1;trP[q+2]=lz;trU[u]=0;trU[u+1]=1;trU[u+2]=0}trS++}
 // ---------- things that stand on the land ----------
 const PCH=new Map(),PCZ=96;let PROPK='',PM3=null,portG=null,fortE=null;
 function mkProps(){const M=new THREE.MeshStandardMaterial({vertexColors:true,roughness:.92,metalness:0});M.onBeforeCompile=s=>{s.vertexShader=s.vertexShader.replace('#include <color_vertex>','vColor=vec4(pow(color.rgb,vec3(2.2)),1.);\n#ifdef USE_INSTANCING_COLOR\n vColor.rgb*=instanceColor.rgb;\n#endif')};M.customProgramCacheKey=()=>'prop';

@@ -690,7 +690,7 @@ function i18nDOM(){document.documentElement.lang=LANG==='zh'?'zh-CN':LANG;docume
  const w=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT),L=[];while(w.nextNode())L.push(w.currentNode);
  for(const n of L){if(n.parentElement&&n.parentElement.closest('[data-noi],script,style'))continue;const t=n.nodeValue.trim();if(t&&/[\u3400-\u9fff]/.test(t)){const r=T(t);if(r!==t)n.nodeValue=n.nodeValue.replace(t,r)}}
  for(const el of document.querySelectorAll('[aria-label],[placeholder]'))for(const a of['aria-label','placeholder']){const v=el.getAttribute(a);if(v&&/[\u3400-\u9fff]/.test(v))el.setAttribute(a,T(v))}}
-const $=id=>document.getElementById(id),VERSION='1.5.0';for(const e of document.querySelectorAll('.ver'))e.textContent='v'+VERSION;
+const $=id=>document.getElementById(id),VERSION='1.5.1';for(const e of document.querySelectorAll('.ver'))e.textContent='v'+VERSION;
 const cv=$('cv'),ctx=cv.getContext('2d'),mm=$('mm'),mx=mm.getContext('2d');
 let FK=12;const PI=Math.PI,TAU=PI*2,KM=60,KN=.85,RK=1.2,TK=.8,MV=.78;let WORLD=6000,WS=WORLD/4800,FN=WORLD/FK;
 const clamp=(v,a,b)=>v<a?a:v>b?b:v,rnd=(a,b)=>a+Math.random()*(b-a),hyp=Math.hypot;
@@ -2854,13 +2854,13 @@ function readLog(r){if(!Array.isArray(r)||r.length!==30)return;const v=r.map(x=>
 // ---------- combat ----------
 function shellType(s,t){if(s.ammo==='ap'||s.ammo==='he')return s.ammo;return t.cls==='dd'||t.cls==='ss'?'he':'ap'}
 function fireGun(s,w,P,t){
- const en=aiSide(s),L=lead(s,t,P.v);let tx=L.x,ty=L.y;const ang=Math.atan2(ty-s.y,tx-s.x);if(w.k==='gun')s.aim=ang;
+ const en=aiSide(s),L=lead(s,t,P.v);let tx=L.x,ty=L.y;const ang=Math.atan2(ty-s.y,tx-s.x);if(w.k==='gun'){s.aim=ang;s.amL=G.t}
  if(hyp(tx-s.x,ty-s.y)>P.r){tx=s.x+Math.cos(ang)*P.r;ty=s.y+Math.sin(ang)*P.r}
  const ap=w.k==='gun'&&shellType(s,t)==='ap',em=(visual(s.side,t)?(t.K&&t.K[s.side]>0?1:ENV.a):1.4)*(en?DF().err:1),dm=(en?DF().dm:1)*DK,tp=w.k==='gun'?turretPts(s):secPts(s);
  snd(P.big?'gunL':w.k==='sec'||s.cls==='dd'?'gunS':'gunM',s.x,s.y,s.side);
  for(let i=0;i<P.n;i++){const p=tp[i%tp.length],dd=hyp(tx-p.x,ty-p.y),e=P.sp*(.3+dd/P.r)*em,ex=tx+gauss()*e,ey=ty+gauss()*e,T=Math.max(.3,hyp(ex-p.x,ey-p.y)/P.v),dl=i*.06,a=Math.atan2(ey-p.y,ex-p.x);
   BL.push({x0:p.x,y0:p.y,x1:ex,y1:ey,t:-dl,T,side:s.side,big:P.big,ap,apd:P.ap*P.mult*dm,hed:P.he*P.mult*dm,fc:P.fc,sap:!ap&&P.sap?P.sap*P.mult*dm:0,kr:P.kr,ov:P.ov,sh:s,wk:w.k==='gun'?0:1});
-  FX.push({k:'mz',o:s.side,x:p.x+Math.cos(a)*8,y:p.y+Math.sin(a)*8,t:-dl,T:.18,r:P.big?15:w.k==='sec'?6:9});netShell(p.x,p.y,ex,ey,T,dl,s.side,P.big,0,BL[BL.length-1].ap?1:BL[BL.length-1].sap?2:0)}
+  FX.push({k:'mz',o:s.side,x:p.x+Math.cos(a)*8,y:p.y+Math.sin(a)*8,t:-dl,T:.18,a,r:P.big?15:w.k==='sec'?6:9});netShell(p.x,p.y,ex,ey,T,dl,s.side,P.big,0,BL[BL.length-1].ap?1:BL[BL.length-1].sap?2:0)}
  shot(s,w.k==='gun'?0:1,P.n);if(w.k==='gun')s.bloom=20;
  w.cd=P.rel*(en?DF().cd:1)}
 function fireTor(s,w,P,t){const en=aiSide(s),L=lead(s,t,P.v),ang=Math.atan2(L.y-s.y,L.x-s.x),n=P.n;snd('torp',s.x,s.y,s.side);
@@ -3138,8 +3138,11 @@ function scramble(side){const th=foeQ(side).filter(r=>known(side,r)&&aliveOf(sid
 
 // ---------- fire control ----------
 function tgtOK(side,t,k){if(!t||t.kind!=='ship'||t.dead||!known(side,t))return false;return k==='dc'?t.cls==='ss'&&t.sub:!t.sub&&!(k==='tor'&&t.C.st)}
+// turrets follow the target between salvos and turn back when there is none (only for show)
+function aimGuns(s,ot){if(G.t<(s.amT||0))return;s.amT=G.t+.4+Math.random()*.2;const P=s.C.W&&s.C.W.gun;if(!P||s.dead)return;let t=null,bd=P.r*1.3;if(ot&&tgtOK(s.side,ot,'gun')&&hyp(ot.x-s.x,ot.y-s.y)<P.r)t=ot;else if(!s.sub)for(const e of foeS(s.side)){if(!tgtOK(s.side,e,'gun'))continue;const d=hyp(e.x-s.x,e.y-s.y);if(d<bd){bd=d;t=e}}
+ if(t){const L=lead(s,t,P.v);s.aim=Math.atan2(L.y-s.y,L.x-s.x);s.amL=G.t}else if(G.t-(s.amL||0)>4)s.aim=s.C.st?s.aim:s.a}
 function autoFire(s){
- const ot=s.order&&s.order.type==='attack'?s.order.t:null,foes=foeS(s.side);
+ const ot=s.order&&s.order.type==='attack'?s.order.t:null,foes=foeS(s.side);aimGuns(s,ot);
  if(foes.length>40){if(G.t<(s.scT||0))return;s.scT=G.t+.12+Math.random()*.08}
  for(const w of s.weps){if(w.cd>0||(s.sub&&w.k==='gun'))continue;const P=s.C.W[w.k];
   if(w.k==='sam'){if(w.am>0)fireSAM(s,w,P);continue}if(w.k==='msl'&&w.am<=0)continue;if((w.k==='tor'&&manual(s.slot,'mt'))||(w.k==='msl'&&manual(s.slot,'mm')))continue;
@@ -3658,6 +3661,7 @@ function setT(u,x,y,a,snap){x=onMap(x);y=onMap(y);a=+a||0;u.tx=x;u.ty=y;u.tA=a;i
 function guestStep(dt){
  G.time+=dt;if(G.phase==='battle')mineGone();
  for(const s of SH){if(s.tx==null)continue;const k=Math.min(1,dt/PACE*8),ox=s.x,oy=s.y;s.x+=(s.tx-s.x)*k;s.y+=(s.ty-s.y)*k;s.a+=adiff(s.tA,s.a)*k;s.v=hyp(s.x-ox,s.y-oy)/Math.max(dt,1e-3);
+  if(s.C.gun&&!s.dead){if(s.side===1)aimGuns(s,null);else if(G.t-(s.amL||0)>6&&!s.C.st)s.aim=s.a;s.ta+=clamp(adiff(s.aim,s.ta),-1.4*dt,1.4*dt)}
   if(s.dead){if(s.dead<6)s.dead+=dt}else if(s.side===1||det(s))emitWake(s,dt,s.v)}
  for(const q of [...AW,...EW]){if(q.tx==null)continue;const k=Math.min(1,dt/PACE*8);q.x+=(q.tx-q.x)*k;q.y+=(q.ty-q.y)*k;q.a+=adiff(q.tA,q.a)*k}
  for(const e of EN)if(!e.dead&&!det(e))e.lt+=dt;
@@ -3687,7 +3691,7 @@ function applySnap(S){S=wire(S);
  if(Array.isArray(S.rp)){S.rp.forEach(readLog);repUI()}
  if(S.end&&G.phase==='battle'){G.phase='end';const win=S.end===2;G.byS=capWin()!=null;G.why=typeof S.ew==='string'&&BAN[S.ew]?S.ew:0;showMsg(G.byS?(win?'swin':'slose'):win?(G.obj?'owin':'win'):G.why||'lose');setTimeout(()=>endGame(win),1500)}}
 function applyEv(ev){ev=wire(ev);const k=ev[1],sz=clamp(ev[4]/10||0,0,6);
- if(k==='s'){BL.push({x0:ev[2],y0:ev[3],x1:ev[4],y1:ev[5],T:clamp(ev[6]/100||1,.1,30),t:-clamp(ev[7]/100||0,0,10),side:ev[8],big:!!ev[9],bomb:!!ev[10],ap:ev[11]===1,sap:ev[11]===2,cos:1});if(!ev[10]){if(!ev[7])snd(ev[9]?'gunL':'gunM',ev[2],ev[3],ev[8]);const a=Math.atan2(ev[5]-ev[3],ev[4]-ev[2]);FX.push({k:'mz',o:ev[8],x:ev[2]+Math.cos(a)*8,y:ev[3]+Math.sin(a)*8,t:-ev[7]/100,T:.18,r:ev[9]?15:9})}}
+ if(k==='s'){BL.push({x0:ev[2],y0:ev[3],x1:ev[4],y1:ev[5],T:clamp(ev[6]/100||1,.1,30),t:-clamp(ev[7]/100||0,0,10),side:ev[8],big:!!ev[9],bomb:!!ev[10],ap:ev[11]===1,sap:ev[11]===2,cos:1});if(!ev[10]){if(!ev[7])snd(ev[9]?'gunL':'gunM',ev[2],ev[3],ev[8]);const a=Math.atan2(ev[5]-ev[3],ev[4]-ev[2]);for(const s of SH)if(s.side!==1&&!s.dead&&s.C.gun&&(ev[9]||s.C.c!=='bb')&&hyp(s.x-ev[2],s.y-ev[3])<s.C.L*.6){s.aim=a;s.amL=G.t;break}FX.push({k:'mz',o:ev[8],x:ev[2]+Math.cos(a)*8,y:ev[3]+Math.sin(a)*8,t:-ev[7]/100,T:.18,a,r:ev[9]?15:9})}}
  else if(k==='h')boom(ev[2],ev[3],sz,ev[5]);
  else if(k==='p')splash(ev[2],ev[3],sz,ev[5]);
  else if(k==='x'){boom(ev[2],ev[3],2.4,1)}
@@ -4254,6 +4258,10 @@ function edgeMarks(c){const now=performance.now(),x0=30,x1=W-30,y0=74,y1=H-190;f
   c.save();c.translate(x,y);c.fillStyle='rgba(5,22,36,.9)';c.strokeStyle=SLC[m.slot]||'#fff';c.lineWidth=2.4;c.beginPath();c.arc(0,0,15,0,TAU);c.fill();c.stroke();c.save();c.rotate(a);c.fillStyle=SLC[m.slot]||'#fff';c.beginPath();c.moveTo(25,0);c.lineTo(17,-6);c.lineTo(17,6);c.fill();c.restore();c.translate(-9.500,-9.500);c.scale(19/24,19/24);c.strokeStyle=SIGM[m.ty][1];c.lineWidth=2.6;c.lineJoin=c.lineCap='round';c.stroke(SIGQ[m.ty]);c.restore()}}
 // ---------- patch notes: one entry for every version, newest first (the build stops when the current version has none) ----------
 const NOTES=[
+ {v:'1.5.1',d:'2027-01-02',s:[
+  ['改动',['全部 273 艘战舰的模型重做细节，精细度与之前单独制作的大和样品一致：舷窗、舱门、爬梯、栏杆、索具、缆桩、锚链、救生筏、高炮平台等都做成了立体的。大和直接换成样品的模型。','船坞的 3D 查看使用最精细的一档，多数战列舰约 10 万到 15 万个面。打开时先显示简化模型，随后换成精细模型。','战斗画面放大后，战舰也比以前细致。','船坞里的战舰带着舰首波和尾迹航行，潜艇浮在水面上，可以看到艇身。','炮口焰改为橙黄色的火焰和炮烟，不再是一团白光盖住炮塔。','炮塔会提前转向射程附近的敌舰，没有目标时转回原位。联机时，加入房间的玩家也能看到炮塔转动。']],
+  ['修复',['潜艇的艇身里外画反，看起来像空壳。','阿库拉级的指挥塔画在了艇尾；洛杉矶级、汉级、红宝石级等十多艘潜艇的指挥塔太小或位置不对。','部分战舰开火时，火光没有出现在炮口。','胡德的桅顶观测所悬在空中；朱姆沃尔特等隐身战舰的上层建筑超出了下面一层。']]],
+  n:'可以和 1.4.3 到 1.5.0 的版本一起联机，存档可以继续使用。如果觉得卡顿，请在「设置 · 画面」里选低一档。'},
  {v:'1.5.0',d:'2027-01-02',s:[
   ['新增',['战斗画面改为 3D：全部 273 艘战舰都换成立体模型，炮塔会转向目标。视角仍是固定的俯视，只略微倾斜，可以缩放，不能旋转，操作方式不变。','船坞里点战舰的图片，可以全屏查看 3D 模型：拖动旋转，双指缩放和移动，双击复位，左右按钮切换战舰。','海面、海岸、山地、森林、村庄、港口和炮台全部重做，光影随昼夜和天气变化。','炮口焰、爆炸、水柱、火灾、烟幕、导弹尾烟和战舰尾迹都换成新的特效。','设置里新增「画面」：自动、高、中、低、旧版平面。自动会按流畅度调整，手机较旧或想省电时可以选旧版平面。']],
   ['改动',['战舰的长宽比更接近实舰，所以看起来比以前细长；命中范围和数值都没有变。','敌舰的舰首前方有红色箭头，方便分辨敌我；联机时按玩家颜色显示。']]],

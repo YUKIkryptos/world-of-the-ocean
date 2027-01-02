@@ -41,7 +41,7 @@ out=s.replace('/*L10N*/{}',js)
 # the 3D picture: the library gets its own script, our part (gl/*.js) goes inside the scope of the game
 if '/*GLCODE*/' in out:
     rd=lambda f:open('gl/'+f,encoding='utf-8').read()
-    code='(()=>{'+'\n'.join(rd(f) for f in['kit.js','parts.js','ships.js','build.js','build2.js','mat.js','battle.js','battle2.js','frame.js','dock.js'])+'})();';lib=rd('three.js')
+    code='(()=>{'+'\n'.join(rd(f) for f in['kit.js','parts3.js','parts4.js','parts.js','yamato.js','more3.js','ships.js','build.js','build2.js','mat.js','battle.js','battle2.js','frame.js','dock.js'])+'})();';lib=rd('three.js')
     assert '</script' not in lib and '</script' not in code
     out=out.replace('/*GLCODE*/',code);i=out.index('<script>');out=out[:i]+'<script>'+lib+'</script>\n'+out[i:]
 open(dst,'w',encoding='utf-8').write(out)

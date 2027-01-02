@@ -3,10 +3,15 @@ let frameN=0,tt3=0;const lastSh={};
 const hs3=(s,i)=>{const v=Math.sin(s+i*12.9898)*43758.5453;return v-Math.floor(v)},rgbC=(r,g,b)=>[Math.pow(r/255,2.2),Math.pow(g/255,2.2),Math.pow(b/255,2.2)];
 // place on the screen of a point h above the sea: effects are put where the game has them, lifted by h
 const up3=(y,h)=>y-h;
-function fxOne(f,far){const k=f.t/f.T,s0=f.x*3.1+f.y*7.7,r=f.r,x=f.x,y=f.y,h=i=>hs3(s0,i),z0=f.h||0;
+// the game fires from a rough place on the ship; the flame belongs at the muzzles of the nearest turret of the model
+function atMuz(f){f.q=1;if(f.r<6.5)return;const c=Math.cos(f.a),n=Math.sin(f.a);let b=null,bd=1e9;for(const s of SH){const d=hyp(f.x-c*8-s.x,f.y-n*8-s.y);if(d<bd&&d<s.C.L*.62){bd=d;b=s}}const e=b&&SM3.get(b.key||b.C.key);if(!e||!e.mz||!e.mz.length)return;const C=Math.cos(b.a),S=Math.sin(b.a),u=((f.x-c*8-b.x)*C+(f.y-n*8-b.y)*S)/e.k[0];let m=null;bd=1e9;for(const r of e.mz){const d=Math.abs(r[0]-u);if(d<bd){bd=d;m=r}}if(e.mt.length===e.mz.length){let j=0;e.mt.forEach((t,i)=>{if(Math.abs(t*b.C.L/e.k[0]-u)<Math.abs(e.mt[j]*b.C.L/e.k[0]-u))j=i});m=e.mz[j]}const X=m[0]*e.k[0],Y=m[1]*e.k[2],R=m[2]*e.k[0]*1.04;f.x=b.x+X*C-Y*S+c*R;f.y=b.y+X*S+Y*C+n*R}
+function fxOne(f,far){if(f.k==='mz'&&f.a!=null&&!f.q)atMuz(f);const k=f.t/f.T,s0=f.x*3.1+f.y*7.7,r=f.r,x=f.x,y=f.y,h=i=>hs3(s0,i),z0=f.h||0;
  if(f.k==='sm'){const c=f.c?f._c||(f._c=rgbC(...f.c.split(',').map(Number))):[.05,.055,.065],R=r*(1+k*1.6)*1.45;LA.add(x,0,y-z0-k*(f.h?7:3),R,0,Math.min(1,k*9+.25)*(1-k)*Math.min(.95,(f.al||.5)*1.9),h(1),h(2)*6+k*.8,c[0]*1.5,c[1]*1.5,c[2]*1.5)}
  else if(f.k==='fk'){if(k<.22)LA.add(x,0,y,r*.9,7,1-k*4.4,h(1),h(2)*6,6,2.4,.5);LA.add(x,0,y,r*(.75+k*1.1),0,(1-k)*.9,h(3),h(4)*6,.03,.032,.036)}
- else if(f.k==='mz'){const a=1-k;LG3.add(x,.2,y+2,r*3.4,9,a*.5,0,0,3,1.5,.5);for(let i=0;i<(far?1:3);i++)LA.add(x+(h(i)-.5)*r*(.5+k),0,y-3+(h(i+5)-.5)*r*(.5+k),r*(.7+.9*k),0,a*.55,h(i+9),h(i+3)*6,.42,.36,.28);LA.add(x,0,y-2,r*(1.15+.3*k),7,a,h(7),h(8)*6,5,1.9,.35);LA.add(x,0,y-2,r*2.2,3,a*.5,0,0,1.6,.8,.25)}
+ else if(f.k==='mz'){const a=1-k,R=r*.62,dx=f.a==null?0:Math.cos(f.a),dy=f.a==null?-.4:Math.sin(f.a),n=far?2:4;LG3.add(x,.2,y+2,R*2.8,9,a*.20,0,0,1.5,.6,.16);
+  for(let i=0;i<n;i++){const d=R*(.15+.36*i+.9*k);LA.add(x+dx*d+(h(i)-.5)*R*.35,0,y-2+dy*d+(h(i+5)-.5)*R*.35,R*(.34+.13*i+.55*k),0,a*.62,h(i+9),h(i+3)*6,.30,.24,.18)}
+  for(let i=0;i<(far?2:3);i++){const d=R*(.02+.40*i)*(.75+.6*k);LA.add(x+dx*d,0,y-2+dy*d,R*(.62-.13*i)*(.8+.45*k),2,Math.pow(a,.8)*.8,h(i+12),h(i+13)*6,1.9,.48,.05)}
+  LA.add(x,0,y-2,R*.55,3,a*.55,0,0,2.6,1.25,.35);LA.add(x+dx*R*.3,0,y-2+dy*R*.3,R*1.7,3,a*.26,0,0,1.2,.42,.09)}
  else if(f.k==='ex'){const a=1-k,n=far?3:7;LG3.add(x,.2,y,r*3.2,9,a*.42,0,0,2.4,.85,.16);if(!far)LG3.add(x,.25,y,r*(.7+1.6*k),6,a*.5,h(3),0,1,1,1);
   for(let i=0;i<n;i++){const q=h(i+20)*TAU3,d=r*(.15+.75*k)*h(i+30),rs=r*(.45+.5*h(i+40))*(.7+.8*k);LA.add(x+Math.cos(q)*d,0,y-4+Math.sin(q)*d-k*r*.35,rs*1.25,0,Math.min(1,k*5)*a*.85,h(i+50),h(i+60)*6,.035,.033,.034)}
   for(let i=0;i<n;i++){const q=h(i)*TAU3,d=r*(.1+.7*k)*h(i+10),rs=r*(.42+.4*h(i+11))*(.6+.7*k);LA.add(x+Math.cos(q)*d,0,y-4+Math.sin(q)*d,rs,2,Math.pow(a,1.3),h(i+12),h(i+13)*6,2.4,.55,.06)}
