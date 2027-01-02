@@ -17,6 +17,10 @@ function fxOne(f,far){if(f.k==='mz'&&f.a!=null&&!f.q)atMuz(f);const k=f.t/f.T,s0
   for(let i=0;i<n;i++){const q=h(i)*TAU3,d=r*(.1+.7*k)*h(i+10),rs=r*(.42+.4*h(i+11))*(.6+.7*k);LA.add(x+Math.cos(q)*d,0,y-4+Math.sin(q)*d,rs,2,Math.pow(a,1.3),h(i+12),h(i+13)*6,2.4,.55,.06)}
   if(k<.35)LA.add(x,0,y-4,r*(.95+k),7,1-k*2.8,h(7),h(8)*6,5,1.7,.3);LA.add(x,0,y-4,r*2.1,3,a*.4,0,0,1.3,.42,.08);
   if(!far)for(let i=0;i<16;i++){const q=h(i+70)*TAU3,sp=.4+.8*h(i+80),d=r*(.35+1.9*k*sp),up=Math.sin(Math.min(1,k*1.2)*Math.PI)*r*.5*sp;if(i<10)LA.add(x+Math.cos(q)*d,0,y-4+Math.sin(q)*d-up,Math.min(1.1,r*.028),4,a*.95,0,Math.atan2(Math.sin(q)*d-up*.6,Math.cos(q)*d),6,2.8,.7,7*(1-k*.6));else LA.add(x+Math.cos(q)*d,0,y-4+Math.sin(q)*d-up,Math.min(1.3,r*.035)*(.6+.7*h(i)),8,a*.9,0,q+k*9,.02,.02,.02,1.7)}}
+ else if(f.k==='ud'){const a=1-k,u=Math.sin(Math.min(1,k*1.7)*Math.PI),e=Math.min(1,k*5);
+  LG3.add(x,.13,y,r*(.9+1.1*e),9,Math.pow(a,2)*.5,0,0,.35,.95,1.05);LG3.add(x,.15,y,r*(.4+.6*Math.sqrt(k)),5,a*.8,h(2),h(3)*6,1,1,1);LG3.add(x,.16,y,r*(.3+1.5*Math.sqrt(k)),6,a*.75,h(1),0,.95,.98,1);if(!far)LG3.add(x,.17,y,r*(.2+.8*Math.sqrt(k)),6,a*.5,h(4),0,1,1,1);
+  if(u>0){const H=r*2.3*u,n=far?4:10;for(let i=0;i<n;i++){const q=i/(n-1);LA.add(x+(h(i+15)-.5)*r*(.2+.55*q),0,y-H*q*(.8+.3*h(i+25)),r*(.2+.2*q)*(.8+.5*h(i+5))*(.75+.5*k),1,a*(1-.4*q)*.9,h(i+30),h(i+40)*6,.84,.90,.93)}
+   if(!far)for(let i=0;i<10;i++){const q=h(i+60)*TAU3,d=r*(.25+1.15*k*(.5+.7*h(i+70)));LA.add(x+Math.cos(q)*d,0,y+Math.sin(q)*d*.8-H*(.35+.5*h(i+80)),r*.13,1,a,h(i),0,.92,.97,1)}}}
  else if(f.k==='sp'){const a=1-k,u=Math.sin(Math.min(1,k*1.45)*Math.PI);LG3.add(x,.15,y,r*(.35+1.05*k),6,a*.8,h(1),0,.95,.97,1);LG3.add(x,.14,y,r*(.5+.9*k),5,a*.85,h(2),h(3)*6,1,1,1);
   if(u>0){const H=r*2.1*u,n=far?4:9;for(let i=0;i<n;i++){const q=i/(n-1);LA.add(x+(h(i+15)-.5)*r*(.14+.42*q),0,y-H*q*(.85+.25*h(i+25)),r*(.24+.26*q)*(.8+.5*h(i+5))*(.8+.55*k),1,a*(1-.35*q)*.95,h(i+30),h(i+40)*6,.80,.87,.90)}}
   if(!far)for(let i=0;i<8;i++){const q=h(i+20)*TAU3,d=r*(.3+1.1*k*(.4+.8*h(i+40)));LA.add(x+Math.cos(q)*d,0,y+Math.sin(q)*d-r*1.1*Math.max(0,u)*h(i+60),r*.10,1,a,h(i),0,.9,.95,1)}}}

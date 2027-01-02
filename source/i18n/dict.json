@@ -9046,5 +9046,133 @@
 "炮塔会提前转向射程附近的敌舰，没有目标时转回原位。联机时，加入房间的玩家也能看到炮塔转动。": [
 "Turrets now turn towards enemy ships near gun range before firing, and return to rest when there is no target. In online battles, players who joined the room can see the turrets turn too.",
 "砲塔が、射程に近い敵艦の方をあらかじめ向くようになり、目標がなくなると元の位置に戻ります。オンライン対戦では、部屋に参加した側にも砲塔の動きが見えるようになりました。"
+],
+"人机段位赛的编队点数改为随段位增加：黑铁 1,000 点，青铜 2,000 点，每升一个段位多 1,000 点，宗师 9,000 点。": [
+"In the ranked battles against the AI, the points for your fleet now grow with your tier: 1,000 in Iron, 2,000 in Bronze and 1,000 more with every tier, up to 9,000 in Grandmaster.",
+"ランク戦で艦隊に使えるポイントが、ランクとともに増えるようになりました。アイアンは1,000、ブロンズは2,000で、1ランク上がるごとに1,000増え、グランドマスターは9,000です。"
+],
+"每个段位各有 5 套编队，升到新段位时会先沿用上一段位的编队，再用多出来的点数加船。": [
+"Each tier has its own 5 presets. A new tier starts with a copy of your fleets from the tier below, so you can spend the extra points on more ships.",
+"ランクごとに5つの編成を保存できます。新しいランクに上がると前のランクの編成が引き継がれ、増えたポイントで艦を追加できます。"
+],
+"武器栏的「深弹」可以手动投放（快捷键 L）。附近没有发现潜艇时也能投，炸中就能找出藏着的潜艇。": [
+"The Depth charges button in the weapon bar now drops a pattern by hand (key L). It works without contact too: a hit reveals a hidden submarine.",
+"武器バーの「爆雷」で手動投下ができます（ショートカットキー L）。潜水艦を発見していなくても投下でき、命中すれば隠れている潜水艦が見つかります。"
+],
+"深弹的投放、入水和水下爆炸都有新的画面；选中驱逐舰并且附近有潜艇时，橙色虚线圈显示深弹射程。": [
+"Depth charges have new effects for the launch, the splash and the underwater explosion. With a destroyer selected and a submarine nearby, a dashed orange circle shows the range.",
+"爆雷の投射、着水、水中爆発の演出を新しくしました。駆逐艦を選択していて近くに潜水艦がいるときは、オレンジの破線の円で射程を表示します。"
+],
+"过关后点「重新挑战」会直接打下一级，现在会重打刚才那一级。": [
+"After a win, Try again started the next level; it now repeats the level you just played.",
+"勝利後に「再挑戦」を押すと次の段階が始まっていた問題を直しました。今は同じ段階をもう一度プレイします。"
+],
+"可以和 1.4.3 到 1.5.1 的版本一起联机，段位和存档继续使用。黑铁和青铜段位第一次打开时，原来的编队会按新点数精简。": [
+"You can play online with versions 1.4.3 to 1.5.1, and your tier and save still work. When you first open Iron or Bronze, your old fleets are cut down to the new points.",
+"1.4.3～1.5.1とのオンライン対戦ができ、ランクとセーブデータもそのまま使えます。アイアンとブロンズを初めて開くとき、これまでの編成は新しいポイントに合わせて減らされます。"
+],
+"可用 {0} 点": [
+"You: {0} pts",
+"自軍：{0} pt"
+],
+"{0}：可用 {1} 点": [
+"{0}: you can now use {1} points",
+"{0}：{1} ポイントまで使えます"
+],
+"敌方 {0} · {1}": [
+"Enemy: {0} · {1}",
+"敵：{0} · {1}"
+],
+"编队点数 {0} → {1}": [
+"Fleet points {0} → {1}",
+"艦隊ポイント {0} → {1}"
+],
+"扩充舰队": [
+"Expand your fleet",
+"艦隊を増強する"
+],
+"{0} 艘向水下的潜艇投放深弹": [
+"{0} ships dropping depth charges on the submarine",
+"{0} 隻が潜航中の潜水艦に爆雷を投下"
+],
+"{0} 艘投放深弹，附近没有发现潜艇": [
+"{0} ships dropping depth charges, no submarine heard nearby",
+"{0} 隻が爆雷を投下、近くに潜水艦の反応なし"
+],
+"只有驱逐舰带深弹": [
+"Only destroyers carry depth charges",
+"爆雷を積んでいるのは駆逐艦だけです"
+],
+"深弹还在装填": [
+"Depth charges are still reloading",
+"爆雷は装填中です"
+],
+"投放深弹": [
+"Drop depth charges",
+"爆雷を投下"
+],
+"发现潜艇": [
+"Submarine heard",
+"潜水艦を探知"
+],
+"发现潜艇 · {0}": [
+"Submarine heard · {0}",
+"潜水艦を探知 · {0}"
+],
+"自动投放 · 可手动": [
+"Automatic, or by hand",
+"自動投下 · 手動も可"
+],
+"就绪 {0} · 自动": [
+"Ready {0} · automatic",
+"準備完了 {0} · 自動"
+],
+"火箭深弹": [
+"Rocket depth charges",
+"対潜ロケット"
+],
+"深水炸弹": [
+"Depth charges",
+"爆雷"
+],
+"声呐": [
+"Sonar",
+"パッシブソナー"
+],
+"{0} 枚 · 射程 {1} km · 单枚 {2} · 装填 {3}": [
+"{0} charges · range {1} km · {2} each · reload {3}",
+"{0} 発 · 射程 {1} km · 1発 {2} · 装填 {3}"
+],
+"能听到 {0} km 内下潜的潜艇": [
+"Hears submerged submarines within {0} km",
+"{0} km以内で潜航する潜水艦を探知"
+],
+"段位越高，编队能用的点数越多：黑铁 1,000 点，每升一个段位多 1,000 点，宗师 9,000 点。每个段位各有 5 套编队，升到新段位时沿用上一段位的编队。每一级的敌方舰队是固定的。取胜后解锁下一级，失败不会降级，通过的段位可以重复挑战。段位越高，敌舰越多、越强，电脑命中和伤害越高，装填越快。": [
+"The higher your tier, the more points your fleet can use: 1,000 in Iron, 1,000 more with every tier, 9,000 in Grandmaster. Each tier has its own 5 presets; a new tier starts with a copy of those from the tier below. Each level has its own fixed enemy fleet. A win unlocks the next level, a loss never drops you back, and cleared levels can be played again. Higher tiers bring more and stronger ships, and an AI that aims better, hits harder and reloads faster.",
+"ランクが高いほど、艦隊に使えるポイントが増える。アイアンは 1,000、1 ランクごとに 1,000 増え、グランドマスターは 9,000。編成はランクごとに 5 つずつあり、新しいランクには前のランクの編成が引き継がれる。敵艦隊は段階ごとに固定。勝てば次の段階が解放され、負けても下がらない。クリアした段階は何度でも挑戦できる。ランクが上がるほど敵艦は増えて強くなり、AI の命中・威力・装填も上がる。"
+],
+"：人机对战从黑铁 1 开始，依次是黑铁、青铜、白银、黄金、翡翠、白金、钻石、大师、宗师，每个段位 5 级，共 45 级。段位越高，你的编队能用的点数越多：黑铁 1,000 点，每升一个段位多 1,000 点，宗师 9,000 点；敌方舰队也跟着变大。每一级的敌方舰队是固定的：低段位只有几艘驱逐舰，白银以后有航母，白金以后是冷战舰船，宗师会同时出动多艘旗舰。取胜就解锁下一级，首次取胜另有银币奖励，打完第 5 级奖励更多；失败不会降级。点主界面的段位卡片可以重新挑战已通过的段位。": [
+": battles vs AI start at Iron 1 and climb through Iron, Bronze, Silver, Gold, Emerald, Platinum, Diamond, Master and Grandmaster, with 5 levels each — 45 in all. The higher your tier, the more points your fleet can use: 1,000 in Iron, 1,000 more with every tier, 9,000 in Grandmaster; the enemy fleets grow too. Each level has its own fixed enemy fleet: just a few destroyers at the bottom, carriers from Silver on, Cold War ships from Platinum on, and several flagships at once in Grandmaster. A win unlocks the next level; the first win pays extra silver, more for level 5. A loss never drops you back. Tap the tier card on the main screen to replay cleared levels.",
+"：AI 戦はアイアン 1 から始まり、アイアン、ブロンズ、シルバー、ゴールド、エメラルド、プラチナ、ダイヤモンド、マスター、グランドマスターと進む。各 5 段階、全 45 段階。ランクが高いほど艦隊に使えるポイントが増え（アイアン 1,000、1 ランクごとに +1,000、グランドマスター 9,000）、敵艦隊も大きくなる。敵艦隊は段階ごとに固定で、低いランクは駆逐艦が数隻だけ、シルバー以降は空母、プラチナ以降は冷戦期の艦、グランドマスターでは複数の旗艦が同時に出撃する。勝てば次の段階が解放され、初勝利には銀貨の追加報酬があり、5 段階目はさらに多い。負けても下がらない。メイン画面のランクカードから、クリアした段階にも再挑戦できる。"
+],
+"：「我的舰队」上方有 5 个编队方案，点一下就能切换，每套舰队、升级和舰长分别保存。人机对战的每个段位、任务模式、沙盒、联机对战各有自己的 5 套。可以在「名称」里给当前方案改名。切换后超出预算或还没解锁的舰艇会被移除。": [
+": Above “My fleet” there are 5 fleet presets; tap one to switch. Each keeps its own ships, upgrades and captains. Every tier of the battles vs AI, the missions, sandbox and online battles each have their own 5 presets. Rename the current preset in “Name”. After switching, ships over budget or not yet unlocked are removed.",
+"：「マイ艦隊」の上に 5 つの編成プリセットがあり、タップで切り替えられる。艦艇・強化・艦長はプリセットごとに保存される。AI 戦の各ランク、任務モード、サンドボックス、オンライン対戦はそれぞれ別の 5 つを持つ。「名前」で現在のプリセット名を変更できる。切り替え後、予算超過やまだ解放していない艦艇は外される。"
+],
+"：所有驱逐舰都带，专门攻击下潜的潜艇，对水面舰艇无效。驱逐舰不用开水听，也能听到附近的潜艇（二战 5 km、冷战 6.5 km、现代 7.5 km）；潜艇进入射程后会自动投放。也可以点武器栏的「深弹」（快捷键 L）手动投一组：附近没有发现潜艇时，二战驱逐舰投在舰尾后方，冷战和现代驱逐舰用火箭投到舰首前方，炸中就能找出藏着的潜艇。点已发现的潜艇，驱逐舰会追过去攻击。": [
+": every destroyer carries them. They only work against submerged submarines, not surface ships. Without using hydrophones, a destroyer hears submarines nearby (5 km in WWII, 6.5 km Cold War, 7.5 km modern) and drops depth charges automatically once they are in range. You can also drop a pattern by hand with “Depth charges” in the weapon bar (key L): if no submarine is heard, WWII destroyers drop it behind the stern, and Cold War and modern ones fire it ahead of the bow with rockets; a hit reveals a hidden submarine. Tap a detected submarine and your destroyer chases and attacks it.",
+"：すべての駆逐艦が装備し、潜航中の潜水艦だけに有効で、水上艦には効かない。ソナーを使わなくても近くの潜水艦を探知でき（第二次大戦 5 km、冷戦 6.5 km、現代 7.5 km）、射程に入ると自動で投下する。武器バーの「爆雷」（ショートカットキー L）で手動投下もできる。近くに潜水艦の反応がないとき、第二次大戦の駆逐艦は艦尾の後方に、冷戦・現代の駆逐艦はロケットで艦首の前方に投射し、命中すれば隠れている潜水艦が見つかる。発見した潜水艦をタップすると、駆逐艦が追いかけて攻撃する。"
+],
+"：驱逐舰能放烟幕。潜艇下潜后，敌方只能靠声呐、水听和反潜直升机发现它。用潜艇时要避开驱逐舰，电池耗尽会被迫上浮。": [
+": destroyers can lay smoke. Once a submarine dives, the enemy can only find it with sonar, hydrophones or anti-submarine helicopters. Keep your submarines away from destroyers; when the battery runs out they are forced to surface.",
+"：駆逐艦は煙幕を張れる。潜航した潜水艦は、ソナーか対潜ヘリでしか見つからない。潜水艦は駆逐艦を避けて動かそう。電池が切れると強制的に浮上する。"
+],
+"45 级的敌方舰队全部按新点数重新编排：黑铁双方都只有几艘船，越往上规模越大，宗师的敌方舰队有 16 艘、约 11,700 到 13,000 点。": [
+"All 45 enemy fleets have been rebuilt for the new points: only a few ships on both sides in Iron, growing with every tier, up to 16 ships and about 11,700 to 13,000 points in Grandmaster.",
+"45段階すべての敵艦隊を新しいポイントに合わせて組み直しました。アイアンでは両軍とも数隻だけで、上に行くほど大きくなり、グランドマスターの敵は16隻、約11,700～13,000ポイントです。"
+],
+"驱逐舰的深水炸弹重做：不开水听就能听到下潜潜艇的距离从 3 km 提高到 5 km（二战）、6.5 km（冷战）和 7.5 km（现代），进入射程后自动投放；射程从约 2.8 km 提高到 3.5、5 和 6 km；一组从 3 枚增加到 6、8 和 10 枚，单枚伤害相应降低。": [
+"Destroyers have new depth charges. Without hydrophones they now hear submerged submarines within 5 km (WWII), 6.5 km (Cold War) or 7.5 km (modern) instead of 3 km, and drop automatically once in range. The range grows from about 2.8 km to 3.5, 5 and 6 km, and a pattern has 6, 8 or 10 charges instead of 3, each with less damage.",
+"駆逐艦の爆雷を作り直しました。ソナーを使わずに潜航中の潜水艦を探知できる距離が3 kmから5 km（第二次大戦）、6.5 km（冷戦）、7.5 km（現代）に伸び、射程に入ると自動で投下します。射程は約2.8 kmから3.5、5、6 kmに、1回の投下数は3発から6、8、10発に増え、その分1発の威力は下がりました。"
 ]
 }
