@@ -9188,8 +9188,8 @@
 "砲弾の弾道は、近距離では低く、遠距離では急角度で落ちるようになりました。遠くからの砲弾は山を越えられるので、ふもとに近いほど安全です。"
 ],
 "飞机不受山的影响；雷达、水听和听音器仍能隔山发现敌舰；双方相距 2 km 以内时一定能互相发现。": [
-"Aircraft are not affected by mountains. Radar, hydrophones and passive sonar still find ships behind them, and ships within 2 km always see each other.",
-"航空機は山の影響を受けません。レーダー、ソナー、聴音機は山越しに敵艦を探知でき、2 km 以内の艦同士は必ず互いを発見します。"
+"Aircraft are not affected by mountains. Radar, hydrophones and sonar still find ships behind them, and ships within 2 km always see each other.",
+"航空機は山の影響を受けません。レーダー、ソナー、パッシブソナーは山越しに敵艦を探知でき、2 km 以内の艦同士は必ず互いを発見します。"
 ],
 "反舰导弹可以飞过沙洲和低矮的陆地，只有高山能挡住；以前碰到任何陆地都会爆炸。": [
 "Anti-ship missiles fly over sandbars and low land; only mountains stop them. Before, they exploded on any land.",
@@ -9232,8 +9232,8 @@
 "山と遮蔽"
 ],
 "：高山会挡住水面舰艇的视线、炮弹和反舰导弹；沙洲、浮冰和低矮的岛屿挡不住。炮弹近距离飞得平，容易打在山上；离得越远落角越大，越能越过山顶，所以离山脚越近越安全。选中战舰时，主炮射程圈里画着红色斜线的海面就是被山挡住、打不到的地方；山后看不到的海面会变暗。飞机从空中看，不受山的影响；雷达、水听和听音器能隔山发现敌舰；双方相距 2 km 以内时也一定能互相发现。攻击的目标被山挡住时，战舰会自动绕到能开火的位置。": [
-": high ground blocks the view of surface ships, shells and anti-ship missiles; sandbars, ice floes and low islands do not. At short range shells fly flat and easily strike a hill. The longer the range, the steeper they fall and the more easily they clear it, so the closer a ship stays to the foot of a mountain, the safer it is. When a ship is selected, water with red stripes inside its gun range is what the hills keep it from hitting; water hidden behind a mountain turns dark. Aircraft look down from above and are not affected; radar, hydrophones and passive sonar find ships through mountains; and ships within 2 km always see each other. If a mountain covers the target you attack, your ship sails to a place from which it can fire.",
-"：高い山は、水上艦の視線、砲弾、対艦ミサイルを遮ります。砂州、流氷、低い島では遮れません。砲弾は近距離では低く飛ぶため山に当たりやすく、遠いほど急な角度で落ちるので山を越えやすくなります。つまり、山のふもとに近いほど安全です。艦を選ぶと、主砲の射程圏の中で山に遮られて届かない海面に赤い斜線が引かれます。山の向こうの見えない海面は暗くなります。航空機は上空から見るので山の影響を受けません。レーダー、ソナー、聴音機は山越しに敵艦を探知でき、2 km 以内の艦同士は必ず互いを発見します。攻撃目標が山に隠れているときは、撃てる位置まで自動で回り込みます。"
+": high ground blocks the view of surface ships, shells and anti-ship missiles; sandbars, ice floes and low islands do not. At short range shells fly flat and easily strike a hill. The longer the range, the steeper they fall and the more easily they clear it, so the closer a ship stays to the foot of a mountain, the safer it is. When a ship is selected, water with red stripes inside its gun range is what the hills keep it from hitting; water hidden behind a mountain turns dark. Aircraft look down from above and are not affected; radar, hydrophones and sonar find ships through mountains; and ships within 2 km always see each other. If a mountain covers the target you attack, your ship sails to a place from which it can fire.",
+"：高い山は、水上艦の視線、砲弾、対艦ミサイルを遮ります。砂州、流氷、低い島では遮れません。砲弾は近距離では低く飛ぶため山に当たりやすく、遠いほど急な角度で落ちるので山を越えやすくなります。つまり、山のふもとに近いほど安全です。艦を選ぶと、主砲の射程圏の中で山に遮られて届かない海面に赤い斜線が引かれます。山の向こうの見えない海面は暗くなります。航空機は上空から見るので山の影響を受けません。レーダー、ソナー、パッシブソナーは山越しに敵艦を探知でき、2 km 以内の艦同士は必ず互いを発見します。攻撃目標が山に隠れているときは、撃てる位置まで自動で回り込みます。"
 ],
 "{0}的目标被高山挡住，正在绕到能开火的位置": [
 "{0}: target behind a mountain, sailing to a place to fire from",
@@ -9242,5 +9242,365 @@
 "：房主可以在房间里打开「房间规则」，统一规定鱼雷和反舰导弹是手动还是自动发射、舰载机和损管由谁操作，限定舰船时代，设置每人最多舰船、地图大小和战斗节奏，以及是否允许潜艇、航母、布雷、舰长和升级。联机对战的速度固定，不能加快。其他玩家能看到全部规则；不符合规则的舰船会标红，换掉以后才能开始。规则会保存在房主的设备上，下次建房自动沿用。": [
 ": the host can open “Room rules” in the room to decide for everyone whether torpedoes and anti-ship missiles are launched by hand or automatically and how aircraft and damage control work, to limit the era of the ships, to set the maximum number of ships per player, the map size and the pace, and to allow or forbid submarines, carriers, minelaying, captains and upgrades. Online battles run at a fixed speed that cannot be raised. The other players see all the rules; ships that break them are marked in red and must be replaced before the battle can start. The rules are saved on the host's device and used again next time.",
 "：ホストはルームで「ルームのルール」を開き、魚雷と対艦ミサイルを手動にするか自動にするか、艦載機と応急修理の扱い、艦の時代、1人あたりの最大隻数、マップの広さ、戦闘のテンポを決められる。潜水艦、空母、機雷設置、艦長、強化を許可するかどうかも選べる。オンライン対戦の速度は固定で、速くすることはできない。ほかのプレイヤーもすべてのルールを確認でき、ルールに合わない艦は赤で表示され、入れ替えるまで開始できない。ルールはホストの端末に保存され、次回も使われる。"
+],
+"「更新公告」补全了从 1.0.0 开始的全部版本，点版本号可以展开查看。": [
+"The patch notes now cover every version since 1.0.0. Tap a version to open it.",
+"更新情報に 1.0.0 以降のすべてのバージョンを載せました。バージョン番号をタップすると開きます。"
+],
+"玩法没有变化，可以和 1.4.3 到 1.5.3 的版本一起联机。存档可以继续使用。": [
+"No changes to the game itself. Works online with versions 1.4.3 to 1.5.3. Your saved game carries over.",
+"ゲーム内容に変更はありません。バージョン 1.4.3 から 1.5.3 とオンラインで一緒に遊べます。セーブデータはそのまま使えます。"
+],
+"GitHub 网页版加入匿名人数统计：打开时每分钟报到一次，只发送每天更换的随机编号，以及你在主界面、战斗还是联机，不包含姓名和存档。": [
+"The GitHub web version takes part in an anonymous player count. Once a minute it sends a random number that changes every day and whether you are in the menu, in a battle or online, but never your name or saved game.",
+"GitHub のウェブ版で匿名の人数集計を始めました。1 分ごとに、毎日変わるランダムな番号と、メニュー・戦闘・オンラインのどれかだけを送ります。名前やセーブデータは含みません。"
+],
+"设置里新增「参与匿名人数统计」开关，可以关掉。浏览器开启了全局隐私控制（GPC）时默认关闭。": [
+"A new switch in the settings, “Take part in the anonymous player count”, turns this off. It is off by default if your browser uses Global Privacy Control (GPC).",
+"設定に「匿名の人数集計に参加する」を追加し、オフにできます。ブラウザーでグローバルプライバシーコントロール（GPC）が有効なら、最初からオフです。"
+],
+"联机服务器新增人数页面，可以看到正在玩、战斗中和联机房间里的人数。": [
+"The online server has a new page that shows how many people are playing, in battles and in online rooms.",
+"オンライン用サーバーに、プレイ中・戦闘中・ルーム内の人数を見られるページを追加しました。"
+],
+"可以和 1.4.0 版本一起联机。存档可以继续使用。": [
+"Works online with version 1.4.0. Your saved game carries over.",
+"バージョン 1.4.0 とオンラインで一緒に遊べます。セーブデータはそのまま使えます。"
+],
+"新增 80 艘战舰，总数 273 艘。每艘都有单独的模型、数据和说明。": [
+"80 new ships, 273 in total. Each has its own model, stats and description.",
+"新しい艦を 80 隻追加し、合計 273 隻になりました。どの艦にも専用のモデル、データ、説明があります。"
+],
+"新增 8 个国家：荷兰、波兰、瑞典、加拿大、澳大利亚、西班牙、韩国、印度，在船坞里归入「其他国家」。": [
+"8 new nations: the Netherlands, Poland, Sweden, Canada, Australia, Spain, South Korea and India. In the Dockyard they are under “Other nations”.",
+"新しい国を 8 か国追加しました：オランダ、ポーランド、スウェーデン、カナダ、オーストラリア、スペイン、韓国、インド。ドックでは「その他の国」に入っています。"
+],
+"新增 15 张地图，总数 35 张。11 张参照真实海域，例如巽他海峡、夏威夷群岛、渤海海峡、斯卡帕湾；4 张是虚构地形：石林海湾、河口沙洲、四岬内海、浮冰海域。": [
+"15 new maps, 35 in total. 11 follow real waters, such as the Sunda Strait, the Hawaiian Islands, the Bohai Strait and Scapa Flow; 4 are invented: Karst Bay, River Delta, Four Capes and Pack Ice.",
+"新しいマップを 15 枚追加し、合計 35 枚になりました。11 枚はスンダ海峡、ハワイ諸島、渤海海峡、スカパ・フローなど実在の海域をもとにし、4 枚は架空の地形（奇岩の湾、河口の砂州、四つの岬、流氷の海）です。"
+],
+"新增石灰岩石林、浑浊河口、秋林三种地貌。": [
+"Three new landscapes: limestone towers, a muddy river mouth and autumn forest.",
+"石灰岩の奇岩、濁った河口、秋の森という 3 種類の景色を追加しました。"
+],
+"随机任务、每日挑战和电脑舰队也会用到新地图和新战舰。": [
+"Random missions, the daily challenge and computer fleets also use the new maps and ships.",
+"ランダム任務、デイリーチャレンジ、コンピューターの艦隊にも新しいマップと艦が登場します。"
+],
+"海岸线地图的生成速度更快，超大型地图上更明显。": [
+"Coastline maps are generated faster, most noticeably at the extra large size.",
+"海岸線のあるマップの生成が速くなりました。超大型マップで特に効果があります。"
+],
+"联机时所有人都需要更新到 1.4.0。存档可以继续使用。": [
+"Online, everyone has to update to 1.4.0. Your saved game carries over.",
+"オンラインでは全員が 1.4.0 に更新する必要があります。セーブデータはそのまま使えます。"
+],
+"船坞新增搜索框：输入名称直接找战舰，不分舰种，中文、英文、日文名都可以。": [
+"The Dockyard has a search box: type a name to find a ship of any type. Chinese, English and Japanese names all work.",
+"ドックに検索欄を追加しました。名前を入れると、艦種に関係なく艦を探せます。中国語、英語、日本語の名前に対応しています。"
+],
+"船坞新增「特色筛选」，按国家特色、装备和时代筛选，可以同时选几项。另有「全部」分类，一次看到所有舰种。": [
+"“Features” in the Dockyard filters by national trait, equipment and era, several at once. “All” shows every ship type together.",
+"ドックに「特色で絞り込み」を追加しました。国ごとの特色、装備、時代を同時にいくつでも選べます。「すべて」では全艦種をまとめて表示します。"
+],
+"最大放大倍率提高：手机上约为原来的 6 倍，电脑上约为 2–3 倍。": [
+"You can zoom in much further: about 6 times as far on phones and 2–3 times as far on computers.",
+"最大ズームが大きくなりました。スマートフォンでは以前の約 6 倍、パソコンでは約 2～3 倍です。"
+],
+"战舰放大后能看到更多细节，例如甲板接缝、栏杆、舱口、桅杆和索具；停在甲板上和飞行中的飞机也更细致。": [
+"Ships show more detail up close, such as deck planks, railings, hatches, masts and rigging. Aircraft on deck and in the air are more detailed too.",
+"艦を拡大すると、甲板の継ぎ目、手すり、ハッチ、マスト、索具などの細部が見えます。甲板上や飛行中の航空機も細かくなりました。"
+],
+"炮弹按弹种区分外形；鱼雷、导弹、爆炸、水柱和火灾重新绘制。": [
+"Shells look different for each ammunition type. Torpedoes, missiles, explosions, water columns and fires were redrawn.",
+"砲弾は弾種ごとに形が変わりました。魚雷、ミサイル、爆発、水柱、火災も描き直しました。"
+],
+"海面有了波纹、白浪和拍岸浪；陆地上能看到树木、岩石、村庄和道路。设备较慢时会自动省略部分细节。": [
+"The sea has ripples, whitecaps and surf, and the land has trees, rocks, villages and roads. Slow devices leave out some of the detail automatically.",
+"海面にさざ波、白波、岸に寄せる波が、陸地に木、岩、村、道が見えるようになりました。動作の遅い端末では一部の細部を自動で省きます。"
+],
+"可以和 1.3.1 版本一起联机，不能和更早的版本联机。存档可以继续使用。": [
+"Works online with version 1.3.1, but not with earlier versions. Your saved game carries over.",
+"バージョン 1.3.1 とオンラインで一緒に遊べます。それより前のバージョンとは遊べません。セーブデータはそのまま使えます。"
+],
+"每张地图上，每一方的出生点附近都有一个港口补给点，海图和小地图上用船锚标出。所有模式都有。": [
+"Every map has a harbour near each side's starting point, marked with an anchor on the map and minimap. It is there in every mode.",
+"どのマップにも、各陣営の出発地点の近くに補給できる港ができました。マップとミニマップでは錨で示されます。すべてのモードにあります。"
+],
+"战舰开进圈内，每秒恢复 1% 的最大血量，火灾、进水和部件损伤也会更快排除。挨打后要等 6 秒才能继续补给；弹药不会补充。": [
+"Inside the circle a ship regains 1% of its maximum HP per second, and fires, flooding and damaged parts are dealt with faster. After a hit, resupply waits 6 seconds. Ammunition is not refilled.",
+"円の中では毎秒最大 HP の 1% が回復し、火災、浸水、部位の損傷も早く直ります。被弾すると 6 秒間は補給が止まります。弾薬は補充されません。"
+],
+"航母在港口里还会补充后备飞机，全灭的中队也能重建；其他战舰的反潜直升机也能补充。": [
+"Carriers also refill their reserve aircraft there and can rebuild lost squadrons. Other ships get back their ASW helicopters.",
+"空母は港で予備機も補充でき、全滅した飛行隊も再建できます。ほかの艦の対潜ヘリも補充されます。"
+],
+"武器栏新增「回港」（快捷键 I），选中的战舰会自动开往己方港口；直接点港口也可以。": [
+"The weapon bar has a new “Harbour” button (key I) that sends the selected ships to your harbour. You can also tap the harbour itself.",
+"武器バーに「帰港」（I キー）を追加しました。選んだ艦が自軍の港へ向かいます。港を直接タップしてもかまいません。"
+],
+"电脑的受损战舰和飞机损失严重的航母，也会回自己的港口维修。难度越高，回港的次数越多。": [
+"The computer's damaged ships, and carriers that have lost many aircraft, return to their harbour as well, more often at higher difficulty.",
+"コンピューターの損傷した艦や、多くの航空機を失った空母も自分の港に戻って修理します。難易度が高いほど、よく戻ります。"
+],
+"联机人数较多时，队友战舰的位置更新不稳定。": [
+"In large online rooms the positions of teammates' ships were not updated steadily.",
+"人数の多いオンラインルームで、味方の艦の位置の更新が安定しませんでした。"
+],
+"联机时所有人都需要更新到 1.3.1。存档可以继续使用。": [
+"Online, everyone has to update to 1.3.1. Your saved game carries over.",
+"オンラインでは全員が 1.3.1 に更新する必要があります。セーブデータはそのまま使えます。"
+],
+"联机房间新增「对战方式」：混战（原来的玩法）、组队对战、合作。": [
+"Online rooms have a new setting, “Way of playing”: free-for-all (as before), team battle and co-op.",
+"オンラインのルームに「対戦形式」を追加しました：個人戦（これまでの遊び方）、チーム戦、協力。"
+],
+"组队对战：3–4 人分成 A、B 两队，从同一处出发，共享视野，不会互相误伤。": [
+"Team battle: 3–4 players form teams A and B. Teammates start side by side, share sight and can't hurt each other.",
+"チーム戦：3～4 人が A・B の 2 チームに分かれます。味方は同じ場所から出撃し、視界を共有し、誤射もありません。"
+],
+"合作：2–4 人一起对抗电脑舰队，房主选择难度和目标，例如歼灭敌舰、护航、坚守、猎潜。胜负都发银币和经验。": [
+"Co-op: 2–4 players fight a computer fleet together. The host picks the difficulty and the goal, such as sinking all enemies, escort, hold out or submarine hunt. You earn silver and XP whether you win or lose.",
+"協力：2～4 人でコンピューターの艦隊と戦います。ホストが難易度と、全滅、護衛、防衛、潜水艦狩りなどの目標を選びます。勝っても負けても銀貨と経験値がもらえます。"
+],
+"组队和合作中，投降或掉线的玩家，舰队由队友接管；自己的战舰全部沉没后，仍可以帮队友标记。": [
+"In team battles and co-op, a teammate takes over the fleet of a player who surrenders or drops out. After losing all your ships you can still place marks for your team.",
+"チーム戦と協力では、降伏または切断したプレイヤーの艦隊を味方が引き継ぎます。自分の艦が全滅しても、味方のためにマーカーを置けます。"
+],
+"地图标记：点「标记」（快捷键 O），选进攻、防守、集合、小心或侦察，再点海图放置。标在敌舰上就是集火，标记会跟着它移动。单机也能用。": [
+"Map marks: tap “Mark” (key O), choose attack, defend, gather, watch out or scout, then tap the map. A mark on an enemy ship means focus fire and follows it. Marks work in single-player too.",
+"マップマーカー：「マーカー」（O キー）から、攻撃、防衛、集合、注意、偵察を選び、マップをタップして置きます。敵艦に付けると集中攻撃の合図になり、艦と一緒に動きます。一人用でも使えます。"
+],
+"快捷信号：收到、需要支援、掩护我、后撤、谢谢、打得好等。点左上角的信号，镜头会跳到对应位置。": [
+"Quick signals: roger, need help, cover me, fall back, thanks, well played and more. Tap a signal at the top left to jump to where it came from.",
+"クイックシグナル：了解、支援を頼む、援護を頼む、後退しよう、ありがとう、ナイス！など。左上のシグナルをタップすると、その場所へカメラが移ります。"
+],
+"房主发来的异常数据可能让其他玩家的画面停住。": [
+"Faulty data from the host could freeze the picture of the other players.",
+"ホストから異常なデータが届くと、ほかのプレイヤーの画面が止まることがありました。"
+],
+"不能和更早的版本联机，所有人都需要更新到 1.3.0。存档可以继续使用。": [
+"Does not work online with earlier versions; everyone has to update to 1.3.0. Your saved game carries over.",
+"これより前のバージョンとはオンラインで遊べません。全員が 1.3.0 に更新する必要があります。セーブデータはそのまま使えます。"
+],
+"新增任务模式，分为「每日挑战」和「随机任务」。": [
+"New mode: Missions, with a “Daily challenge” and “Random missions”.",
+"新モード「ミッション」を追加しました。「デイリーチャレンジ」と「ランダム任務」があります。"
+],
+"随机任务：每次有三个任务可选，共八种，例如护航、突围、猎潜、对岸炮击。海图、天气和特殊条件随机组合，条件越多、难度越高，奖励越多。": [
+"Random missions: three to choose from at a time, of eight kinds, such as escort, breakout, submarine hunt and shore bombardment. Map, weather and special conditions are mixed at random; more conditions and a higher difficulty pay more.",
+"ランダム任務：一度に 3 つから選べます。護衛、包囲突破、潜水艦狩り、対地砲撃など全 8 種類です。マップ、天候、特別条件はランダムに組み合わされ、条件が多く難易度が高いほど報酬が増えます。"
+],
+"每日挑战：每天 0 点更换，所有人同一天的舰队、敌人和海图都相同，不需要解锁战舰。每天三颗星，周末更难，奖励是 1.5 倍；连续完成另有奖励。": [
+"Daily challenge: changes at midnight, and everyone gets the same fleet, enemies and map that day, with no ships to unlock. Three stars a day; weekends are harder and pay 1.5 times as much. Completing it day after day earns a bonus.",
+"デイリーチャレンジ：毎日 0 時に入れ替わり、その日は全員が同じ艦隊、敵、マップで挑みます。艦の解放は不要です。1 日に星 3 つ。週末は難しく、報酬は 1.5 倍です。連続で達成するとボーナスもあります。"
+],
+"对岸炮击任务有海岸炮台：固定在岸边，鱼雷对它无效。": [
+"Shore bombardment has coastal batteries: they stand on the shore, and torpedoes can't harm them.",
+"対地砲撃には沿岸砲台が登場します。岸に固定されていて、魚雷は効きません。"
+],
+"目标长时间没被发现时，侦察机会报告它的大致位置。": [
+"If the target stays hidden for long, a scout plane reports its approximate position.",
+"目標が長い間見つからないと、偵察機がおおよその位置を知らせます。"
+],
+"潜艇在鱼雷被禁用时追击敌舰，会让战斗卡住。": [
+"A submarine chasing an enemy while torpedoes were disabled froze the battle.",
+"魚雷が使えない条件で潜水艦が敵艦を追うと、戦闘が止まることがありました。"
+],
+"任务失败时，结算画面没有写明失败原因。": [
+"The result screen did not say why a mission had failed.",
+"任務に失敗したとき、結果画面に理由が表示されませんでした。"
+],
+"可以和 1.2.1 到 1.2.3 的版本一起联机。存档可以继续使用。": [
+"Works online with versions 1.2.1 to 1.2.3. Your saved game carries over.",
+"バージョン 1.2.1 から 1.2.3 とオンラインで一緒に遊べます。セーブデータはそのまま使えます。"
+],
+"新增「我的舰队」页面：舰船、编队、导弹和舰长都移到这里，主界面只显示舰队摘要。": [
+"New page “My fleet”: ships, line-up, missiles and captains moved there, and the main menu shows only a summary of your fleet.",
+"「マイ艦隊」ページを追加しました。艦、編成、ミサイル、艦長はすべてここに移り、メイン画面には艦隊の概要だけが表示されます。"
+],
+"船坞里的战舰和舰长先显示一行，点开再看详细数据，点「+」直接加入舰队。": [
+"Ships and captains in the Dockyard take one line each. Tap to see the details, or tap “+” to add a ship to your fleet.",
+"ドックの艦と艦長は 1 行で表示し、タップすると詳しいデータが開きます。「+」でそのまま艦隊に加えられます。"
+],
+"主界面重排：难度、海图、天气等设置改成小方块，点一下再选。手机上每个模式从约 26 屏缩短到约 1 屏。": [
+"The main menu was rearranged: difficulty, map, weather and other settings are now small tiles you tap to change. On phones each mode went from about 26 screens to about one.",
+"メイン画面を並べ替えました。難易度、マップ、天候などは小さなタイルになり、タップして選びます。スマートフォンでは各モードが約 26 画面分から約 1 画面分に短くなりました。"
+],
+"游戏说明移到单独的窗口，按主题分组。": [
+"“How to play” moved to its own window and is grouped by topic.",
+"「遊び方」を別のウィンドウに移し、テーマごとにまとめました。"
+],
+"剧情模式在手机上用关卡编号选择，双方兵力可以展开查看。": [
+"On phones, campaign missions are picked by number, and the forces of both sides can be unfolded.",
+"スマートフォンのキャンペーンはミッション番号で選べるようになり、両軍の戦力は開いて確認できます。"
+],
+"舰队超出预算或不符合房间规则时，舰队摘要会用红字提示。": [
+"The fleet summary turns red when the fleet is over budget or breaks the room rules.",
+"艦隊が予算を超えたりルームのルールに合わなかったりすると、概要に赤い文字で表示されます。"
+],
+"可以和 1.2.1、1.2.2 版本一起联机。存档可以继续使用。": [
+"Works online with versions 1.2.1 and 1.2.2. Your saved game carries over.",
+"バージョン 1.2.1、1.2.2 とオンラインで一緒に遊べます。セーブデータはそのまま使えます。"
+],
+"取消战舰名称前的呼号，只保留舰名，例如「长风号俾斯麦」改为「俾斯麦」。编队列表、战斗消息和战报都已改。": [
+"Call signs in front of ship names are gone; only the ship's own name remains, for example “Bismarck”. This applies to the line-up, battle messages and reports.",
+"艦名の前に付いていた呼び名をなくし、「ビスマルク」のように艦名だけにしました。編成、戦闘中のメッセージ、戦闘レポートのすべてに反映しています。"
+],
+"编队里的舰长选单在手机上超出屏幕，日语界面最明显。": [
+"The captain menu in the line-up ran off the screen on phones, most of all in Japanese.",
+"編成の艦長メニューがスマートフォンの画面からはみ出していました。日本語で特に目立ちました。"
+],
+"可以和 1.2.1 版本一起联机，不能和更早的版本联机。存档可以继续使用。": [
+"Works online with version 1.2.1, but not with earlier versions. Your saved game carries over.",
+"バージョン 1.2.1 とオンラインで一緒に遊べます。それより前のバージョンとは遊べません。セーブデータはそのまま使えます。"
+],
+"反潜直升机：40 艘冷战和现代的战舰带有 1–3 架。发现潜艇后自动起飞，投下追踪潜艇的鱼雷；也可以手动派去搜索。敌方舰队也会使用。": [
+"ASW helicopters: 40 Cold War and modern ships carry 1–3. They take off when a submarine is found and drop torpedoes that home in on it. You can also send them out to search by hand. Enemy fleets use them too.",
+"対潜ヘリ：冷戦期と現代の艦 40 隻が 1～3 機を搭載します。潜水艦を見つけると自動で発艦し、追尾魚雷を投下します。手動で捜索に出すこともできます。敵艦隊も使います。"
+],
+"详细战报：战斗后选出最佳战舰，并列出双方每艘船的伤害、命中率、侦察、击沉和每种武器的数据。": [
+"Battle report: after a battle the best ship is chosen, and you can see the damage, accuracy, spotting, kills and weapon figures of every ship on both sides.",
+"戦闘レポート：戦闘後に最優秀艦を選び、両軍のすべての艦のダメージ、命中率、索敵、撃沈数と武器ごとのデータを表示します。"
+],
+"潜艇会去躲避打不到自己的普通鱼雷，现在只躲避直升机投下的鱼雷。": [
+"Submarines dodged ordinary torpedoes that could not hit them. Now they dodge only those dropped by helicopters.",
+"潜水艦が、自分には当たらない通常の魚雷まで避けていました。ヘリが投下した魚雷だけを避けるようにしました。"
+],
+"联机房间里有人版本不同时，按钮误写成「房间已满」。": [
+"When players in a room had different versions, the button wrongly said that the room was full.",
+"ルームにバージョンの違う人がいると、ボタンに誤って満員と表示されていました。"
+],
+"不能和更早的版本联机，所有人都需要更新到 1.2.1。存档可以继续使用。": [
+"Does not work online with earlier versions; everyone has to update to 1.2.1. Your saved game carries over.",
+"これより前のバージョンとはオンラインで遊べません。全員が 1.2.1 に更新する必要があります。セーブデータはそのまま使えます。"
+],
+"新增 12 张参照真实海域的地图，总数 20 张，例如铁底湾、苏里高海峡、中途岛环礁、对马海峡、直布罗陀海峡。17 个剧情关卡改用对应的真实海域。": [
+"12 new maps based on real waters, 20 in total, such as Ironbottom Sound, Surigao Strait, Midway Atoll, the Tsushima Strait and the Strait of Gibraltar. 17 campaign missions now take place in the waters where they belong.",
+"実在の海域をもとにしたマップを 12 枚追加し、合計 20 枚になりました。アイアンボトム・サウンド、スリガオ海峡、ミッドウェー環礁、対馬海峡、ジブラルタル海峡などです。キャンペーンの 17 のミッションも、それぞれ実際の海域で戦うようになりました。"
+],
+"新增 18 位舰长，总数 29 位，例如东乡平八郎、邓世昌、威利斯·李。新增损管、技能冷却、潜航、操舵四种效果。": [
+"18 new captains, 29 in total, among them Tōgō Heihachirō, Deng Shichang and Willis A. Lee. Four new effects: repair, cooldowns, diving and steering.",
+"艦長を 18 人追加し、合計 29 人になりました。東郷平八郎、鄧世昌、ウィリス・リーなどです。応急修理、再使用時間、潜航、操舵の 4 つの効果も加わりました。"
+],
+"联机房间规则：房主可以规定武器是手动还是自动、舰船时代、每人最多舰船数、地图大小等，不符合规则的舰队不能开战。": [
+"Room rules for online play: the host can decide whether weapons are manual or automatic, the era of the ships, the maximum number of ships per player, the map size and more. Fleets that break the rules cannot start.",
+"オンラインのルームのルール：武器を手動にするか自動にするか、艦の時代、1 人あたりの最大隻数、マップの広さなどをホストが決められます。ルールに合わない艦隊では開始できません。"
+],
+"战舰进入战斗时不再带编号，编队以后才显示编队的数字。手机上点武器栏的「编队」，电脑上按 Ctrl 加数字键。": [
+"Ships no longer start a battle with a number; a number appears once you put them in a group. Tap “Group” in the weapon bar on phones, or press Ctrl and a number key on computers.",
+"艦は戦闘開始時に番号を持たなくなり、グループに入れると番号が表示されます。スマートフォンでは武器バーの「グループ」、パソコンでは Ctrl と数字キーを使います。"
+],
+"日语界面把约 200 条不常用的说法换成常用的。": [
+"About 200 uncommon expressions in the Japanese version were replaced with everyday ones.",
+"日本語版で、あまり使われない言い回しを約 200 か所、ふだん使われる言葉に直しました。"
+],
+"峡湾地图有时会把某个出生点完全围住，那位玩家的舰队开不出去。": [
+"The Fjords map sometimes closed off a starting point completely, so that player's fleet could not leave.",
+"フィヨルドのマップで出発地点が完全に囲まれ、そのプレイヤーの艦隊が出られないことがありました。"
+],
+"敌方舰队远距离移动时，容易贴着岛屿卡住。": [
+"Enemy fleets easily got stuck against islands on long trips.",
+"敵艦隊が長い距離を移動するとき、島に引っかかって止まりやすくなっていました。"
+],
+"战舰起火的文字在英语和日语界面里一直显示中文。": [
+"The text for ships on fire was always shown in Chinese, even in English and Japanese.",
+"艦の火災の文字が、英語版と日本語版でも中国語のままでした。"
+],
+"游戏说明的列表在窄屏上被挤成两列。": [
+"On narrow screens the lists in “How to play” were squeezed into two columns.",
+"「遊び方」のリストが、幅の狭い画面で 2 列に押し込まれていました。"
+],
+"不能和更早的版本联机，所有人都需要更新到 1.2.0。存档可以继续使用。": [
+"Does not work online with earlier versions; everyone has to update to 1.2.0. Your saved game carries over.",
+"これより前のバージョンとはオンラインで遊べません。全員が 1.2.0 に更新する必要があります。セーブデータはそのまま使えます。"
+],
+"新增 87 艘战舰，总数 193 艘：二战 41 艘，冷战 28 艘，现代旗舰 18 艘。每艘都有单独的模型和说明。": [
+"87 new ships, 193 in total: 41 from WWII, 28 from the Cold War and 18 modern flagships. Each has its own model and description.",
+"新しい艦を 87 隻追加し、合計 193 隻になりました。第二次大戦 41 隻、冷戦 28 隻、現代の旗艦 18 隻です。どの艦にも専用のモデルと説明があります。"
+],
+"二战战舰用银币解锁，现代旗舰按军衔解锁。冷战战舰当时用黄金解锁，1.4.3 起改用银币。": [
+"WWII ships are unlocked with silver and modern flagships by rank. Cold War ships cost gold at the time and have cost silver since 1.4.3.",
+"第二次大戦の艦は銀貨で、現代の旗艦は階級で解放します。冷戦の艦は当時は金貨が必要でしたが、1.4.3 からは銀貨になりました。"
+],
+"30 艘新船带有本国特色，例如长矛鱼雷、半穿甲弹、引擎增压；14 艘新船可以布雷。": [
+"30 of the new ships have national traits, such as Long Lance torpedoes, SAP shells or engine boost, and 14 can lay mines.",
+"新しい艦のうち 30 隻はロングランス魚雷、半徹甲弾、エンジンブーストなどの国ごとの特色を持ち、14 隻は機雷を設置できます。"
+],
+"联机房间里有人的游戏版本不同时，会提示大家更新。": [
+"If someone in an online room has a different version, everyone is asked to update.",
+"オンラインのルームにバージョンの違う人がいると、全員に更新を促します。"
+],
+"用同等点数的模拟对战检查了全部新船，调整了其中 14 艘偏弱的船。": [
+"All new ships were tested in simulated battles at equal points, and 14 weak ones were adjusted.",
+"新しい艦をすべて同じポイントの模擬戦で確かめ、弱めだった 14 隻を調整しました。"
+],
+"不能和更早的版本联机，所有人都需要更新到 1.1.0。存档可以继续使用。": [
+"Does not work online with earlier versions; everyone has to update to 1.1.0. Your saved game carries over.",
+"これより前のバージョンとはオンラインで遊べません。全員が 1.1.0 に更新する必要があります。セーブデータはそのまま使えます。"
+],
+"根据玩家反馈，鱼雷伤害按被击中的舰种调整：战列舰 ×1.5，航母 ×1.3，巡洋舰不变，驱逐舰和潜艇 ×0.75。鱼雷机的鱼雷也一样。": [
+"Following player feedback, torpedo damage now depends on the ship type that is hit: battleships ×1.5, carriers ×1.3, cruisers unchanged, destroyers and submarines ×0.75. The same goes for torpedoes dropped by aircraft.",
+"プレイヤーの声を受けて、魚雷のダメージを命中した艦種ごとに変えました。戦艦 ×1.5、空母 ×1.3、巡洋艦は変わらず、駆逐艦と潜水艦 ×0.75。雷撃機の魚雷も同じです。"
+],
+"鱼雷防护最多减少 40% 伤害。大和从 55%、杰拉尔德·R·福特从 42% 降到 40%。": [
+"Torpedo protection reduces damage by 40% at most. Yamato went from 55% and Gerald R. Ford from 42% down to 40%.",
+"魚雷防御によるダメージ軽減は最大 40% になりました。大和は 55% から、ジェラルド・R・フォードは 42% から 40% に下がりました。"
+],
+"战舰卡片和导弹卡片上的伤害改为每发的实际数值，并列出鱼雷对各舰种的伤害。": [
+"Ship and missile cards show the actual damage per hit and list torpedo damage for each ship type.",
+"艦とミサイルのカードに、1 発ごとの実際のダメージと、艦種ごとの魚雷のダメージを表示するようにしました。"
+],
+"联机服务器设为默认地址，打开游戏就能联机，不用自己填写。": [
+"The online server is now set by default, so you can play online straight away without typing in an address.",
+"オンライン用サーバーが最初から設定され、アドレスを入力しなくてもすぐにオンラインで遊べるようになりました。"
+],
+"联机服务器休眠时，游戏会自动唤醒它并显示等待时间，也可以取消。": [
+"If the online server is asleep, the game wakes it up and shows how long the wait has been. You can also cancel.",
+"オンライン用サーバーが休止しているときは、ゲームが自動で起動して待ち時間を表示します。キャンセルもできます。"
+],
+"在房间里等待时掉线，会自动重新连接并回到原来的房间。": [
+"If you lose the connection while waiting in a room, the game reconnects and returns you to the same room.",
+"ルームで待っている間に切断されても、自動で接続し直して元のルームに戻ります。"
+],
+"服务器地址可以直接粘贴 https:// 网址，会自动换成正确的写法。": [
+"You can paste an https:// link as the server address, and it is converted to the right form.",
+"サーバーのアドレスには https:// の URL をそのまま貼り付けられます。正しい形に自動で直します。"
+],
+"玩法和数值没有变化。": [
+"No changes to the game itself or its numbers.",
+"ゲーム内容と数値に変更はありません。"
+],
+"第一个正式版本：106 艘战舰，9 个国家，5 套编队方案，战舰升级，11 位舰长，美国海军军衔等级。": [
+"The first official version: 106 ships from 9 nations, 5 saved line-ups, ship upgrades, 11 captains and ranks modelled on the US Navy.",
+"最初の正式バージョンです。9 か国の 106 隻、5 つの編成プラン、艦の強化、11 人の艦長、アメリカ海軍の階級を収録しました。"
+],
+"人机对战、剧情模式（38 关）、沙盒模式（最多 40 对 40）、2–4 人联机对战。": [
+"Battles against the computer, a campaign of 38 missions, a sandbox with up to 40 against 40, and online battles for 2–4 players.",
+"コンピューターとの対戦、全 38 ミッションのキャンペーン、最大 40 対 40 のサンドボックス、2～4 人のオンライン対戦。"
+],
+"8 张地图、4 种地图大小、昼夜和天气、水雷、部件损伤与损管、占领据点。": [
+"8 maps in 4 sizes, time of day and weather, mines, damaged parts and repairs, and capture points.",
+"4 つの広さから選べる 8 枚のマップ、時刻と天候、機雷、部位の損傷と応急修理、拠点占領。"
+],
+"手动操控鱼雷、导弹和舰载机，多段移动，自定义快捷键，音效和音乐。": [
+"Manual control of torpedoes, missiles and aircraft, multi-point routes, custom keys, sound effects and music.",
+"魚雷、ミサイル、艦載機の手動操作、複数地点への移動、ショートカットキーの変更、効果音と音楽。"
+],
+"支持中文、英文、日文。": [
+"Available in Chinese, English and Japanese.",
+"中国語、英語、日本語に対応しています。"
+],
+"发布前修复：联机对战途中断线或服务器关闭时，双方会停在一场不会结束的战斗里。": [
+"Fixed before release: after a lost connection or a server shutdown, both sides were stuck in an online battle that never ended.",
+"公開前に修正：オンライン対戦中に切断したりサーバーが止まったりすると、両者が終わらない戦闘に取り残されていました。"
+],
+"发布前修复：联机对战中没有菜单，无法退出。": [
+"Fixed before release: online battles had no menu, so you could not leave them.",
+"公開前に修正：オンライン対戦中にメニューがなく、退出できませんでした。"
+],
+"发布前修复：联机时的攻击提示用了房主的语言。": [
+"Fixed before release: attack messages online appeared in the host's language.",
+"公開前に修正：オンラインの攻撃メッセージがホストの言語で表示されていました。"
 ]
 }
