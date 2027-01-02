@@ -9174,5 +9174,73 @@
 "驱逐舰的深水炸弹重做：不开水听就能听到下潜潜艇的距离从 3 km 提高到 5 km（二战）、6.5 km（冷战）和 7.5 km（现代），进入射程后自动投放；射程从约 2.8 km 提高到 3.5、5 和 6 km；一组从 3 枚增加到 6、8 和 10 枚，单枚伤害相应降低。": [
 "Destroyers have new depth charges. Without hydrophones they now hear submerged submarines within 5 km (WWII), 6.5 km (Cold War) or 7.5 km (modern) instead of 3 km, and drop automatically once in range. The range grows from about 2.8 km to 3.5, 5 and 6 km, and a pattern has 6, 8 or 10 charges instead of 3, each with less damage.",
 "駆逐艦の爆雷を作り直しました。ソナーを使わずに潜航中の潜水艦を探知できる距離が3 kmから5 km（第二次大戦）、6.5 km（冷戦）、7.5 km（現代）に伸び、射程に入ると自動で投下します。射程は約2.8 kmから3.5、5、6 kmに、1回の投下数は3発から6、8、10発に増え、その分1発の威力は下がりました。"
+],
+"可以和 1.4.3 到 1.5.2 的版本一起联机，山的遮挡和固定速度以房主的版本为准。段位和存档继续使用。": [
+"Works online with versions 1.4.3 to 1.5.2; the mountain rules and the fixed speed depend on the host's version. Your rank and saved game carry over.",
+"バージョン 1.4.3 から 1.5.2 とオンラインで一緒に遊べます。山の遮蔽と固定速度はホストのバージョンに従います。ランクとセーブデータはそのまま使えます。"
+],
+"高山会挡住水面舰艇的视线，炮弹会打在山坡上。沙洲、浮冰和低矮的岛屿挡不住。": [
+"Mountains now block the view of surface ships, and shells strike the hillside. Sandbars, ice floes and low islands block nothing.",
+"高い山が水上艦の視線を遮り、砲弾は山腹に当たるようになりました。砂州、流氷、低い島では遮れません。"
+],
+"炮弹弹道改为近距离平直、远距离落角大。远处的炮弹可以越过山顶，躲得离山脚越近越安全。": [
+"Shells now fly flat at short range and fall steeply at long range. Long shots can clear a mountain, so the closer you stay to its foot, the safer you are.",
+"砲弾の弾道は、近距離では低く、遠距離では急角度で落ちるようになりました。遠くからの砲弾は山を越えられるので、ふもとに近いほど安全です。"
+],
+"飞机不受山的影响；雷达、水听和听音器仍能隔山发现敌舰；双方相距 2 km 以内时一定能互相发现。": [
+"Aircraft are not affected by mountains. Radar, hydrophones and passive sonar still find ships behind them, and ships within 2 km always see each other.",
+"航空機は山の影響を受けません。レーダー、ソナー、聴音機は山越しに敵艦を探知でき、2 km 以内の艦同士は必ず互いを発見します。"
+],
+"反舰导弹可以飞过沙洲和低矮的陆地，只有高山能挡住；以前碰到任何陆地都会爆炸。": [
+"Anti-ship missiles fly over sandbars and low land; only mountains stop them. Before, they exploded on any land.",
+"対艦ミサイルは砂州や低い陸地を飛び越え、高い山だけが遮ります。以前は陸地に触れると必ず爆発していました。"
+],
+"选中战舰时，主炮射程圈里打不到的海面画上红色斜线；山后看不到的海面会变暗；攻击路线被山挡住的地方画出红叉。": [
+"When a ship is selected, water inside its gun range that it cannot hit is marked with red stripes. Water hidden behind a mountain turns dark, and a red cross marks where a mountain blocks the line of attack.",
+"艦を選ぶと、主砲の射程圏の中で届かない海面に赤い斜線が引かれます。山の向こうの見えない海面は暗くなり、攻撃の線が山に遮られる場所には赤い×印が付きます。"
+],
+"下令攻击后，如果目标被山挡住，战舰会自动绕到能开火的位置，舰艇卡片上显示「被山挡住」。电脑的战舰也会这样走位。": [
+"If a mountain covers the target of an attack order, the ship sails to a place from which it can fire, and its card shows “Blocked by hill”. Ships of the computer do the same.",
+"攻撃命令の目標が山に隠れているときは、撃てる位置まで自動で回り込み、艦のカードに「山に遮蔽」と表示されます。コンピューターの艦も同じように動きます。"
+],
+"自动发射鱼雷前会先看中间有没有陆地，不再把鱼雷打到岸上。": [
+"Before firing torpedoes automatically, ships check for land in between and no longer waste them on the shore.",
+"魚雷を自動で発射する前に途中の陸地を確認し、岸に撃ち込まなくなりました。"
+],
+"段位赛的钻石 3、大师 4、宗师 2 级，敌方的苏联和俄罗斯舰队比相邻级别难得多，减弱了一些。": [
+"On the ladder, the Soviet and Russian fleets of Diamond 3, Master 4 and Grandmaster 2 were far harder than the levels around them and are now weaker.",
+"ランク戦のダイヤモンド 3、マスター 4、グランドマスター 2 の敵（ソ連・ロシア艦隊）が前後の級よりかなり強かったため、少し弱くしました。"
+],
+"联机对战的速度固定，取消倍速按钮和房间规则里的「允许房主加速」。房间的战斗节奏最快为默认的「慢」，不能再选「原速」。单人模式不变。": [
+"Online battles run at a fixed speed. The speed button and the room rule “Host may speed up” are gone, and the battle pace of a room can no longer be set faster than the default “Slow”. Single-player modes are unchanged.",
+"オンライン対戦の速度は固定になりました。倍速ボタンとルームルールの「ホストの早送り」を廃止し、ルームの戦闘のテンポは初期設定の「遅め」より速くできません。一人用モードは変わりません。"
+],
+"地图越大，接敌越慢。单人模式可以用右上角的倍速按钮加速到 4×，联机时速度固定。": [
+"Bigger maps mean slower contact. In single-player modes the speed button at the top right goes up to 4×; online battles run at a fixed speed.",
+"マップが広いほど、敵と出会うまで時間がかかります。一人用モードでは右上の倍速ボタンで 4× まで加速できます。オンラインでは速度は固定です。"
+],
+"目标被高山挡住，导弹没有发射": [
+"A mountain covers the target; no missile launched",
+"目標が山に隠れているため、ミサイルは発射しませんでした"
+],
+"被山挡住": [
+"Blocked by hill",
+"山に遮蔽"
+],
+"高山与掩护": [
+"Mountains and cover",
+"山と遮蔽"
+],
+"：高山会挡住水面舰艇的视线、炮弹和反舰导弹；沙洲、浮冰和低矮的岛屿挡不住。炮弹近距离飞得平，容易打在山上；离得越远落角越大，越能越过山顶，所以离山脚越近越安全。选中战舰时，主炮射程圈里画着红色斜线的海面就是被山挡住、打不到的地方；山后看不到的海面会变暗。飞机从空中看，不受山的影响；雷达、水听和听音器能隔山发现敌舰；双方相距 2 km 以内时也一定能互相发现。攻击的目标被山挡住时，战舰会自动绕到能开火的位置。": [
+": high ground blocks the view of surface ships, shells and anti-ship missiles; sandbars, ice floes and low islands do not. At short range shells fly flat and easily strike a hill. The longer the range, the steeper they fall and the more easily they clear it, so the closer a ship stays to the foot of a mountain, the safer it is. When a ship is selected, water with red stripes inside its gun range is what the hills keep it from hitting; water hidden behind a mountain turns dark. Aircraft look down from above and are not affected; radar, hydrophones and passive sonar find ships through mountains; and ships within 2 km always see each other. If a mountain covers the target you attack, your ship sails to a place from which it can fire.",
+"：高い山は、水上艦の視線、砲弾、対艦ミサイルを遮ります。砂州、流氷、低い島では遮れません。砲弾は近距離では低く飛ぶため山に当たりやすく、遠いほど急な角度で落ちるので山を越えやすくなります。つまり、山のふもとに近いほど安全です。艦を選ぶと、主砲の射程圏の中で山に遮られて届かない海面に赤い斜線が引かれます。山の向こうの見えない海面は暗くなります。航空機は上空から見るので山の影響を受けません。レーダー、ソナー、聴音機は山越しに敵艦を探知でき、2 km 以内の艦同士は必ず互いを発見します。攻撃目標が山に隠れているときは、撃てる位置まで自動で回り込みます。"
+],
+"{0}的目标被高山挡住，正在绕到能开火的位置": [
+"{0}: target behind a mountain, sailing to a place to fire from",
+"{0}：目標が山の陰のため、撃てる位置へ回り込みます"
+],
+"：房主可以在房间里打开「房间规则」，统一规定鱼雷和反舰导弹是手动还是自动发射、舰载机和损管由谁操作，限定舰船时代，设置每人最多舰船、地图大小和战斗节奏，以及是否允许潜艇、航母、布雷、舰长和升级。联机对战的速度固定，不能加快。其他玩家能看到全部规则；不符合规则的舰船会标红，换掉以后才能开始。规则会保存在房主的设备上，下次建房自动沿用。": [
+": the host can open “Room rules” in the room to decide for everyone whether torpedoes and anti-ship missiles are launched by hand or automatically and how aircraft and damage control work, to limit the era of the ships, to set the maximum number of ships per player, the map size and the pace, and to allow or forbid submarines, carriers, minelaying, captains and upgrades. Online battles run at a fixed speed that cannot be raised. The other players see all the rules; ships that break them are marked in red and must be replaced before the battle can start. The rules are saved on the host's device and used again next time.",
+"：ホストはルームで「ルームのルール」を開き、魚雷と対艦ミサイルを手動にするか自動にするか、艦載機と応急修理の扱い、艦の時代、1人あたりの最大隻数、マップの広さ、戦闘のテンポを決められる。潜水艦、空母、機雷設置、艦長、強化を許可するかどうかも選べる。オンライン対戦の速度は固定で、速くすることはできない。ほかのプレイヤーもすべてのルールを確認でき、ルールに合わない艦は赤で表示され、入れ替えるまで開始できない。ルールはホストの端末に保存され、次回も使われる。"
 ]
 }

@@ -1,6 +1,6 @@
 // ---------- the battle in three dimensions: seen from above, tilted a little to the south, never turned ----------
 // world: x to the east, y up, z to the south (the y of the game), one unit = one unit of the game
-const TILT=22*Math.PI/180,CT=Math.cos(TILT),ST=Math.sin(TILT),TT=ST/CT,HMT=46;// HMT: height of a mountain with elevation 1
+const TILT=22*Math.PI/180,CT=Math.cos(TILT),ST=Math.sin(TILT),TT=ST/CT;
 const QL={high:{pr:1,sh:2048,tree:1,a2:.95,a1:1},mid:{pr:.85,sh:1024,tree:.75,a2:1.3,a1:1.25},low:{pr:.66,sh:0,tree:.45,a2:1e9,a1:2.2}};
 const B3=GL3={on:false,ready:false,q:'mid',err:'',cost:0,mapDirty:true};
 let rd,sc,cam3,sunL,UU,matS,matG,depS,NT3,envS,envRT=null,pmg,cvG,pk=1,lastPR=0;
@@ -97,7 +97,7 @@ vec2 wpos(){return uGO.xy+position.xz*uGO.z;}`;
  land=new THREE.Mesh(g,m);land.frustumCulled=false;land.receiveShadow=true;land.castShadow=false;landD=new THREE.MeshDepthMaterial({depthPacking:THREE.RGBADepthPacking});landD.customProgramCacheKey=()=>'landd';landD.onBeforeCompile=s=>{Object.assign(s.uniforms,UU,LU);s.vertexShader=s.vertexShader.replace('#include <common>','#include <common>\n'+VH).replace('#include <begin_vertex>','vec2 w0=wpos();vec3 transformed=vec3(w0.x,hgt(w0),w0.y);')};land.customDepthMaterial=landD;land.renderOrder=-1;sc.add(land)}
 function landTheme(){const T=MAP.th,S=(k,v)=>LU[k].value.copy(col3(v||[128,128,128]));S('uLow',T.low);S('uHigh',T.high);S('uSand',T.sand);S('uWet',T.wet);S('uTree',T.tree);S('uTreeH',T.treeHi);S('uRock',T.rock);S('uPeak',T.peak);S('uIce',T.ice||[214,230,240]);LU.uLP.value.set(T.rs,T.re,T.peak?T.pe:0,0);LU.uLF.value.set(T.tree?1:0,T===THEMES.desert?1:0,0,0);land.visible=IS.length>0}
 // height of the ground for things that stand on it
-const hgt3=(x,y)=>{const L=landK(x,y),r=gS(SG,x,y),e=gS(EG,x,y)*(L&&L.pt?.22:1),t=cl3(r/26,0,1),s=t*t*(3-2*t);if(L&&L.k===2)return sst(-6,5,r)*3.6-.6+(r>4?(vn(x/31,y/31)-.5)*1.6:0);const u=(x*.8+y*.6)/96,v=(y*.8-x*.6)/96,f=(a,b)=>1-Math.abs(2*vn(a,b)-1),R=f(u+7,v+7)*.62+f(u*2.3+31,v*2.3+31)*.28+f(u*5.1+3,v*5.1+3)*.10,am=L?L.pt?.3:Math.min(1,L.r/160):1;return e*HMT*(.35+.65*s)+(r>-17?.5:-1.2)+sst(14,210,r)*Math.min(1,e*1.5)*(R*R-.3)*52*sst(0,.16,am-.28)};
+// (hgt3 is part of the game's rules, because hills stop shells)
 // ---------- light follows the time of day and the weather ----------
 let envK=null;
 function envLight(){const E=ENV,K=[E.cr/255,E.cg/255,E.cb/255].map(v=>Math.pow(v,1.7)),l=E.l,d=[K[0],K[1],K[2]];UU.uGr.value.setRGB(...d);if(envK&&Math.abs(envK[0]-K[0])+Math.abs(envK[1]-K[1])+Math.abs(envK[2]-K[2])+Math.abs(envK[3]-E.r)<.03)return;envK=[...K,E.r];

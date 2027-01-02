@@ -56,7 +56,7 @@ B3.frame=(dt,sx,sy,U,vis,see,bat)=>{if(!B3.on)return;B3.thumbs();const t0=perfor
   for(let i=0;i<(far?3:7);i++){const q=(i/7+tt3*1.7)%1,d=(7+q*30)*u;LA.add(m.x-c*d,0,m.y-n*d-q*1.5,(.9+q*2.6)*u,0,.5*(1-q)*(1-q),hs3(i,3),i*2+q,.72,.73,.74)}}
  for(const b of BL){if(b.t<0)continue;const k=b.t/b.T,x=b.x0+(b.x1-b.x0)*k,y=b.y0+(b.y1-b.y0)*k;if(!vis(x,y,30))continue;const US=Math.max(U,nr?.62:0);
   if(b.bomb){const h=(1-k)*30,a=Math.atan2(b.y1-b.y0,b.x1-b.x0);putI(instS('torp',torpG,320,matS,0),x,2+h,y-h+(h+2)*TT,a,-.9*k-.2,0,US*.62,own(b)?1:0,.5);continue}
-  const H=Math.min(110,b.T*40),h=Math.sin(Math.PI*k)*H,a=Math.atan2(b.y1-b.y0-Math.PI*Math.cos(Math.PI*k)*H,b.x1-b.x0),r=(b.big?3.2:2.2)*US,o=own(b),c=o?(b.ap?[2.6,4.2,6]:b.sap?[6,2.7,.9]:[6,4.2,1.5]):[6.5,1.9,1.1],tl=Math.max(.15,Math.min(1,k*9))*r*(b.big?6:4.8);
+  const ar=b.H!=null,H=ar?b.H*TT:Math.min(110,b.T*40),h=ar?4*k*(1-k)*H:Math.sin(Math.PI*k)*H,a=Math.atan2(b.y1-b.y0-(ar?4*(1-2*k):Math.PI*Math.cos(Math.PI*k))*H,b.x1-b.x0),r=(b.big?3.2:2.2)*US,o=own(b),c=o?(b.ap?[2.6,4.2,6]:b.sap?[6,2.7,.9]:[6,4.2,1.5]):[6.5,1.9,1.1],tl=Math.max(.15,Math.min(1,k*9))*r*(b.big?6:4.8);
   LA.add(x-Math.cos(a)*tl*.9,0,y-h-Math.sin(a)*tl*.9,r*.55,4,.95,0,a,c[0],c[1],c[2],tl/(r*.55));LA.add(x,0,y-h,r*1.5,3,1,0,0,c[0]*1.3,c[1]*1.3,c[2]*1.3);LA.add(x,0,y-h,r*.5,3,1,0,0,12,11,9)}
  for(const f of FX){if(f.t<0||!vis(f.x,f.y,60)||!(f.o===1||!bat||inVis(f.x,f.y,200)))continue;fxOne(f,far)}
  for(const w of WK){if(w.w||!vis(w.x,w.y,20)||!(w.o===1||inVis(w.x,w.y)))continue;const k=w.t/w.T;LG3.add(w.x,.13,w.y,w.r*(1.1+k*2.4),5,(1-k)*.8,hs3(w.x|0,w.y|0),w.x%6,1,1,1)}

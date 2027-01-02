@@ -413,7 +413,7 @@ i.cw{font-style:normal;color:#ffd27a;font-weight:700}
     <div id="mapBox">
       <div data-op="cap"><div class="seg3" id="capMs" style="--n:2" role="group" aria-label="胜利条件"><button data-cm="0" aria-pressed="true">歼灭战<small>击沉全部敌舰</small></button><button data-cm="1" aria-pressed="false">占领据点<small>占点得分，先到目标积分获胜</small></button></div></div>
       <div data-op="map"><p class="hint2" id="mapNote"></p><div class="seg3 maps" id="maps" role="group" aria-label="海图"></div><h3 class="mh">历史海域 <small>按真实海岸线绘制</small></h3><div class="seg3 maps" id="mapsR" role="group" aria-label="历史海域"></div></div>
-      <div data-op="size"><div class="seg3 maps sizes" id="sizes" role="group" aria-label="地图大小"></div><p class="hint2">地图越大，接敌越慢；可以用右上角的倍速按钮加速到 4×。</p></div>
+      <div data-op="size"><div class="seg3 maps sizes" id="sizes" role="group" aria-label="地图大小"></div><p class="hint2">地图越大，接敌越慢。单人模式可以用右上角的倍速按钮加速到 4×，联机时速度固定。</p></div>
       <div data-op="envt"><div class="seg3 maps two" id="envT" role="group" aria-label="时间"></div></div>
       <div data-op="envw"><div class="seg3 maps" id="envW" role="group" aria-label="天气"></div><p class="hint2">选「随机」时，天气会在战斗中变化。夜间和大雾缩短侦察距离，暴风雨中舰载机无法起飞。</p></div>
       <div data-op="mf"><div class="seg3" id="mfs" role="group" aria-label="水雷区"></div><p class="hint2">预设的水雷对双方都有危险，靠近后才能发现。水听、飞机能提早发现，驱逐舰可以扫雷。</p></div>
@@ -459,7 +459,7 @@ i.cw{font-style:normal;color:#ffd27a;font-weight:700}
       <li><b>2V2 组队</b>：3–4 人分成 A、B 两队，在房间里点「换队」调整。队友从同一处出发，共享视野，不会互相误伤，地图上用不同颜色标出队友的战舰；每人只能指挥自己的舰队。自己的战舰全部沉没后，仍可以发信号帮助队友。有人投降或掉线时，他的舰队由队友接管。</li>
       <li><b>合作</b>：2–4 人一队对抗电脑舰队，房主选择难度和目标（歼灭、占领据点，或护航、坚守、对岸炮击等八种任务）。敌方总点数按所有玩家舰队的点数之和计算，人多敌舰也多。需要护送或守住的运输船，全队都能指挥。胜负都发银币和经验，难度越高越多。</li>
       <li><b>标记和信号</b>：点小地图下方的「标记」（快捷键 O），选进攻、防守、集合、小心或侦察，再点海图或小地图放置。点在已发现的敌舰上会标成集火目标，标记跟着它移动。电脑上按住 Alt 点敌舰直接标记集火，点海面标记集合。标记保留 1 分钟，每人最多 3 个。组队和合作时，全队都能看到标记，还能发「收到」「需要支援」等信号；点左上角的信号，镜头会跳到那里。混战时标记只有自己看得到。</li>
-      <li><b>房间规则</b>：房主可以在房间里打开「房间规则」，统一规定鱼雷和反舰导弹是手动还是自动发射、舰载机和损管由谁操作，限定舰船时代，设置每人最多舰船、地图大小和战斗节奏，以及是否允许潜艇、航母、布雷、舰长、升级和加速。其他玩家能看到全部规则；不符合规则的舰船会标红，换掉以后才能开始。规则会保存在房主的设备上，下次建房自动沿用。</li>
+      <li><b>房间规则</b>：房主可以在房间里打开「房间规则」，统一规定鱼雷和反舰导弹是手动还是自动发射、舰载机和损管由谁操作，限定舰船时代，设置每人最多舰船、地图大小和战斗节奏，以及是否允许潜艇、航母、布雷、舰长和升级。联机对战的速度固定，不能加快。其他玩家能看到全部规则；不符合规则的舰船会标红，换掉以后才能开始。规则会保存在房主的设备上，下次建房自动沿用。</li>
       <li><b>占领据点</b>：在「胜利条件」里选择，人机对战、沙盒和联机都能用。标准地图通常有 A、B、C 三个据点，大地图和多人联机有四到五个。战舰开进圈内约 25 秒就能占领，多艘一起更快；双方都在圈内时占领暂停，也不得分。每个据点每秒得 1 分，击沉敌舰也得分，先到目标积分的一方获胜；击沉全部敌舰同样获胜。潜航中的潜艇和飞机不能占点。点左上角的字母，镜头会跳到该据点。</li>
       <li><b>港口补给点</b>：每方出生点附近都有一个港口，海图和小地图上用船锚标出。战舰开进圈内，每秒恢复 1% 的最大血量，火灾、进水和部件损伤也会更快排除；航母还会补充后备飞机，再由后备飞机补满各中队。挨打后要等 6 秒才能继续补给，潜艇要先上浮。选中战舰后点武器栏的「回港」（快捷键 I），或直接点港口，就会开过去。敌舰不能使用你的港口，但电脑的受损战舰也会回它自己的港口维修。弹药不会补充。</li>
       <li><b>人机段位</b>：人机对战从黑铁 1 开始，依次是黑铁、青铜、白银、黄金、翡翠、白金、钻石、大师、宗师，每个段位 5 级，共 45 级。段位越高，你的编队能用的点数越多：黑铁 1,000 点，每升一个段位多 1,000 点，宗师 9,000 点；敌方舰队也跟着变大。每一级的敌方舰队是固定的：低段位只有几艘驱逐舰，白银以后有航母，白金以后是冷战舰船，宗师会同时出动多艘旗舰。取胜就解锁下一级，首次取胜另有银币奖励，打完第 5 级奖励更多；失败不会降级。点主界面的段位卡片可以重新挑战已通过的段位。</li>
@@ -497,6 +497,7 @@ i.cw{font-style:normal;color:#ffd27a;font-weight:700}
       <li><b>部件损伤</b>：命中位置决定损坏的部件。舰艉中弹容易卡住舵机，战舰几乎无法转向；舰体中部中弹会损坏引擎，航速减半；炮塔受损时主炮和鱼雷装填变慢。鱼雷和水雷还会造成进水，持续掉血并减速。损伤过一段时间会自行修复。</li>
       <li><b>损管</b>：点武器栏的「损管」（快捷键 P），立刻扑灭火灾、堵住进水、修好部件，之后 8 秒内不会再起火或进水，然后进入冷却。留给最危险的时候用；也可以在设置里打开「自动损管」。</li>
       <li><b>水雷</b>：部分驱逐舰、巡洋舰和潜艇能布雷（快捷键 K），边航行边沿航迹投放，己方战舰不会触发。敌方水雷靠近后才会显示，显示后战舰会自动绕开。驱逐舰打开「扫雷」（快捷键 J）后会减速，并逐个清除附近的水雷，包括还没发现的。</li>
+      <li><b>高山与掩护</b>：高山会挡住水面舰艇的视线、炮弹和反舰导弹；沙洲、浮冰和低矮的岛屿挡不住。炮弹近距离飞得平，容易打在山上；离得越远落角越大，越能越过山顶，所以离山脚越近越安全。选中战舰时，主炮射程圈里画着红色斜线的海面就是被山挡住、打不到的地方；山后看不到的海面会变暗。飞机从空中看，不受山的影响；雷达、水听和听音器能隔山发现敌舰；双方相距 2 km 以内时也一定能互相发现。攻击的目标被山挡住时，战舰会自动绕到能开火的位置。</li>
       <li><b>时间与天气</b>：夜间、大雾和雨天会缩短双方的侦察距离，也让炮火散布变大；雷达正在跟踪的目标不受散布影响，水听发现鱼雷的距离也不变。夜间着火的战舰更容易被发现。暴风雨中舰载机无法从航母起飞。</li>
       <li><b>海图</b>：共 20 张。通用海图 8 张：热带群岛岛屿多、适合伏击；珊瑚环礁的潟湖缺口适合埋伏；海峡是两岸大陆夹出的水道；峡湾中央横着山地，只有几条窄水道能穿过（3–4 人时变成十字形山地）；沙漠海湾的两道半岛之间是宽阔的中央水道；北极冰海散布冰岛和浮冰；开阔大洋几乎没有掩护；火山列岛中央的火山岛挡住直线航路。历史海域 12 张：铁底湾、苏里高海峡、塞班岛、特鲁克环礁、中途岛环礁、冲绳岛、对马海峡、丹麦海峡、多佛尔海峡、直布罗陀海峡、西西里海峡、马塔潘角，按真实海岸线绘制，其中几张旋转过方向，让双方都从开阔水面出发；剧情模式里对应的海战也在这些海图上进行。舰艇会自动绕开陆地寻路。</li>
     </ul></details>
@@ -691,7 +692,7 @@ function i18nDOM(){document.documentElement.lang=LANG==='zh'?'zh-CN':LANG;docume
  const w=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT),L=[];while(w.nextNode())L.push(w.currentNode);
  for(const n of L){if(n.parentElement&&n.parentElement.closest('[data-noi],script,style'))continue;const t=n.nodeValue.trim();if(t&&/[\u3400-\u9fff]/.test(t)){const r=T(t);if(r!==t)n.nodeValue=n.nodeValue.replace(t,r)}}
  for(const el of document.querySelectorAll('[aria-label],[placeholder]'))for(const a of['aria-label','placeholder']){const v=el.getAttribute(a);if(v&&/[\u3400-\u9fff]/.test(v))el.setAttribute(a,T(v))}}
-const $=id=>document.getElementById(id),VERSION='1.5.2';for(const e of document.querySelectorAll('.ver'))e.textContent='v'+VERSION;
+const $=id=>document.getElementById(id),VERSION='1.5.3';for(const e of document.querySelectorAll('.ver'))e.textContent='v'+VERSION;
 const cv=$('cv'),ctx=cv.getContext('2d'),mm=$('mm'),mx=mm.getContext('2d');
 let FK=12;const PI=Math.PI,TAU=PI*2,KM=60,KN=.85,RK=1.2,TK=.8,MV=.78;let WORLD=6000,WS=WORLD/4800,FN=WORLD/FK;
 const clamp=(v,a,b)=>v<a?a:v>b?b:v,rnd=(a,b)=>a+Math.random()*(b-a),hyp=Math.hypot;
@@ -707,7 +708,7 @@ const DK=.3;
 // torpedo damage by the class that is hit; torpedo protection never takes off more than TDRMAX
 const TKC={bb:1.5,cv:1.3,ca:1,dd:.75,ss:.75},TDRMAX=.4;
 // one factor slows everything (movement, reloads, timers) alike, so the balance stays the same
-const PACES=[['更慢',.5],['慢',.7],['原速',1]];let PACE=.7;
+const PACES=[['更慢',.5],['慢',.7],['原速',1]],PCMAX=1;let PACE=.7;
 const CD={dd:{n:'驱逐舰',acc:12,turn:.6,sdet:2.5,son:3,sp:30,size:'小型'},ca:{n:'巡洋舰',acc:8,turn:.42,sdet:7.5,son:2,sp:44,size:'中型'},bb:{n:'战列舰',acc:5,turn:.3,sdet:14,son:1.5,sp:60,size:'大型'},ss:{n:'潜艇',acc:6,turn:.5,sdet:3,son:4,sp:0,size:'小型'},cv:{n:'航母',acc:5,turn:.28,sdet:3,son:1.5,sp:30,size:'大型'}};
 const SHIPS={
  fletcher:{c:'dd',n:'弗莱彻',en:'Fletcher',nat:'美国',cost:150,pr:0,hp:18500,kn:36.5,det:6.8,adet:3.6,L:56,Wd:12,gun:{cal:127,t:5,g:1,rel:3,rng:11.9,he:1800,fire:5,ap:2200},tor:{n:10,dmg:19033,rng:10.5,kn:66,rel:106},aa:[150,4],smoke:1,
@@ -2053,7 +2054,7 @@ function cleanProf(d){d=d&&typeof d==='object'?d:{};const st=d.st&&typeof d.st==
 let prof=cleanProf(store.get('prof',{coins:1500}));
 const capN=()=>G.mode==='sb'?MAXSB:G.mode==='pvp'?rules().mx:MAXN,capNX=()=>G.mode==='sb'?MAXSB:MAXN,curP=k=>PRESETS[k].l[PRESETS[k].sel],isSB=()=>G.mode==='sb',isFree=()=>G.mode==='sb'||G.mode==='pvp',budget=()=>isSB()?sbBud:G.mode==='pvp'?pvpBud():G.mode==='ai'?RKB(rkCur()):BUDGET,fkey=m=>m==='sb'?'sb':m==='pvp'?'pvp':m==='ai'?'r'+(rkCur()/5|0):'n';
 let SET=(d=>{const o={mt:0,mm:0,ma:0,ad:0,pc:1,vs:70,vm:60,mu:0};if(d&&typeof d==='object')for(const k in o)if(Number.isFinite(d[k]))o[k]=k==='vs'||k==='vm'?clamp(d[k],0,100):k==='pc'?clamp(d[k]|0,0,2):d[k]?1:0;return o})(store.get('set',{}));
-const setPace=()=>{const q=G.pvp&&G.rules&&G.rules.pc>=0?G.rules.pc:SET.pc;PACE=PACES[clamp(q|0,0,2)][1]};setPace();
+const setPace=()=>{const q=G.pvp?Math.min(PCMAX,G.rules&&G.rules.pc>=0?G.rules.pc:SET.pc):SET.pc;PACE=PACES[clamp(q|0,0,2)][1]};setPace();
 const KEYDEF=[['up','视角上移','w'],['dn','视角下移','s'],['l','视角左移','a'],['r','视角右移','d'],['all','全选战舰','q'],['type','选中同类','t'],['focus','镜头对准选中','f'],['stop','停船 / 返航','x'],['way','多段移动（开关）','h'],['radar','雷达 / 水听','r'],['smoke','烟幕','c'],['boost','引擎增压','e'],['dive','下潜 / 上浮','z'],['ammo','切换弹种','v'],['tor','手动鱼雷','g'],['msl','手动导弹','m'],['speed','游戏速度','b'],['pause','暂停',' '],
  ['zi','放大','='],['zo','缩小','-'],['next','下一艘战舰','n'],['air','选中全部舰载机','y'],['desel','取消选择 / 瞄准','escape'],['wayh','多段移动（按住）','shift'],
  ...[1,2,3,4,5,6,7,8,9].map(d=>['g'+d,grpNm(d),''+d]),['grpm','存为编队（按住）','control'],['dcp','损管','p'],['port','回港补给','i'],['mine','布雷','k'],['sweep','扫雷','j'],['dc','投放深弹','l'],['mute','静音','u'],['sig','标记和信号','o'],['pingh','快速标记（按住）','alt']];
@@ -2613,7 +2614,38 @@ function portSetup(S,av=[]){const W=WORLD,done=[];for(const s of S){const r=Math
 function makeMap(id,av,seed,np,fin){let M;const n=np||2;seed=seed||Math.floor(Math.random()*1e9);for(let k=0;k<14;k++){M=genMap(k?M.id:id,av,seed+k*7919,np);applyMap(M,true);if(CORNERS().slice(0,n).every(c=>inReach(c.x,c.y)))break}if(fin)fin();paintMap();return M}
 // ---------- navigation (coarse grid A*) ----------
 const NVC=60;let NVN=Math.ceil(WORLD/NVC),NVB=new Uint8Array(NVN*NVN),NVG=new Float32Array(NVN*NVN),NVF=new Float32Array(NVN*NVN),NVP=new Int32Array(NVN*NVN),NVS=new Uint32Array(NVN*NVN),NVCL=new Uint32Array(NVN*NVN);let NVST=0;
-function buildNav(){for(let j=0;j<NVN;j++)for(let i=0;i<NVN;i++){const x=(i+.5)*NVC,y=(j+.5)*NVC;NVB[j*NVN+i]=landS(x,y)>-48?1:0}}
+function buildNav(){HGok=false;for(let j=0;j<NVN;j++)for(let i=0;i<NVN;i++){const x=(i+.5)*NVC,y=(j+.5)*NVC;NVB[j*NVN+i]=landS(x,y)>-48?1:0}}
+// ---------- high ground: what hills hide and what they stop ----------
+// HG holds the height of the land in cells of HC units. It is worked out when it is first needed after the map has changed
+const HMT=46,sst_=(a,b,x)=>{const t=clamp((x-a)/(b-a),0,1);return t*t*(3-2*t)};// HMT: height of a mountain with elevation 1
+const hgt3=(x,y)=>{const L=landK(x,y),r=gS(SG,x,y),e=gS(EG,x,y)*(L&&L.pt?.22:1),s=sst_(0,26,r);if(L&&L.k===2)return sst_(-6,5,r)*3.6-.6+(r>4?(vn(x/31,y/31)-.5)*1.6:0);const u=(x*.8+y*.6)/96,v=(y*.8-x*.6)/96,f=(a,b)=>1-Math.abs(2*vn(a,b)-1),R=f(u+7,v+7)*.62+f(u*2.3+31,v*2.3+31)*.28+f(u*5.1+3,v*5.1+3)*.10,am=L?L.pt?.3:Math.min(1,L.r/160):1;return e*HMT*(.35+.65*s)+(r>-17?.5:-1.2)+sst_(14,210,r)*Math.min(1,e*1.5)*(R*R-.3)*52*sst_(0,.16,am-.28)};
+const SEEH=20,LOWH=8;let HG=new Float32Array(0),HC=24,HGN=0,HGok=false,HGmx=0,LN=0,LT=new Float32Array(0),LV=new Uint8Array(0),GT_=new Float32Array(0),GV=new Uint8Array(0);
+function buildHG(){HC=clamp(WORLD/360,24,42);HGN=Math.ceil(WORLD/HC);HG=new Float32Array(HGN*HGN);HGok=true;HGmx=0;LN=0;
+ for(let j=0;j<HGN;j++)for(let i=0;i<HGN;i++){const x=(i+.5)*HC,y=(j+.5)*HC;if(landS(x,y)<=0)continue;const h=hgt3(x,y);if(h>0){HG[j*HGN+i]=h;if(h>HGmx)HGmx=h}}}
+// the host of an online game decides whether hills count; older hosts do not know them
+const hillsOn=()=>{if(G.noHill)return false;if(!HGok)buildHG();return HGmx>LOWH};
+const mtnH=(x,y)=>{const i=x/HC|0,j=y/HC|0;return x<0||y<0||i>=HGN||j>=HGN?0:HG[j*HGN+i]};
+// straight line between two ships: true if a hill closes it. s0 and s1: stretch at the ends that does not count, for batteries that stand on land themselves
+function ridge(x0,y0,x1,y1,s0=0,s1=0){if(!hillsOn()||HGmx<=SEEH)return false;const dx=x1-x0,dy=y1-y0,d=hyp(dx,dy),n=Math.ceil(d/HC);for(let i=1;i<n;i++){const k=i/n;if(k*d<s0||(1-k)*d<s1)continue;if(mtnH(x0+dx*k,y0+dy*k)>SEEH)return true}return false}
+// height of the top of a shell's path: flat at short range, steep at the end of the gun's reach r
+const arcH=(d,r)=>d*Math.tan(.5*Math.asin(Math.min(.87,.87*d/r)))/4;
+// where a shell strikes a hill on its way, as a part of the distance; 0 = it arrives
+function hillHit(x0,y0,x1,y1,H_,s0=0,s1=0){if(!hillsOn())return 0;const dx=x1-x0,dy=y1-y0,d=hyp(dx,dy),n=Math.ceil(d/HC);for(let i=1;i<n;i++){const k=i/n;if(k*d<s0||(1-k)*d<s1)continue;if(mtnH(x0+dx*k,y0+dy*k)>4*k*(1-k)*H_+LOWH)return k}return 0}
+const gunRef=(P,k)=>k==='sec'?P.r*1.8:P.r,stS=s=>s.C.st?75:0;
+function pairT(){const n=SH.length;if(LN!==n){LN=n;LT=new Float32Array(n*n).fill(-9);LV=new Uint8Array(n*n);GT_=new Float32Array(n*n*2).fill(-9);GV=new Uint8Array(n*n*2)}}
+// both answers are kept for a moment, because many ships ask for the same pair
+function hidByHill(a,b){if(!hillsOn()||HGmx<=SEEH)return false;pairT();const i=a.gid<b.gid?a.gid*LN+b.gid:b.gid*LN+a.gid,q=G.t-LT[i];if(q>=0&&q<.45)return!!LV[i];LT[i]=G.t-(i%7)*.02;return!!(LV[i]=ridge(a.x,a.y,b.x,b.y,stS(a),stS(b))?1:0)}
+function gunClear(s,t,k='gun'){if(!hillsOn())return true;const P=s.C.W[k];if(!P)return true;pairT();const i=(s.gid*LN+t.gid)*2+(k==='sec'?1:0),q=G.t-GT_[i];if(q>=0&&q<.35)return!!GV[i];GT_[i]=G.t-(i%5)*.02;return!!(GV[i]=hillHit(s.x,s.y,t.x,t.y,arcH(hyp(t.x-s.x,t.y-s.y),gunRef(P,k)),stS(s),stS(t))?0:1)}
+// can weapon k of ship s get at t from where it is: shells over the hills, missiles past them, torpedoes only through water
+const wayOpen=(s,t,k)=>k==='gun'||k==='sec'?gunClear(s,t,k):k==='msl'?!hidByHill(s,t):k==='tor'?clearLine(s.x,s.y,t.x,t.y,-5):true;
+const mainW=s=>s.C.W.gun?'gun':s.C.W.msl?'msl':s.C.W.tor?'tor':null;
+// own ship with an order to attack something in reach that a hill is covering
+function hillBlk(s){const o=s.order;if(!o||o.type!=='attack'||!o.t||o.t.dead||o.t.sub||!known(s.side,o.t))return false;const k=mainW(s);return!!k&&k!=='tor'&&hyp(o.t.x-s.x,o.t.y-s.y)<s.C.W[k].r&&!wayOpen(s,o.t,k)}
+// nearest water from which the target can be hit; looked for again every few seconds
+function fireSpot(s,t){const F=s.fs;if(F&&F.t===t&&G.t<F.e&&G.t>F.e-9)return F.p;const k=mainW(s),W_=s.C.W[k],er=engageR(s,t),d0=hyp(t.x-s.x,t.y-s.y);let b=null,bs=1e9;
+ if(W_)for(const r of[100,190,300,430,600,820]){for(let i=0;i<16;i++){const a=s.a+i*TAU/16+r,x=s.x+Math.cos(a)*r,y=s.y+Math.sin(a)*r;if(x<120||y<120||x>WORLD-120||y>WORLD-120||landS(x,y)>-60||!inReach(x,y))continue;const d=hyp(t.x-x,t.y-y);if(d>er*.97||d<Math.min(d0*.45,er*.3))continue;
+   if(k==='gun'?hillHit(x,y,t.x,t.y,arcH(d,W_.r),0,stS(t)):k==='msl'?ridge(x,y,t.x,t.y,0,stS(t)):!clearLine(x,y,t.x,t.y,-5))continue;const q=r+Math.abs(d-d0)*.35+(clearLine(s.x,s.y,x,y,30)?0:r*.9)+Math.abs(adiff(a,s.a))*25;if(q<bs){bs=q;b={x,y}}}if(b&&bs<r*1.6)break}
+ s.fs={t,p:b,e:G.t+3.5+Math.random()};return b}
 let RCH=new Uint8Array(0);// water that can be reached from the first starting corner
 function floodNav(){RCH=new Uint8Array(NVN*NVN);const c=CORNERS()[0],s0=navCell(c.x,c.y);if(s0<0)return;const st=[s0];RCH[s0]=1;while(st.length){const v=st.pop(),x=v%NVN,y=v/NVN|0;for(const u of[x>0?v-1:-1,x<NVN-1?v+1:-1,y>0?v-NVN:-1,y<NVN-1?v+NVN:-1])if(u>=0&&!NVB[u]&&!RCH[u]){RCH[u]=1;st.push(u)}}}
 function inReach(x,y){const k=navCell(x,y);return k>=0&&!!RCH[k]}
@@ -2704,7 +2736,7 @@ function detR(u,byAir){if(u.kind==='air')return(byAir?240:600)*ENV.v;const C=u.C
 function sees(o,u){const dx=u.x-o.x,dy=u.y-o.y,d2=dx*dx+dy*dy,oa=o.kind==='air';
  if(u.kind==='ship'&&u.sub){const r=oa?(o.type==='hl'?o.hov?o.T.son:o.T.sonM:120):o.C.son*KM;return d2<r*r}
  const r=detR(u,oa);if(d2>=r*r)return false;
- if(!oa&&d2>120*120&&u.kind==='ship'&&segBlock(o.x,o.y,u.x,u.y))return false;return true}
+ if(!oa&&d2>120*120&&u.kind==='ship'&&(segBlock(o.x,o.y,u.x,u.y)||hidByHill(o,u)))return false;return true}
 function hullDist(s,x,y){const c=Math.cos(s.a),n=Math.sin(s.a),dx=x-s.x,dy=y-s.y,u=dx*c+dy*n,v=-dx*n+dy*c,h=s.C.L*.42,uc=clamp(u,-h,h);return hyp(u-uc,v)}
 function lead(s,t,v){let x=t.x,y=t.y;const tv=t.kind==='air'?t.T.spd:t.v;for(let i=0;i<3;i++){const tt=hyp(x-s.x,y-s.y)/v;x=t.x+Math.cos(t.a)*tv*tt;y=t.y+Math.sin(t.a)*tv*tt}return{x,y}}
 function turretPts(s){if(!s.C.tur.length)return[{x:s.x,y:s.y}];return s.C.tur.map(([f])=>({x:s.x+Math.cos(s.a)*f*s.C.L,y:s.y+Math.sin(s.a)*f*s.C.L}))}
@@ -2798,7 +2830,7 @@ for(const e of['pointerup','touchend','keydown','click'])addEventListener(e,auWa
 document.addEventListener('visibilitychange',()=>{if(!AU.ac)return;if(document.hidden)AU.ac.suspend().catch(()=>{});else AU.ac.resume().catch(()=>{})});
 addEventListener('click',e=>{if(e.target.closest&&e.target.closest('button,[role=button],select,input[type=checkbox]'))snd('click')},true);
 // what each battle message sounds like
-const MSND={tor:'alarmT',msl:'alarmM',mod:'klaxon',lim1:'klaxon',rep:'radar',mineh:'klaxon',minef:'spot',sunk:'lost',cvs:'lost',kill:'kill',ecvs:'kill',esm:'radar',radar:'ping',disc:'spot',drad:'spot',dsub:'ping',air:'spot',smk:'hiss',bst:'boost',dc:'repair',ptin:'ack',ptok:'repair',mn:'mine',dch:'ack',win:'kill',owin:'kill',lose:'lost',olose:'lost',sql:'lost',att:'ack',patrol:'ack',ammo:'ack',swon:'ack',arr:'kill',capG:'kill',capL:'lost',capE:'spot',capW:'klaxon',capM:'spot',capH:'klaxon',swin:'kill',slose:'lost'};
+const MSND={tor:'alarmT',msl:'alarmM',mod:'klaxon',lim1:'klaxon',rep:'radar',mineh:'klaxon',minef:'spot',sunk:'lost',cvs:'lost',kill:'kill',ecvs:'kill',esm:'radar',radar:'ping',disc:'spot',drad:'spot',dsub:'ping',air:'spot',smk:'hiss',bst:'boost',dc:'repair',ptin:'ack',ptok:'repair',mn:'mine',dch:'ack',hill:'ack',mhill:'klaxon',win:'kill',owin:'kill',lose:'lost',olose:'lost',sql:'lost',att:'ack',patrol:'ack',ammo:'ack',swon:'ack',arr:'kill',capG:'kill',capL:'lost',capE:'spot',capW:'klaxon',capM:'spot',capH:'klaxon',swin:'kill',slose:'lost'};
 
 // ---------- messages ----------
 const mateNm=n=>`队友的${n}`,nm=i=>OW[i]?ctl(OW[i])?OW[i].C.n:mateNm(OW[i].C.n):'',sqn=j=>{const q=AW[j];return q?q.type==='hl'?q.name:q.name+'中队':''};
@@ -2810,7 +2842,7 @@ const MSGS={manair:()=>'手动舰载机模式：请选中中队再下令',mslt:(
  arr:a=>`抵达目标区域 ${a[0]}/${a[1]}`,smk:n=>`${n} 艘施放烟幕`,smk0:()=>'选中的舰艇没有烟幕',smkcd:()=>'烟幕还在冷却',bst:n=>`${n} 艘开启引擎增压`,bst0:()=>'选中的舰艇没有引擎增压',bstcd:()=>'引擎增压还在冷却',dive:n=>n?`${n} 艘潜艇下潜`:'电池不足，无法下潜',surf:n=>`${n} 艘潜艇上浮`,bat:i=>`${nm(i)}电池耗尽，被迫上浮`,
  stop:a=>[a[0]?a[0]+' 艘停船':'',a[1]?a[1]+' 个中队返航':''].filter(Boolean).join('，'),ammo:m=>`弹种切换为${m===3?'半穿甲':AMMON[AMMO[m]]}`,strike:j=>`${sqn(j)}投弹！`,tdrop:j=>`${sqn(j)}投放鱼雷！`,patrol:n=>`${n} 个中队前往巡逻`,
  mod:([i,m])=>(m===3?`${nm(i)}进水！`:m===0?`${nm(i)}舵机卡死！`:m===1?`${nm(i)}引擎受损！`:`${nm(i)}炮塔受损！`)+(G.dcH||manual(MYSLOT,'ad')?'':(G.dcH=1,' '+'点「损管」可立刻修复')),dc:n=>`${n} 艘完成损管，火灾、进水和部件损伤已排除`,dc0:()=>'选中的舰艇没有需要处理的损伤',dccd:()=>'损管还在冷却',ptin:i=>`${nm(i)}进港，开始补给`,ptok:i=>`${nm(i)}补给完毕`,
- mn:n=>`${n} 艘开始布雷，航行时沿航迹投放`,mn0:()=>'选中的舰艇不能布雷',mncd:()=>'水雷还在准备，或已经用完',minef:()=>'发现水雷！已在海图上标出',mineh:i=>`${nm(i)}触雷！`,swept:n=>`已清除 ${n} 枚水雷`,swon:n=>`${n} 艘开始扫雷，航速降低`,swoff:n=>`${n} 艘停止扫雷`,sw0:()=>'只有驱逐舰能扫雷',dch:a=>a[1]?`${a[0]} 艘向水下的潜艇投放深弹`:`${a[0]} 艘投放深弹，附近没有发现潜艇`,dch0:()=>'只有驱逐舰带深弹',dchcd:()=>'深弹还在装填',
+ mn:n=>`${n} 艘开始布雷，航行时沿航迹投放`,mn0:()=>'选中的舰艇不能布雷',mncd:()=>'水雷还在准备，或已经用完',minef:()=>'发现水雷！已在海图上标出',mineh:i=>`${nm(i)}触雷！`,swept:n=>`已清除 ${n} 枚水雷`,swon:n=>`${n} 艘开始扫雷，航速降低`,swoff:n=>`${n} 艘停止扫雷`,sw0:()=>'只有驱逐舰能扫雷',dch:a=>a[1]?`${a[0]} 艘向水下的潜艇投放深弹`:`${a[0]} 艘投放深弹，附近没有发现潜艇`,hill:i=>`${nm(i)}的目标被高山挡住，正在绕到能开火的位置`,mhill:()=>'目标被高山挡住，导弹没有发射',dch0:()=>'只有驱逐舰带深弹',dchcd:()=>'深弹还在装填',
  capG:i=>`我方占领了 ${capL_(i)} 点！`,capL:i=>`${capL_(i)} 点被敌方夺走！`,capE:i=>`敌方占领了 ${capL_(i)} 点`,capW:i=>`${capL_(i)} 点正在被敌方占领！`,capM:()=>'我方即将达到目标积分！',capH:()=>'敌方即将达到目标积分！',
  norule:i=>['房主规则：鱼雷只能自动发射','房主规则：反舰导弹只能自动发射','房主规则：不能布雷'][i],
  wx:i=>['天气转晴，视野恢复','下起阵雨，视距略微缩短','大雾弥漫，视距大幅缩短','暴风雨来袭：舰载机无法起飞，炮火散布变大'][i],nofly:()=>'暴风雨中舰载机无法起飞'};
@@ -2825,9 +2857,9 @@ function showMsg(code,arg){try{if(MSND[code])snd(MSND[code]);if(BAN[code]){const
 // ---------- network ----------
 // rules the host sets for everyone in the room. mt/mm/ma/ad: 0 = each player's own setting, 1 = on for all, 2 = off for all
 // gm: way of playing (see G.gm), cd and co: difficulty and goal of a joint battle
-const RULE0=()=>({mt:0,mm:0,ma:0,ad:0,era:0,mx:MAXN,ss:1,cv:1,mn:1,cp:1,up:1,pc:-1,sz:0,sp:1,gm:0,cd:1,co:0});
+const RULE0=()=>({mt:0,mm:0,ma:0,ad:0,era:0,mx:MAXN,ss:1,cv:1,mn:1,cp:1,up:1,pc:-1,sz:0,sp:0,gm:0,cd:1,co:0});
 const RULEK=Object.keys(RULE0()),RULEM=['gm','cd','co'],RTOG=['ss','cv','mn','cp','up','sp'];
-function cleanRules(r){const o=RULE0();if(Array.isArray(r))r=Object.fromEntries(RULEK.map((k,i)=>[k,r[i]]));if(!r||typeof r!=='object')return o;for(const k of RULEK){if(!Number.isFinite(r[k]))continue;const v=r[k]|0;o[k]=RTOG.includes(k)?(v?1:0):k==='mx'?clamp(v,1,MAXN):k==='pc'?clamp(v,-1,2):k==='sz'?(SIZES.some(z=>z[0]===v)?v:0):k==='cd'?clamp(v,0,4):k==='co'?clamp(v,0,10):clamp(v,0,2)}return o}
+function cleanRules(r){const o=RULE0();if(Array.isArray(r))r=Object.fromEntries(RULEK.map((k,i)=>[k,r[i]]));if(!r||typeof r!=='object')return o;for(const k of RULEK){if(!Number.isFinite(r[k]))continue;const v=r[k]|0;o[k]=k==='sp'?0:RTOG.includes(k)?(v?1:0):k==='mx'?clamp(v,1,MAXN):k==='pc'?clamp(v,-1,PCMAX):k==='sz'?(SIZES.some(z=>z[0]===v)?v:0):k==='cd'?clamp(v,0,4):k==='co'?clamp(v,0,10):clamp(v,0,2)}return o}
 const packRules=r=>RULEK.map(k=>r[k]);
 // rules in force: those of the running battle, otherwise those of the room; none outside online play
 const RULE_=RULE0();function rules(){if(G.mode!=='pvp')return RULE_;if(G.pvp&&G.phase!=='hangar'&&G.rules)return G.rules;if(NET.r&&NET.mode==='guest'){const h=hostPeer(),q=h&&h.presence&&h.presence.ru;if(q!==NET.ruRaw){NET.ruRaw=q;NET.ruG=cleanRules(q)}return NET.ruG||RULE_}return NET.r?NET.rules:RULE_}
@@ -2841,7 +2873,7 @@ const visTo=(g,x,y,m=60)=>inVisSide(g,x,y,m);
 function chPush(ch,e){ch.evq.push([++ch.es,...e]);if(ch.evq.length>90){const i=ch.evq.findIndex(x=>x[1]!=='n');ch.evq.splice(i<0?0:i,1)}}
 function netEv(k,f,si,vf){if(G.net!=='host')return;for(const key in NET.ch){const ch=NET.ch[key];if(ch.out)continue;const g=ch.side;if(vf&&!vf(g))continue;const e=[k,...f];if(si!=null)e[si+1]=locSide(g,f[si]);chPush(ch,e)}}
 function netEvTo(side,e){if(G.net!=='host')return;for(const k in NET.ch){const ch=NET.ch[k];if(ch.side===side&&!ch.out)chPush(ch,e)}}
-function netShell(x0,y0,x1,y1,T,dl,side,big,bomb,ty=0){if(G.net!=='host')return;netEv('s',[R(x0),R(y0),R(x1),R(y1),R(T*100),R(dl*100),side,big?1:0,bomb?1:0,ty],6,g=>side===g||visTo(g,x1,y1)||visTo(g,x0,y0))}
+function netShell(x0,y0,x1,y1,T,dl,side,big,bomb,ty=0,H_=-1,kb=0){if(G.net!=='host')return;netEv('s',[R(x0),R(y0),R(x1),R(y1),R(T*100),R(dl*100),side,big?1:0,bomb?1:0,ty,R(H_),R(kb*1000)],6,g=>side===g||visTo(g,x1,y1)||visTo(g,x0,y0))}
 function netFx(k,x,y,sz,side){if(G.net!=='host')return;netEv(k,[R(x),R(y),R(sz*10),side],3,g=>side===g||visTo(g,x,y))}
 
 // ---------- battle log: what every ship did, for the report after the battle ----------
@@ -2867,9 +2899,9 @@ function fireGun(s,w,P,t){
  if(hyp(tx-s.x,ty-s.y)>P.r){tx=s.x+Math.cos(ang)*P.r;ty=s.y+Math.sin(ang)*P.r}
  const ap=w.k==='gun'&&shellType(s,t)==='ap',em=(visual(s.side,t)?(t.K&&t.K[s.side]>0?1:ENV.a):1.4)*(en?DF().err:1),dm=(en?DF().dm:1)*DK,tp=w.k==='gun'?turretPts(s):secPts(s);
  snd(P.big?'gunL':w.k==='sec'||s.cls==='dd'?'gunS':'gunM',s.x,s.y,s.side);
- for(let i=0;i<P.n;i++){const p=tp[i%tp.length],dd=hyp(tx-p.x,ty-p.y),e=P.sp*(.3+dd/P.r)*em,ex=tx+gauss()*e,ey=ty+gauss()*e,T=Math.max(.3,hyp(ex-p.x,ey-p.y)/P.v),dl=i*.06,a=Math.atan2(ey-p.y,ex-p.x);
-  BL.push({x0:p.x,y0:p.y,x1:ex,y1:ey,t:-dl,T,side:s.side,big:P.big,ap,apd:P.ap*P.mult*dm,hed:P.he*P.mult*dm,fc:P.fc,sap:!ap&&P.sap?P.sap*P.mult*dm:0,kr:P.kr,ov:P.ov,sh:s,wk:w.k==='gun'?0:1});
-  FX.push({k:'mz',o:s.side,x:p.x+Math.cos(a)*8,y:p.y+Math.sin(a)*8,t:-dl,T:.18,a,r:P.big?15:w.k==='sec'?6:9});netShell(p.x,p.y,ex,ey,T,dl,s.side,P.big,0,BL[BL.length-1].ap?1:BL[BL.length-1].sap?2:0)}
+ for(let i=0;i<P.n;i++){const p=tp[i%tp.length],dd=hyp(tx-p.x,ty-p.y),e=P.sp*(.3+dd/P.r)*em,ex=tx+gauss()*e,ey=ty+gauss()*e,ed=hyp(ex-p.x,ey-p.y),T=Math.max(.3,ed/P.v),dl=i*.06,a=Math.atan2(ey-p.y,ex-p.x),H_=arcH(ed,gunRef(P,w.k)),kb=hillHit(p.x,p.y,ex,ey,H_,stS(s),stS(t));
+  BL.push({x0:p.x,y0:p.y,x1:ex,y1:ey,t:-dl,T,side:s.side,big:P.big,ap,apd:P.ap*P.mult*dm,hed:P.he*P.mult*dm,fc:P.fc,sap:!ap&&P.sap?P.sap*P.mult*dm:0,kr:P.kr,ov:P.ov,sh:s,wk:w.k==='gun'?0:1,H:H_,kb});
+  FX.push({k:'mz',o:s.side,x:p.x+Math.cos(a)*8,y:p.y+Math.sin(a)*8,t:-dl,T:.18,a,r:P.big?15:w.k==='sec'?6:9});netShell(p.x,p.y,ex,ey,T,dl,s.side,P.big,0,BL[BL.length-1].ap?1:BL[BL.length-1].sap?2:0,H_,kb)}
  shot(s,w.k==='gun'?0:1,P.n);if(w.k==='gun')s.bloom=20;
  w.cd=P.rel*(en?DF().cd:1)}
 function fireTor(s,w,P,t){const en=aiSide(s),L=lead(s,t,P.v),ang=Math.atan2(L.y-s.y,L.x-s.x),n=P.n;snd('torp',s.x,s.y,s.side);
@@ -2917,7 +2949,11 @@ function shellHit(b,t){let dmg,tag=0;hitN(b.sh,b.wk);
  else{dmg=b.hed*.33*(t.cls==='bb'||t.cls==='cv'?.85:1);if(Math.random()<b.fc)ignite(t,b.sh)}
  if(t.C.bow&&!b.bomb&&dmg&&Math.abs(adiff(Math.atan2(b.y0-t.y,b.x0-t.x),t.a))<.65)dmg*=.8;
  const k=(b.big||b.bomb?1.1:.6)*(dmg?1:.5);boom(b.x1,b.y1,k,b.side);netFx('h',b.x1,b.y1,k,b.side);hurt(t,dmg,b.x1,b.y1,tag,b.side,b.sh,b.wk);modHit(t,b.x1,b.y1,dmg,0,b.sh)}
+// a shell bursts on the hillside
+function hillFx(b){if(!hillsOn())return;const k=b.kb,x=b.x0+(b.x1-b.x0)*k,y0=b.y0+(b.y1-b.y0)*k,y=y0-mtnH(x,y0)*.4,z=b.big?1.5:1;FX.push({k:'ex',o:b.side,x,y,t:0,T:.45,r:9*z});for(let i=0;i<3;i++)FX.push({k:'sm',o:b.side,x:x+rnd(-5,5)*z,y:y+rnd(-4,4)*z,vx:rnd(-7,7)+4,vy:rnd(-9,-2),t:0,T:rnd(1.1,2),r:rnd(5,8)*z,c:'150,126,96'});snd('pop',x,y0,b.side)}
+const fly1=(b,dt)=>{b.t+=dt;return b.t>=b.T*(b.kb||1)};
 function impact(b){
+ if(b.kb){hillFx(b);return}
  if(b.cos)return;
  if(G.phase!=='hangar')for(const s of SH)if(s.side!==b.side&&!s.dead&&!s.sub&&hullDist(s,b.x1,b.y1)<s.C.Wd/2+4){shellHit(b,s);return}
  if(onIsland(b.x1,b.y1))FX.push({k:'sm',o:b.side,x:b.x1,y:b.y1,vx:0,vy:-4,t:0,T:1.2,r:7,c:'170,140,100'});else{const k=b.big||b.bomb?1.4:.85;splash(b.x1,b.y1,k,b.side);netFx('p',b.x1,b.y1,k,b.side)}}
@@ -2993,7 +3029,7 @@ function stepMissiles(dt){
   if(m.kind==='sam'){const t=m.t;if(hyp(t.x-m.x,t.y-m.y)<18){m.dead=1;FX.push({k:'ex',o:m.side,x:m.x,y:m.y,t:0,T:.5,r:12});netFx('h',m.x,m.y,.4,m.side);
      if(t.kind==='air'){t.dmg+=m.adm;t.lh=m.sh}else if(Math.random()<m.kill){if(!t.dead)downed(m.sh);t.dead=1}else t.lock=Math.max(0,t.lock-1)}
    else if(m.left<=0){m.dead=1;if(m.t.kind==='msl')m.t.lock=Math.max(0,m.t.lock-1)}continue}
-  if(onIsland(m.x,m.y)){boom(m.x,m.y,.8,m.side);netFx('h',m.x,m.y,.8,m.side);m.dead=1;continue}
+  if(hillsOn()&&mtnH(m.x,m.y)>SEEH){const y=m.y-mtnH(m.x,m.y)*.4;boom(m.x,y,.8,m.side);netFx('h',m.x,y,.8,m.side);m.dead=1;continue}
   for(const s of SH)if(s.side!==m.side&&!s.dead&&!s.sub&&hullDist(s,m.x,m.y)<s.C.Wd/2+4){boom(m.x,m.y,1.4,m.side);netFx('h',m.x,m.y,1.4,m.side);hitN(m.sh,3);hurt(s,m.d,m.x,m.y,0,m.side,m.sh,3);modHit(s,m.x,m.y,m.d,0,m.sh);if(Math.random()<m.fc)ignite(s,m.sh);m.dead=1;break}
   if(!m.dead&&m.left<=0){m.dead=1;splash(m.x,m.y,.8,m.side);netFx('p',m.x,m.y,.8,m.side)}}
  if(host)for(const m of MS){if(m.dead||m.kind!=='msl')continue;
@@ -3069,7 +3105,9 @@ function steer(s){
    if(tx==null)s.order=null;
    else{dd=hyp(tx-s.x,ty-s.y);const to=Math.atan2(ty-s.y,tx-s.x),er=engageR(s,t);
     if(!k){if(dd<90)s.order=null;else{const q=navPt(s,tx,ty);h=Math.atan2(q.y-s.y,q.x-s.x);thr=turnThr(s,h,hyp(q.x-s.x,q.y-s.y),1)}}
-    else if(dd>er*.85){const q=navPt(s,tx,ty);h=Math.atan2(q.y-s.y,q.x-s.x);thr=1}else if(t.sub){h=to;thr=.8}else{h=to+PI/2*s.ai.dir;thr=.35}}}}
+    else if(dd>er*.85){const q=navPt(s,tx,ty);h=Math.atan2(q.y-s.y,q.x-s.x);thr=1}else if(t.sub){h=to;thr=.8}
+    else if(s.cls!=='cv'&&!wayOpen(s,t,mainW(s))){if(mainW(s)!=='tor')sayS(s.slot,'hill',s.idx,25);const p=fireSpot(s,t)||{x:tx,y:ty},q=navPt(s,p.x,p.y);h=Math.atan2(q.y-s.y,q.x-s.x);thr=turnThr(s,h,hyp(q.x-s.x,q.y-s.y),1);dd=hyp(p.x-s.x,p.y-s.y);s.hbD=1}
+    else{if(s.hbD){s.hbD=0;s.ohT=0}if(G.t>(s.ohT||0)){s.ohT=G.t+2;s.oh=0;const k=mainW(s),W_=s.C.W[k];if(k==='gun'&&hillsOn()){const see=g=>{const a=to+PI/2*g,x=s.x+Math.cos(a)*130,y=s.y+Math.sin(a)*130;return!hillHit(x,y,tx,ty,arcH(hyp(tx-x,ty-y),W_.r),0,stS(t))};if(!see(s.ai.dir)){if(see(-s.ai.dir))s.ai.dir*=-1;else s.oh=1}}}h=to+PI/2*s.ai.dir;thr=s.oh?.06:.35}}}}
  if(!s.order&&s.wq.length)nextOrd(s);
  if(s.dodgeT>0){h=s.dodgeA;thr=Math.max(thr,s.sub?1:.8)}
  if(thr>0)h=avoid(s,h,dd);
@@ -3168,9 +3206,9 @@ function autoFire(s){
  for(const w of s.weps){if(w.cd>0||(s.sub&&w.k==='gun'))continue;const P=s.C.W[w.k];
   if(w.k==='sam'){if(w.am>0)fireSAM(s,w,P);continue}if(w.k==='msl'&&w.am<=0)continue;if((w.k==='tor'&&manual(s.slot,'mt'))||(w.k==='msl'&&manual(s.slot,'mm')))continue;
   const Rr=w.k==='tor'?P.r*.85:P.r;
-  let t=null;if(ot&&tgtOK(s.side,ot,w.k)&&hyp(ot.x-s.x,ot.y-s.y)<Rr)t=ot;
-  else{let bd=Rr;for(const e of foes){if(!tgtOK(s.side,e,w.k))continue;const d=hyp(e.x-s.x,e.y-s.y);if(d<bd){bd=d;t=e}}}
-  if(!t)continue;
+  let t=null,bk=null;if(ot&&tgtOK(s.side,ot,w.k)&&hyp(ot.x-s.x,ot.y-s.y)<Rr){if(wayOpen(s,ot,w.k))t=ot;else bk=ot}
+  if(!t){let bd=Rr;for(const e of foes){if(!tgtOK(s.side,e,w.k))continue;const d=hyp(e.x-s.x,e.y-s.y);if(d<bd){if(wayOpen(s,e,w.k)){bd=d;t=e}else if(!bk)bk=e}}}
+  if(!t){if(bk&&w.k===mainW(s)){s.hbT=G.t;s.hbE=bk}continue}if(w.k===mainW(s))s.hbT=-9;
   if(w.k==='dc')dropDC(s,w,P,t);else if(w.k==='tor')fireTor(s,w,P,t);else if(w.k==='msl')fireMsl(s,w,P,t);else fireGun(s,w,P,t)}}
 
 // ---------- detection ----------
@@ -3215,9 +3253,10 @@ function applyCmd(side,c,slot=MYSLOT){
  else if(c[0]==='w'){const l=sh.filter(s=>s.C.SWP);if(!l.length){say(side,'sw0');return}for(const s of l)s.swp=!!c[2];say(side,c[2]?'swon':'swoff',l.length)}
  else if(c[0]==='x'){let n=0,r=0;for(const s of sh){s.order=null;s.wq=[];n++}for(const q of air)if(flying(q)){q.state='rtb';q.order=null;q.wq=[];r++}say(side,'stop',[n,r])}
  else if(c[0]==='f'){const kind=c[2]==='m'?'msl':'tor';if(!handOK(kind)){say(side,'norule',kind==='tor'?0:1);return}const x=clamp(+c[3]||0,0,WORLD),y=clamp(+c[4]||0,0,WORLD),t0=c[5]!=null?fs[c[5]]:null,t=t0&&t0.side!==side&&!t0.dead&&known(side,t0)?t0:null;
-  if(kind==='msl'&&!t){say(side,'mslt');return}let n=0,cd=0,far=0;
+  if(kind==='msl'&&!t){say(side,'mslt');return}let n=0,cd=0,far=0,hb=0;
   for(const s of sh){const w=s.weps.find(w=>w.k===kind);if(!w)continue;if(w.cd>0||(kind==='msl'&&w.am<=0)){cd++;continue}const P=s.C.W[kind];
-   if(kind==='tor'){fireTor(s,w,P,t||{x,y,v:0,a:0});n++}else{if(hyp(t.x-s.x,t.y-s.y)>P.r*1.1){far++;continue}fireMsl(s,w,P,t);n++}}
+   if(kind==='tor'){fireTor(s,w,P,t||{x,y,v:0,a:0});n++}else{if(hyp(t.x-s.x,t.y-s.y)>P.r*1.1){far++;continue}if(hidByHill(s,t)){hb++;continue}fireMsl(s,w,P,t);n++}}
+  if(hb&&!n&&!far){say(side,'mhill',hb);return}
   say(side,kind==='tor'?'mtor':'mmsl',[n,cd,far])}
  else if(c[0]==='h'){const m=clamp(c[2]|0,0,2);sh.forEach(s=>{if(s.C.W.gun)s.ammo=AMMO[m]});const gs=sh.filter(s=>s.C.W.gun);say(side,'ammo',m===2&&gs.length&&gs.every(s=>s.C.W.gun.sap)?3:m)}}
 function issue(c){
@@ -3267,7 +3306,8 @@ function enemyAI(dt){
   else if(e.cp){const p=e.cp;dd=hyp(p.x-e.x,p.y-e.y);if(dd>p.r*.6){const q=navPt(e,p.x,p.y);h=Math.atan2(q.y-e.y,q.x-e.x);thr=1}else{h=Math.atan2(p.y-e.y,p.x-e.x)+PI/2*e.ai.dir*(dd<p.r*.35?1.2:.85);thr=.5}}
   else if(hunt&&hyp(hunt.x-e.x,hunt.y-e.y)<1300){dd=hyp(hunt.x-e.x,hunt.y-e.y);h=Math.atan2(hunt.y-e.y,hunt.x-e.x);thr=1}
   else if(g.mem>0){dd=hyp(g.tx-e.x,g.ty-e.y);const want={dd:420,ca:700,bb:1000,ss:500,cv:1700}[e.cls],to=dd>want+120?courseTo(e,g.tx,g.ty,dd):Math.atan2(g.ty-e.y,g.tx-e.x);
-   if(dd>want+120){h=to+e.ai.dir*.25;thr=1}else if(dd<want-150){h=to+PI-e.ai.dir*.6;thr=.8}else{h=to+e.ai.dir*PI/2;thr=.55}}
+   if(dd>want+120){h=to+e.ai.dir*.25;thr=1}else if(dd<want-150){h=to+PI-e.ai.dir*.6;thr=.8}else{h=to+e.ai.dir*PI/2;thr=.55}
+   if(e.hbE&&G.t-(e.hbT||-9)<5&&G.t>=e.hbT&&!e.hbE.dead&&e.cls!=='cv'&&dd<want+500){const p=fireSpot(e,e.hbE);if(p){dd=hyp(p.x-e.x,p.y-e.y);h=courseTo(e,p.x,p.y,dd);thr=turnThr(e,h,dd,1)}}}
   else{const wa=g.wp.cp?G.time*.035:0,wk=g.wp.cp?.75:1,wc=Math.cos(wa)*wk,ws=Math.sin(wa)*wk,tx=g.wp.x+e.fo.x*wc-e.fo.y*ws,ty=g.wp.y+e.fo.x*ws+e.fo.y*wc;dd=hyp(tx-e.x,ty-e.y);h=courseTo(e,tx,ty,dd);thr=dd<60?.2:.65}
   if(e.cls==='ss'){const threat=ks.some(p=>hyp(p.x-e.x,p.y-e.y)<900);if(e.sub&&e.o2<.12)e.sub=false;else if(!e.sub&&(e.o2>.85||(threat&&e.o2>.3)))e.sub=true}
   if(e.C.SMK&&e.smk<=0&&e.hurtT>0&&e.hp<e.max*.6){e.smk=e.C.SMK.cd;e.smkT=e.C.SMK.dur;e.ai.flee=10}
@@ -3300,9 +3340,9 @@ const RKF=[['日本','mutsuki*2',260],['英国','glowworm*2 javelin',405],['意�
  ['意大利','aquila roma cavour zara*2 abruzzi trento darecco*3 lanciere*3 scire',3800],['苏联','p71 soyuz kronshtadt chapayev*2 gorky*2 tashkent*3 leningrad*2 k21*2',3900],['英国','illustrious vanguard kgv hood belfast*2 fiji battle*3 tribal*2 tclass upholder',4000],['德国','zeppelin tirpitz bismarck scharnhorst hipper*2 eugen z23*5 u2501*2',4100],['日本','shokaku yamato nagato*2 atago*2 mogami shimakaze*2 akizuki*2 yugumo*2 i58*2',4200],
  ['美国','essex*2 missouri northcarolina desmoines baltimore*2 gearing*4 fletcher*2 balao*2',5250],['日本','taiho shokaku yamato*2 mogami atago*2 shimakaze*3 akizuki*3 i400*2',5340],['英国','implacable illustrious vanguard kgv*2 hood belfast*3 battle*4 tclass*2',5430],['德国','zeppelin*2 h39 tirpitz bismarck gneisenau hipper*2 eugen z23*5 u2501*2',5520],['美国','midway essex missouri*2 southdakota alaska desmoines*2 gearing*5 balao*2',5600],
  ['英国','eagle invincible tiger*2 bristol norfolk*2 devonshire sheffield broadsword*2 belfast*2 oberon*2',6360],['法国','clemenceau jeanbart colbert degrasse jeannedarc algerie*2 tourville*2 leygues*3 mogador*2 agosta*2',6450],['意大利','garibaldi veneto gari61*2 roma*2 audace*3 lupo*3 darecco*2 sauro*2',6540],['苏联','kiev kynda*2 sverdlov*2 moskva soyuz*2 kashin*3 krivak*2 kilo*2',6630],['美国','forrestal longbeach newjersey adams*3 perry*3 kidd gearing*3 sturgeon*2',6720],
- ['中国','liaoning shenzhen*4 harbin*3 jinan*3 anshan*2 han*2 song',7840],['日本','izumo maya kongoddg*4 tachikaze*3 haruna*2 hatsuyuki*3 yushio*2',7980],['苏联','kuznetsov slava*2 kara sovremenny*4 udaloy*3 krivak*2 victor3*2 kilo',8120],['英国','queenelizabeth invincible bristol*2 tiger sheffield*4 norfolk*2 broadsword*2 conqueror*2 oberon',8260],['美国','enterprise65 newjersey california*2 longbeach arleigh*4 spruance*3 kidd sturgeon*2',8400],
- ['法国','degaulle clemenceau jeanbart degrasse colbert aquitaine forbin tourville*3 leygues*4 rubis*2',9600],['意大利','cavourcv garibaldi veneto*2 gari61*2 doria*2 audace*4 lupo*2 todaro sauro',9760],['中国','fujian liaoning kunming shenzhen*5 harbin*3 xuzhou*2 han*3',9920],['俄罗斯','kuznetsov kirov slava*2 kara sovremenny*4 udaloy*4 severodvinsk akula*2',10080],['美国','nimitz forrestal newjersey ticonderoga*2 california arleigh*5 spruance*2 virginia losangeles*2',10240],
- ['英国','queenelizabeth eagle invincible daring*2 bristol*2 sheffield*4 broadsword*2 astute conqueror*2',11700],['俄罗斯','kuznetsov nakhimov kirov slava*2 kara gorshkovf*2 sovremenny*3 udaloy*2 severodvinsk akula*2',12000],['中国','fujian liaoning nanchang*2 kunming*2 xuzhou*3 shenzhen*3 harbin shang*2 han',12350],['联合舰队','queenelizabeth degaulle sejong daring forbin sachsen zevenprov hobart aquitaine visby halifax kolkata suffren astute type212*2',12700],['美国','ford nimitz newjersey ticonderoga*2 zumwalt*2 arleigh*5 kidd virginia*2 losangeles',13050]];
+ ['中国','liaoning shenzhen*4 harbin*3 jinan*3 anshan*2 han*2 song',7840],['日本','izumo maya kongoddg*4 tachikaze*3 haruna*2 hatsuyuki*3 yushio*2',7980],['苏联','kuznetsov slava kara moskva sverdlov sovremenny*2 udaloy*3 krivak victor3 kilo*2',8120],['英国','queenelizabeth invincible bristol*2 tiger sheffield*4 norfolk*2 broadsword*2 conqueror*2 oberon',8260],['美国','enterprise65 newjersey california*2 longbeach arleigh*4 spruance*3 kidd sturgeon*2',8400],
+ ['法国','degaulle clemenceau jeanbart degrasse colbert aquitaine forbin tourville*3 leygues*4 rubis*2',9600],['意大利','cavourcv garibaldi veneto*2 gari61*2 doria*2 audace*4 lupo*2 todaro sauro',9760],['中国','fujian liaoning kunming shenzhen*5 harbin*3 xuzhou*2 han*3',9920],['俄罗斯','kuznetsov kirov slava kara moskva sovremenny*2 udaloy*4 krivak severodvinsk victor3 kilo',10080],['美国','nimitz forrestal newjersey ticonderoga*2 california arleigh*5 spruance*2 virginia losangeles*2',10240],
+ ['英国','queenelizabeth eagle invincible daring*2 bristol*2 sheffield*4 broadsword*2 astute conqueror*2',11700],['俄罗斯','kuznetsov nakhimov slava kara moskva gorshkovf*2 sovremenny*2 udaloy*3 krivak severodvinsk kilo',12000],['中国','fujian liaoning nanchang*2 kunming*2 xuzhou*3 shenzhen*3 harbin shang*2 han',12350],['联合舰队','queenelizabeth degaulle sejong daring forbin sachsen zevenprov hobart aquitaine visby halifax kolkata suffren astute type212*2',12700],['美国','ford nimitz newjersey ticonderoga*2 zumwalt*2 arleigh*5 kidd virginia*2 losangeles',13050]];
 // skill of the computer at the first level of a rank, and at the very top: [aim error, damage, reload time, reward]; in between it rises evenly
 const RKS=[[2.3,.55,1.7,.6],[2,.66,1.48,.7],[1.7,.76,1.32,.8],[1.45,.85,1.2,1],[1.28,.92,1.12,1.2],[1.16,.96,1.06,1.5],[1.07,1,1.02,1.8],[.98,1.04,.98,2.2],[.9,1.1,.93,2.6],[.8,1.18,.87,3.2]],RKN=[0,0,0,1,2,2,3,3,4];
 const rkD=i=>{const t=i/5|0,f=t<8?(i%5)/5:(i%5)/4,a=RKS[t],b=RKS[t+1],q=j=>a[j]+(b[j]-a[j])*f;return{err:q(0),dm:q(1),cd:q(2),rw:Math.round(q(3)*10)/10}};
@@ -3437,14 +3477,14 @@ function spawnTeam(fs,side,P){const L=teamLay(fs.map(f=>f.f.length)),m=Math.min(
  return fs.map((F,k)=>{const b=L.B[k],S=F.f.map(f=>mkShip(f,side,0,0,P.a,'',0));const o=[...S].sort((x,y)=>(x.cls==='cv')-(y.cls==='cv'));o.forEach((s,i)=>{const u=b.x+(i%b.c-(b.c-1)/2)*115,v=b.y+(Math.floor(i/b.c)-(b.r-1)/2)*150,q=toWater(bx+px*u-fx*v,by+py*u-fy*v,s.C.L*.6);s.x=q.x;s.y=q.y});return{side,slot:F.slot,ships:S}})}
 function nameAir(list){const cnt={};list.forEach(q=>{cnt[q.type]=(cnt[q.type]||0)+1;q.name=q.T.n+cnt[q.type]})}
 let P1={x:760*WS,y:WORLD-760*WS,a:-PI/4},P0={x:WORLD-760*WS,y:760*WS,a:PI*.75};
-function resetWorld(){G.rk=-1;G.rkD=null;G.rkR=null;G.dcH=0;G.ptH=0;G.ptT=0;G.cap=null;G.byS=false;MN=[];G.sw={};G.zone=null;G.pA=0;SH=[];BL=[];TP=[];DC=[];SM=[];FX=[];WK=[];TX=[];SC=[];ESM=[];MS=[];MKS=[];SGF=[];G.sgR={};G.sg=null;groups=[];eg.clearRect(0,0,FN,FN);G.exT=0;G.dA=0}
+function resetWorld(){G.noHill=false;G.rk=-1;G.rkD=null;G.rkR=null;G.dcH=0;G.ptH=0;G.ptT=0;G.cap=null;G.byS=false;MN=[];G.sw={};G.zone=null;G.pA=0;SH=[];BL=[];TP=[];DC=[];SM=[];FX=[];WK=[];TX=[];SC=[];ESM=[];MS=[];LN=0;MKS=[];SGF=[];G.sgR={};G.sg=null;groups=[];eg.clearRect(0,0,FN,FN);G.exT=0;G.dA=0}
 function beginBattle(banTitle,banSub){
  // the sea around the own harbour is known from the start
  eg.fillStyle='#fff';for(const p of PT)if(p.side===1){eg.beginPath();eg.arc((p.x+Math.cos(p.a)*90)/FK,(p.y+Math.sin(p.a)*90)/FK,(p.r+130)/FK,0,TAU);eg.fill()}
  for(const t of TEAMS)for(const k of new Set(airOf(t).map(q=>q.slot)))nameAir(airOf(t).filter(q=>q.slot===k));refresh();
  const M0=OW.filter(s=>s.slot===MYSLOT),n=M0.length||1;cam.x=M0.reduce((a,s)=>a+s.x,0)/n;cam.y=M0.reduce((a,s)=>a+s.y,0)/n;G.zoom=1;OW.forEach(s=>s.sel=s.slot===MYSLOT);
  Object.assign(G,{phase:'battle',time:0,lostAll:0,opN:null,lim1:0,rpT:0,why:0,stars:null,spd:1,paused:false,kills:0,lost:0,kv:0,rewarded:false,xp:0,endT:null,win:false,mk:null,box:null,shake:0,cool:{},netEnd:0});
- $('bspd').textContent='1×';$('bspd').disabled=G.net==='guest'||!!(G.pvp&&G.rules&&!G.rules.sp);$('bp').hidden=false;$('bp').setAttribute('aria-label',G.pvp?'对战菜单':'暂停');
+ $('bspd').textContent='1×';$('bspd').hidden=G.pvp;$('bp').hidden=false;$('bp').setAttribute('aria-label',G.pvp?'对战菜单':'暂停');
  buildRoster();$('hangar').hidden=true;closePanels();$('end').hidden=$('repp').hidden=true;$('pause').hidden=true;document.body.classList.add('battle');hud();banner(banTitle,banSub)}
 // places for batteries: on the shore, well away from the player's start, with open water in front
 function fortSpots(n,seed){const r=prng(seed+77),L=[],w=WORLD;for(let gap=1100,t=0;L.length<n&&t<9000;t++){if(t%1500===1499)gap*=.75;const x=w*(.25+.7*r()),y=w*(.05+.7*r()),v=landS(x,y);if(v<4||v>30||hyp(x-P1.x,y-P1.y)<w*.4||L.some(p=>hyp(p.x-x,p.y-y)<gap)||PT.some(p=>hyp(p.x-x,p.y-y)<p.r+300))continue;const[gx,gy]=landG(x,y),l=hyp(gx,gy)||1,ux=-gx/l,uy=-gy/l;if(landS(x+ux*190,y+uy*190)>-70||!inReach(x+ux*260,y+uy*260))continue;L.push({x,y,a:Math.atan2(uy,ux)})}return L}
@@ -3488,7 +3528,7 @@ function startHost(){
  MYSLOT=0;setTeams(L);setPace();pickEnv(envT,envW,SH.some(s=>s.cls==='cv'));if(J?J.cap:capM)capSetup(capSpots(gm?2:n));neutralMines(mfSel,ec,[...PT,...(G.cap?G.cap.pts:G.zone?[G.zone]:[])]);
  if(SH.length>40)settle();
  G.pn=[1,...gs.map(x=>x.ls+1)];const id=Math.floor(Math.random()*1e9);NET.ch={};
- gs.forEach((x,k)=>{const ti=k+1,side=SD[ti],cfg={id,nm:G.pn,ru:packRules(RU_),mp:M.id,ms:M.sd,W,n,you:ti,sd:SD,av:av.map(a=>a.map(R)),pt:PT.map(p=>[p.x,p.y,p.r,R(p.a*100),p.side]),f:fl.map(packF),...(J?{d:diff,nc,en:packF(J.enemy),fo:EN.filter(s=>s.C.st).map(s=>[R(s.x),R(s.y),R(s.a*100)]),ob:G.obj,z:G.zone?[R(G.zone.x),R(G.zone.y),G.zone.r]:0}:{}),ev:[TODK.indexOf(G.env.t),WTHK.indexOf(G.env.w)],cp:G.cap?[G.cap.tg,...G.cap.pts.map(p=>[p.x,p.y,p.r])]:0};
+ gs.forEach((x,k)=>{const ti=k+1,side=SD[ti],cfg={id,hl:1,nm:G.pn,ru:packRules(RU_),mp:M.id,ms:M.sd,W,n,you:ti,sd:SD,av:av.map(a=>a.map(R)),pt:PT.map(p=>[p.x,p.y,p.r,R(p.a*100),p.side]),f:fl.map(packF),...(J?{d:diff,nc,en:packF(J.enemy),fo:EN.filter(s=>s.C.st).map(s=>[R(s.x),R(s.y),R(s.a*100)]),ob:G.obj,z:G.zone?[R(G.zone.x),R(G.zone.y),G.zone.r]:0}:{}),ev:[TODK.indexOf(G.env.t),WTHK.indexOf(G.env.w)],cp:G.cap?[G.cap.tg,...G.cap.pts.map(p=>[p.x,p.y,p.r])]:0};
   NET.ch[ti]={side,slot:ti,ls:x.ls,peer:x.peer,r:NET.pr[x.ls]||null,cfg,cfgAck:false,evq:[],es:0,lastCmd:0,sendT:0,gst:null,miss:0,end:0,out:false}});
  beginBattle(...startBan(n))}
 // title and line shown when an online battle begins
@@ -3508,7 +3548,7 @@ function coopScn(fl,ru){let ty=COB[ru.co]||'all';if(ty==='rnd')ty=TKK[Math.rando
  return{obj:ob,enemy:en,seed:M.seed,ring:ty==='brk',fort:ty==='shore'?(d>1?4:3)+n-1:0,cargo:ty==='esc'?3+n:ty==='hold'?3:0,map:ty==='shore'&&!TKSH.includes(mapSel)?TKSH[Math.random()*TKSH.length|0]:null}}
 function startGuest(cfg){
  const n=clamp(cfg.n|0,2,4),you=clamp(cfg.you|0,1,n-1),RU_=cleanRules(cfg.ru),gm=RU_.gm,SD=Array.from({length:n},(_,i)=>gm===2?1:gm?(i&&Array.isArray(cfg.sd)&&cfg.sd[i]===0?0:1):SIDES[i]),g=SD[you];
- G.pvp=true;G.gm=gm;G.coop=gm===2;G.rules=RU_;if(G.coop){if(G.saveDiff==null)G.saveDiff=diff;diff=RU_.cd}G.net='guest';G.sandbox=false;G.scn=null;G.obj=null;G.tut=null;GRP={};G.grpA=false;G.aim=null;G.way=false;$('coach').hidden=true;resetWorld();
+ G.pvp=true;G.gm=gm;G.coop=gm===2;G.rules=RU_;if(G.coop){if(G.saveDiff==null)G.saveDiff=diff;diff=RU_.cd}G.net='guest';G.sandbox=false;G.scn=null;G.obj=null;G.tut=null;GRP={};G.grpA=false;G.aim=null;G.way=false;$('coach').hidden=true;resetWorld();G.noHill=!cfg.hl;
  setWorld(SIZES.some(z=>z[0]===cfg.W)&&!(n>2&&!gm&&cfg.W<8400)?cfg.W:n>2&&!gm?8400:6000);const num=(v,a,b)=>clamp(+v||0,a,b),nc=G.coop?clamp(cfg.nc|0,0,8):0,av=gm&&Array.isArray(cfg.av)?cfg.av.slice(0,2).map(a=>[num(a&&a[0],0,WORLD),num(a&&a[1],0,WORLD),num(a&&a[2],100,WORLD)]):avoidFor(n);applyMap(genMap(MAPS[cfg.mp]?cfg.mp:'arch',av,(cfg.ms|0)||1,gm?2:n),true);PT=(Array.isArray(cfg.pt)?cfg.pt:[]).slice(0,4).filter(Array.isArray).map(p=>mkPort(num(p[0],0,WORLD),num(p[1],0,WORLD),num(p[2],200,500),num(p[3],-700,700)/100,locSide(g,clamp(p[4]|0,0,3))));portLand(PT);paintMap();
  const C=CORNERS(),fl=Array.from({length:n},(_,i)=>validFleet(unpackF((cfg.f||[])[i]),1e9)),L=gm?teamSpawn(fl,SD,nc):fl.map((f,ti)=>({side:SD[ti],slot:ti,ships:spawnFleet(f,SD[ti],C[ti].x,C[ti].y,C[ti].a)}));for(const t of L){t.side=locSide(g,t.side);for(const s of t.ships){s.side=t.side;for(const q of s.wing)q.side=t.side}}
  if(G.coop){const E_=unpackF(cfg.en).slice(0,MAXSB).map(f=>mkShip(f,0,P0.x,P0.y,0,'',0));for(const p of(Array.isArray(cfg.fo)?cfg.fo:[]).slice(0,8))if(Array.isArray(p))E_.push(mkShip({s:'fort',u:[0,0,0,0]},0,num(p[0],0,WORLD),num(p[1],0,WORLD),(+p[2]||0)/100,'',0));L.push({side:0,slot:AISLOT,ships:E_});G.obj=cleanObj(cfg.ob);if(Array.isArray(cfg.z))G.zone={x:num(cfg.z[0],0,WORLD),y:num(cfg.z[1],0,WORLD),r:num(cfg.z[2],50,2000)}}
@@ -3648,7 +3688,7 @@ function update(dt){
   for(const s of SH){s.ha=s.a+.5*s.turnDir;stepShip(s,dt)}
   for(const q of AW){q.fuel=999;stepAir(q,dt)}
   if(Math.random()<dt*.5){const s=SH[Math.random()*SH.length|0];if(s&&s.C.W.gun){const P=s.C.W.gun;BL.push({x0:s.x,y0:s.y,x1:s.x+rnd(-320,320),y1:s.y+rnd(-320,320),t:0,T:1,side:s.side,big:P.big})}}
-  for(const b of BL){b.t+=dt;if(b.t>=b.T){impact(b);b.dead=1}}BL=BL.filter(b=>!b.dead);stepSmoke(dt)}
+  for(const b of BL)if(fly1(b,dt)){impact(b);b.dead=1}BL=BL.filter(b=>!b.dead);stepSmoke(dt)}
  else if(G.net==='guest'){stepEnv(dt);guestStep(dt)}
  else{
   stepEnv(dt);
@@ -3657,7 +3697,7 @@ function update(dt){
   for(const s of SH)stepShip(s,dt);if(G.phase==='battle')stepPorts(dt);
   for(const q of AW)stepAir(q,dt);for(const q of EW)stepAir(q,dt);
   refresh();airCombat(dt);separate();
-  for(const b of BL){b.t+=dt;if(b.t>=b.T){impact(b);b.dead=1}}BL=BL.filter(b=>!b.dead);
+  for(const b of BL)if(fly1(b,dt)){impact(b);b.dead=1}BL=BL.filter(b=>!b.dead);
   G.pA=(G.pA||0)+dt;if(G.pA>=.1){spotProj(G.pA);stepMines(G.pA);if(G.phase==='battle')stepCap(G.pA);G.pA=0}
   stepTorps(dt);stepMissiles(dt);stepDC(dt);stepSmoke(dt);stepFxLists(dt);
   if(G.phase==='battle'){let why;
@@ -3677,7 +3717,7 @@ function update(dt){
 function stepFxLists(dt){
  for(const sc of SC)sc.t+=dt;SC=SC.filter(s=>s.t<s.T+.6);
  for(const m of ESM)m.t+=dt;ESM=ESM.filter(m=>m.t<m.T);
- if(G.phase!=='hangar'&&!(G.t<G.exT&&G.exT<G.t+1)){G.exT=G.t+.25;eg.fillStyle='#fff';for(const u of OWA){eg.beginPath();eg.arc(u.x/FK,u.y/FK,fogR(u)/FK,0,TAU);eg.fill()}for(const q of AWF){eg.beginPath();eg.arc(q.x/FK,q.y/FK,FOGA*ENV.s/FK,0,TAU);eg.fill()}}}
+ if(G.phase!=='hangar'&&!(G.t<G.exT&&G.exT<G.t+1)){G.exT=G.t+.25;eg.fillStyle='#fff';for(const u of OWA){seePath(eg,u,fogR(u));eg.fill()}for(const q of AWF){eg.beginPath();eg.arc(q.x/FK,q.y/FK,FOGA*ENV.s/FK,0,TAU);eg.fill()}}}
 
 // ---------- guest side ----------
 // everything received from the host is reduced to plain, in-range numbers before it is used
@@ -3692,10 +3732,10 @@ function guestStep(dt){
  for(const q of [...AW,...EW]){if(q.tx==null)continue;const k=Math.min(1,dt/PACE*8);q.x+=(q.tx-q.x)*k;q.y+=(q.ty-q.y)*k;q.a+=adiff(q.tA,q.a)*k}
  for(const e of EN)if(!e.dead&&!det(e))e.lt+=dt;
  refresh();
- for(const b of BL){b.t+=dt;if(b.t>=b.T)b.dead=1}BL=BL.filter(b=>!b.dead);
+ for(const b of BL)if(fly1(b,dt)){if(b.kb)hillFx(b);b.dead=1}BL=BL.filter(b=>!b.dead);
  stepTorps(dt);stepMissiles(dt);stepDC(dt);stepSmoke(dt);stepFxLists(dt)}
 function applySnap(S){S=wire(S);
- if(typeof S.t==='number')G.time=S.t/10;G.spd=S.sp||1;$('bspd').textContent=G.spd+'×';
+ if(typeof S.t==='number')G.time=S.t/10;
  if(Array.isArray(S.hv))while(G.hv.length<S.hv.length&&G.hv.length<8){const h=S.hv[G.hv.length];G.hv.push(h);if(Array.isArray(h)&&G.pl[h[0]|0]!=null&&G.pl[h[0]|0]===G.pl[h[1]|0])handOver(h[0]|0,h[1]|0)}
  if(G.coop&&S.op!==undefined)G.opN=Array.isArray(S.op)?[S.op[0]|0,S.op[1]|0]:null;
  arr(S.o).forEach(q=>{if(!Array.isArray(q))return;const s=OW[q[0]|0],r=q.slice(1);if(!s)return;setT(s,r[0],r[1],r[2]/100,s.tx==null);s.hp=+r[3]||0;const f=r[4]|0;if(f&1&&!s.dead){s.dead=.001;s.sel=false;s.order=null}s.sub=!!(f&2);if(G.t>(s.ordT||0)){if(!(f&16)){s.order=null;s.wq=[]}else while(s.wq.length>Math.max(0,f>>8))nextOrd(s)}s.srT=f&32?1:0;s.pt=f&128?1:f&8?2:0;s.evis=!!(f&64);s.etr=0;s.fires=Array(few(r[5],9)).fill(1);s.o2=(r[6]||0)/100;s.srCD=r[7]||0;s.smk=r[8]||0;s.ammo=AMMO[r[9]]||'auto';for(const w of s.weps)if(w.k==='msl')w.am=r[10]|0;else if(w.k==='sam')w.am=r[11]|0;if(s.cls==='cv')s.res=r[12]|0;if(s.C.BST){const b=r[13]|0;s.bst=Math.max(0,b);s.bstCD=Math.max(0,-b)}setBits(s,r[14]|0);s.swp=!!(r[14]&32);s.dcCD=r[15]|0;if(s.C.MIN){s.mnN=(r[16]|0)%10;s.mnCD=(r[16]|0)/10|0;s.mnL=r[17]|0}});
@@ -3717,7 +3757,7 @@ function applySnap(S){S=wire(S);
  if(Array.isArray(S.rp)){S.rp.forEach(readLog);repUI()}
  if(S.end&&G.phase==='battle'){G.phase='end';const win=S.end===2;G.byS=capWin()!=null;G.why=typeof S.ew==='string'&&BAN[S.ew]?S.ew:0;showMsg(G.byS?(win?'swin':'slose'):win?(G.obj?'owin':'win'):G.why||'lose');setTimeout(()=>endGame(win),1500)}}
 function applyEv(ev){ev=wire(ev);const k=ev[1],sz=clamp(ev[4]/10||0,0,6);
- if(k==='s'){BL.push({x0:ev[2],y0:ev[3],x1:ev[4],y1:ev[5],T:clamp(ev[6]/100||1,.1,30),t:-clamp(ev[7]/100||0,0,10),side:ev[8],big:!!ev[9],bomb:!!ev[10],ap:ev[11]===1,sap:ev[11]===2,cos:1});if(!ev[10]){if(!ev[7])snd(ev[9]?'gunL':'gunM',ev[2],ev[3],ev[8]);const a=Math.atan2(ev[5]-ev[3],ev[4]-ev[2]);for(const s of SH)if(s.side!==1&&!s.dead&&s.C.gun&&(ev[9]||s.C.c!=='bb')&&hyp(s.x-ev[2],s.y-ev[3])<s.C.L*.6){s.aim=a;s.amL=G.t;break}FX.push({k:'mz',o:ev[8],x:ev[2]+Math.cos(a)*8,y:ev[3]+Math.sin(a)*8,t:-ev[7]/100,T:.18,a,r:ev[9]?15:9})}}
+ if(k==='s'){BL.push({x0:ev[2],y0:ev[3],x1:ev[4],y1:ev[5],T:clamp(ev[6]/100||1,.1,30),t:-clamp(ev[7]/100||0,0,10),side:ev[8],big:!!ev[9],bomb:!!ev[10],ap:ev[11]===1,sap:ev[11]===2,cos:1,H:ev[12]>=0?ev[12]:null,kb:clamp((ev[13]||0)/1000,0,1)});if(!ev[10]){if(!ev[7])snd(ev[9]?'gunL':'gunM',ev[2],ev[3],ev[8]);const a=Math.atan2(ev[5]-ev[3],ev[4]-ev[2]);for(const s of SH)if(s.side!==1&&!s.dead&&s.C.gun&&(ev[9]||s.C.c!=='bb')&&hyp(s.x-ev[2],s.y-ev[3])<s.C.L*.6){s.aim=a;s.amL=G.t;break}FX.push({k:'mz',o:ev[8],x:ev[2]+Math.cos(a)*8,y:ev[3]+Math.sin(a)*8,t:-ev[7]/100,T:.18,a,r:ev[9]?15:9})}}
  else if(k==='h')boom(ev[2],ev[3],sz,ev[5]);
  else if(k==='p'){if(sz>=3)dcBlast(ev[2],ev[3],ev[5]);else splash(ev[2],ev[3],sz,ev[5])}
  else if(k==='c')dcAdd(ev[2],ev[3],ev.slice(6),ev[4],ev[5],0,null);
@@ -3782,7 +3822,7 @@ function sendCh(ch){if(!ch.r)return;const g=ch.side,p={q:ch.lastCmd,c:ch.cfgAck?
   const qe=[];for(const q of ALLQ){if(q.side===g||!flying(q))continue;if(q.V[g]||q.K[g]>0)qe.push([q.gid,R(q.x),R(q.y),R(q.a*100),q.n])}
   const tp=TP.filter(t=>seenP(t,g)).map(t=>[R(t.x),R(t.y),R(t.a*100),R(t.v),locSide(g,t.side)]);
   const ms=MS.filter(m=>m.kind==='sam'?m.side===g||visTo(g,m.x,m.y,300):seenP(m,g)).map(m=>[R(m.x),R(m.y),R(m.a*100),R(m.v),locSide(g,m.side),m.kind==='sam'?1:0]);
-  p.s={t:R(G.time*10),o,...(G.gm?{al,qb}:{}),...(G.hv.length?{hv:G.hv}:{}),...(G.coop?{op:objProg()||0,ew:ch.end&&!G.win?G.why||0:0}:{}),e,qa,qe,tp,ms,k:[G.ltm[g]||0,G.kt[g]||0,G.kvt[g]||0],sp:G.spd,end:ch.end,ev:[TODK.indexOf(G.env.t),WTHK.indexOf(G.env.w)],pc:R(PACE*100)};
+  p.s={t:R(G.time*10),o,...(G.gm?{al,qb}:{}),...(G.hv.length?{hv:G.hv}:{}),...(G.coop?{op:objProg()||0,ew:ch.end&&!G.win?G.why||0:0}:{}),e,qa,qe,tp,ms,k:[G.ltm[g]||0,G.kt[g]||0,G.kvt[g]||0],sp:1,end:ch.end,ev:[TODK.indexOf(G.env.t),WTHK.indexOf(G.env.w)],pc:R(PACE*100)};
   if(ch.end&&SH.length){const i=(ch.rpi||0)%SH.length;p.s.rp=SH.slice(i,i+8).map(packLog);ch.rpi=i+8>=SH.length?0:i+8}
   if(G.cap)p.s.cp=[G.cap.pts.map(q=>[q.own==null?-1:locSide(g,q.own),q.by==null?-1:locSide(g,q.by),R(q.p*100),q.ct?1:0]),TEAMS.map(t=>[locSide(g,t),R(G.cap.sc[t])])];
   {const L=MN.filter(m=>mineKnown(m,g));p.s.mc=L.length;if(L.length){const st=ch.mi=(ch.mi||0)%L.length;p.s.mn=[];for(let i=0;i<Math.min(8,L.length);i++){const m=L[(st+i)%L.length];p.s.mn.push([m.id,R(m.x),R(m.y),locSide(g,m.side)])}ch.mi=st+8}}
@@ -3816,8 +3856,8 @@ function netTick(dt){
 
 // ---------- room rules panel ----------
 const RCTL=[['mt','发射鱼雷',['玩家自定','只能手动','只能自动']],['mm','发射反舰导弹',['玩家自定','只能手动','只能自动']],['ma','舰载机',['玩家自定','全部手动指挥','自动出击和拦截']],['ad','损管',['玩家自定','全部自动','全部手动']]];
-const RSW=[['ss','允许潜艇'],['cv','允许航母'],['mn','允许布雷'],['cp','允许舰长'],['up','允许升级'],['sp','允许房主加速']];
-const RSEL=()=>[...RCTL.map(([k,n,o])=>[k,n,o.map((t,i)=>[i,t])]),['era','舰船时代',[[0,'不限'],[1,'二战和冷战'],[2,'仅二战']]],['mx','每人最多舰船',[4,6,8,10,12,MAXN].map(n=>[n,shipsN(n)])],['sz','地图大小',[[0,'自动'],...SIZES.map(z=>[z[0],z[1]])]],['pc','战斗节奏',[[-1,'按房主设置'],...PACES.map((q,i)=>[i,q[0]])]]];
+const RSW=[['ss','允许潜艇'],['cv','允许航母'],['mn','允许布雷'],['cp','允许舰长'],['up','允许升级']];
+const RSEL=()=>[...RCTL.map(([k,n,o])=>[k,n,o.map((t,i)=>[i,t])]),['era','舰船时代',[[0,'不限'],[1,'二战和冷战'],[2,'仅二战']]],['mx','每人最多舰船',[4,6,8,10,12,MAXN].map(n=>[n,shipsN(n)])],['sz','地图大小',[[0,'自动'],...SIZES.map(z=>[z[0],z[1]])]],['pc','战斗节奏',[[-1,'按房主设置'],...PACES.slice(0,PCMAX+1).map((q,i)=>[i,q[0]])]]];
 // the host edits, guests see the same list as text; anything that differs from the defaults is marked
 function ruleUI(host){const r=host?NET.rules:rules(),D=RULE0(),sig=(host?'h':'g')+JSON.stringify(r),b=$('rules');if(b.dataset.s===sig)return;b.dataset.s=sig;const ch=RULEK.filter(k=>!RULEM.includes(k)&&r[k]!==D[k]).length;
  $('ruleN').textContent=ch?`已改 ${ch} 项`:'全部默认';
@@ -3844,18 +3884,32 @@ function drawSquad(c,q,U0){const nr=scale*DPR>1.5,U=Math.max(U0,nr?.62:0),sz=U*.
  for(let i=0;i<q.n;i++){const[x,y]=sqPos(q,i);plane(c,x+20*sz,y+28*sz,q.a,sz,'rgba(0,10,20,.22)',q.type,q.jet)}
  for(let i=0;i<q.n;i++){const[x,y]=sqPos(q,i);plane(c,x,y,q.a,sz,col,q.type,q.jet);if(nr&&q.type!=='hl')planeFx(c,x,y,q.a,sz,q.type,q.jet,1);if(q.side!==1){c.fillStyle=tc(q);c.beginPath();c.arc(x+Math.cos(q.a)*5*sz,y+Math.sin(q.a)*5*sz,1.6*sz,0,TAU);c.fill()}}}
 function diamond(c,x,y,r){c.beginPath();c.moveTo(x,y-r);c.lineTo(x+r,y);c.lineTo(x,y+r);c.lineTo(x-r,y);c.closePath()}
+// the part of the circle a ship can look over, as an outline; kept until the ship has moved
+function seePoly(u,r){const q=u.vp;if(q&&Math.abs(q.x-u.x)<14&&Math.abs(q.y-u.y)<14&&q.r===r&&q.g===HG)return q.p;const p=[];for(let i=0;i<96;i++){const a=i*TAU/96,c=Math.cos(a),n=Math.sin(a);let d=Math.max(stS(u),HC);for(;d<r;d+=HC*.8)if(mtnH(u.x+c*d,u.y+n*d)>SEEH)break;d=Math.min(r,Math.max(120,d+HC*1.6));p.push(u.x+c*d,u.y+n*d)}u.vp={x:u.x,y:u.y,r,g:HG,p};return p}
+function seePath(c,u,r){c.beginPath();if(u.kind!=='ship'||!hillsOn()||HGmx<=SEEH){c.arc(u.x/FK,u.y/FK,r/FK,0,TAU);return}const p=seePoly(u,r);c.moveTo(p[0]/FK,p[1]/FK);for(let i=2;i<p.length;i+=2)c.lineTo(p[i]/FK,p[i+1]/FK);c.closePath()}
+// water inside the reach of the guns that a hill keeps the shells from: worked out along rays, painted as a small hatched picture
+const DZT={};
+function deadZone(s){const r=s.C.W.gun.r,q=s.dz;if(q&&Math.abs(q.x-s.x)<18&&Math.abs(q.y-s.y)<18&&q.r===r&&q.g===HG)return q;const M=Math.floor(r/HC),h=new Float32Array(M+2),N=144,B=new Float32Array((N+1)*(M+2));let any=0;
+ for(let i=0;i<N;i++){const a=i*TAU/N,c=Math.cos(a),n=Math.sin(a);let mx_=0;for(let j=1;j<=M;j++){h[j]=mtnH(s.x+c*j*HC,s.y+n*j*HC);if(h[j]>mx_)mx_=h[j]}if(mx_<=LOWH)continue;
+  for(let m=2;m<=M;m++){const H_=arcH(m*HC,r)*4;for(let j=1;j<m;j++)if(h[j]>LOWH){const k=j/m;if(h[j]>k*(1-k)*H_+LOWH){B[i*(M+2)+m]=1;any=1;break}}}}
+ B.copyWithin(N*(M+2),0,M+2);const o={x:s.x,y:s.y,r,g:HG,cv:null};s.dz=o;if(!any)return o;
+ const Z=Math.ceil(r/5),key=Z+'_'+M;let T_=DZT[key];if(!T_){T_=DZT[key]={a:new Float32Array(Z*Z),d:new Float32Array(Z*Z)};for(let y=0;y<Z;y++)for(let x=0;x<Z;x++){const u=(x+.5)*2/Z-1,v=(y+.5)*2/Z-1;let a=Math.atan2(v,u);if(a<0)a+=TAU;T_.a[y*Z+x]=a/TAU*N;T_.d[y*Z+x]=hyp(u,v)*r/HC}}
+ const cv=q&&q.cv&&q.cv.width===Z?q.cv:document.createElement('canvas');cv.width=cv.height=Z;const g=cv.getContext('2d'),im=g.createImageData(Z,Z),D=im.data,px=2*r/Z,X0=s.x-r,Y0=s.y-r;
+ for(let y=0,k=0;y<Z;y++)for(let x=0;x<Z;x++,k++){const d=T_.d[k];if(d>=M||d<1)continue;const a=T_.a[k],i=a|0,m=d|0,fa=a-i,fd=d-m,p=i*(M+2)+m,w=(B[p]*(1-fa)+B[p+M+2]*fa)*(1-fd)+(B[p+1]*(1-fa)+B[p+M+3]*fa)*fd;if(w<.3)continue;
+  const wx=X0+(x+.5)*px,wy=Y0+(y+.5)*px,l=landS(wx,wy);if(l>-2)continue;const t=((wx+wy)%60+60)%60/60,ht=clamp(.5+(.17-Math.abs(t-.5))*60/px/1.7,0,1);D[k*4]=255;D[k*4+1]=92;D[k*4+2]=72;D[k*4+3]=255*clamp((w-.3)*2.5,0,1)*clamp((-l-2)/14,0,1)*(.13+.44*ht)}
+ g.putImageData(im,0,0);o.cv=cv;return o}
 function buildFog(){fg.globalCompositeOperation='source-over';fg.clearRect(0,0,FN,FN);fg.fillStyle=MAP.th.fog;fg.fillRect(0,0,FN,FN);
  fg.globalCompositeOperation='destination-out';fg.globalAlpha=.5;fg.drawImage(expl,0,0);fg.globalAlpha=1;
- for(const u of [...OWA,...AWF]){const x=u.x/FK,y=u.y/FK,r=fogR(u)/FK,g=fg.createRadialGradient(x,y,r*.72,x,y,r);g.addColorStop(0,'rgba(0,0,0,1)');g.addColorStop(1,'rgba(0,0,0,0)');fg.fillStyle=g;fg.beginPath();fg.arc(x,y,r,0,TAU);fg.fill()}
+ for(const u of [...OWA,...AWF]){const x=u.x/FK,y=u.y/FK,r=fogR(u)/FK,g=fg.createRadialGradient(x,y,r*.72,x,y,r);g.addColorStop(0,'rgba(0,0,0,1)');g.addColorStop(1,'rgba(0,0,0,0)');fg.fillStyle=g;seePath(fg,u,fogR(u));fg.fill()}
  fg.globalCompositeOperation='source-over'}
 // planned routes of the selected units: white = ships, cyan = squadrons, red = attack; numbers follow the click order
-function drawRoutes(c){const mv=[],at=[],am=[],dots=[],pts=new Map();
+function drawRoutes(c){const mv=[],at=[],am=[],dots=[],hl=[],pts=new Map();
  for(const u of[...OWA,...AWF]){if(!u.sel||!u.order||(u.kind==='air'&&u.state!=='fly'))continue;const ship=u.kind==='ship',L=[u.order,...u.wq];let px=u.x,py=u.y;
   L.forEach((o,i)=>{let x,y;if(o.type==='move'){x=o.x;y=o.y;(ship?mv:am).push(px,py,x,y);if(ship)dots.push(x,y,i===L.length-1?6:3.5);if(L.length>1){const gx=o.gx!=null?o.gx:x,gy=o.gy!=null?o.gy:y,k=gx+','+gy,q=pts.get(k);if(!q)pts.set(k,[gx,gy,i+1]);else q[2]=Math.max(q[2],i+1)}}
-   else if(o.t){const t=o.t,k=det(t);x=k?t.x:o.lx;y=k?t.y:o.ly;if(x==null)return;at.push(px,py,x,y)}else return;px=x;py=y})}
+   else if(o.t){const t=o.t,k=det(t);x=k?t.x:o.lx;y=k?t.y:o.ly;if(x==null)return;at.push(px,py,x,y);if(ship&&!i&&hillBlk(u)){const gk=u.C.W.gun;for(let j=1;j<60;j++){const q=j/60,X=px+(x-px)*q,Y=py+(y-py)*q;if(mtnH(X,Y)>(gk?4*q*(1-q)*arcH(hyp(x-px,y-py),gk.r)+LOWH:SEEH)){hl.push(X,Y);break}}}}else return;px=x;py=y})}
  c.lineWidth=2/scale;c.setLineDash([7/scale,7/scale]);
  for(const[l,col]of[[mv,'rgba(255,255,255,.5)'],[am,'rgba(140,230,255,.6)'],[at,'rgba(255,77,61,.6)']]){if(!l.length)continue;c.strokeStyle=col;c.beginPath();for(let i=0;i<l.length;i+=4){c.moveTo(l[i],l[i+1]);c.lineTo(l[i+2],l[i+3])}c.stroke()}
- c.setLineDash([]);if(dots.length){c.strokeStyle='rgba(255,255,255,.6)';c.beginPath();for(let i=0;i<dots.length;i+=3){c.moveTo(dots[i]+dots[i+2]/scale,dots[i+1]);c.arc(dots[i],dots[i+1],dots[i+2]/scale,0,TAU)}c.stroke()}
+ c.setLineDash([]);if(hl.length){const q=8/scale;c.lineWidth=3.4/scale;c.lineCap='round';c.strokeStyle='#ff6a5a';c.beginPath();for(let i=0;i<hl.length;i+=2){c.moveTo(hl[i]-q,hl[i+1]-q);c.lineTo(hl[i]+q,hl[i+1]+q);c.moveTo(hl[i]+q,hl[i+1]-q);c.lineTo(hl[i]-q,hl[i+1]+q)}c.stroke();c.lineCap='butt';c.lineWidth=2/scale}if(dots.length){c.strokeStyle='rgba(255,255,255,.6)';c.beginPath();for(let i=0;i<dots.length;i+=3){c.moveTo(dots[i]+dots[i+2]/scale,dots[i+1]);c.arc(dots[i],dots[i+1],dots[i+2]/scale,0,TAU)}c.stroke()}
  if(pts.size){c.font=`700 ${13/scale}px 'Saira Condensed',sans-serif`;c.textAlign='center';for(const[x,y,n]of pts.values()){c.fillStyle='rgba(5,22,36,.88)';c.strokeStyle='#ffd27a';c.lineWidth=2/scale;c.beginPath();c.arc(x,y,11/scale,0,TAU);c.fill();c.stroke();c.fillStyle='#ffd27a';c.fillText(n,x,y+4.6/scale)}}}
 // soft round light used at night
 const glow=document.createElement('canvas');glow.width=glow.height=64;{const g=glow.getContext('2d'),q=g.createRadialGradient(32,32,0,32,32,32);q.addColorStop(0,'rgba(255,214,140,1)');q.addColorStop(.35,'rgba(255,170,80,.45)');q.addColorStop(1,'rgba(255,140,50,0)');g.fillStyle=q;g.fillRect(0,0,64,64)}
@@ -3968,7 +4022,7 @@ function render(dt){
  const fs=13/scale;c.font=`700 ${fs}px 'Noto Sans SC',sans-serif`;c.textAlign='center';
  if(bat){
   const selN=OWA.filter(s=>s.sel).length;
-  for(const s of OWA)if(s.sel&&vis(s.x,s.y,1700)){if(s.C.W.gun&&selN<=4){c.strokeStyle='rgba(255,255,255,.13)';c.lineWidth=2/scale;c.setLineDash([10/scale,10/scale]);c.beginPath();c.arc(s.x,s.y,s.C.W.gun.r,0,TAU);c.stroke();c.setLineDash([])}
+  for(const s of OWA)if(s.sel&&vis(s.x,s.y,1700)){if(s.C.W.gun&&selN<=4){c.strokeStyle='rgba(255,255,255,.13)';c.lineWidth=2/scale;c.setLineDash([10/scale,10/scale]);c.beginPath();c.arc(s.x,s.y,s.C.W.gun.r,0,TAU);c.stroke();c.setLineDash([]);if(hillsOn()&&!s.dead){const z=deadZone(s);if(z.cv){c.imageSmoothingEnabled=true;c.globalAlpha=[0,.85,.5,.36,.28][selN];c.drawImage(z.cv,z.x-z.r,z.y-z.r,z.r*2,z.r*2);c.globalAlpha=1}}}
    if(selN===1&&!s.dead){c.strokeStyle='rgba(140,230,255,.4)';c.lineWidth=1.5/scale;c.setLineDash([3/scale,7/scale]);c.beginPath();c.arc(s.x,s.y,torpR(s),0,TAU);c.stroke();c.setLineDash([])}
    // reach of the depth charges while a submerged boat is near
    if(!s.dead&&s.C.W.dc&&selN<7&&dcTgt(s,2.2)){c.strokeStyle='rgba(255,190,90,.75)';c.lineWidth=1.6/scale;c.setLineDash([8/scale,6/scale]);c.beginPath();c.arc(s.x,s.y,s.C.W.dc.r,0,TAU);c.stroke();c.setLineDash([])}
@@ -3993,7 +4047,7 @@ function render(dt){
  for(const s of SH){if(s.dead||!vis(s.x,s.y,s.C.L)||!showE(s))continue;if(!g3)drawShip(c,s,s.C.L*scale);if(!s.sub&&s.C.fun.length&&Math.abs(s.v||0)>4&&Math.random()<dt*1.3){const[f0,fr,fy]=s.C.fun[Math.random()*s.C.fun.length|0];FX.push({k:'sm',h:g3?s.C.Wd*.24:0,o:s.side,x:s.x+Math.cos(s.a)*f0*s.C.L-Math.sin(s.a)*(fy||0)*s.C.Wd,y:s.y+Math.sin(s.a)*f0*s.C.L+Math.cos(s.a)*(fy||0)*s.C.Wd,vx:7+rnd(-2,2)-Math.cos(s.a)*6,vy:2.5+rnd(-2,2)-Math.sin(s.a)*6,t:0,T:2.4,r:fr*s.C.Wd*.9,c:'120,124,128',al:.22})}}
  if(!g3)for(const b of BL){if(b.t<0)continue;const k=b.t/b.T,x=b.x0+(b.x1-b.x0)*k,y=b.y0+(b.y1-b.y0)*k;if(!vis(x,y,30))continue;
   const US=Math.max(U,nr?.62:0);if(b.bomb){const h=(1-k)*30,a=Math.atan2(b.y1-b.y0,b.x1-b.x0);c.fillStyle='rgba(0,10,20,.28)';c.beginPath();c.arc(x+h*.5,y+h*.35,1.8*US,0,TAU);c.fill();drawBomb(c,x,y-h,a,US*(1.25-.35*k),nr);continue}
-  const hh=Math.min(110,b.T*40),h=Math.sin(PI*k)*hh,dx=b.x1-b.x0,dy=b.y1-b.y0-PI*Math.cos(PI*k)*hh,a=Math.atan2(dy,dx),ca=Math.cos(a),sa=Math.sin(a),r=(b.big?3.2:2.2)*US,ty=b.ap?1:b.sap?2:0,ly=y-h,own=b.side===1,tl=Math.min(1,k*9)*r*(b.big?9:7);
+  const hh=b.H!=null?b.H*.5:Math.min(110,b.T*40),h=b.H!=null?4*k*(1-k)*hh:Math.sin(PI*k)*hh,dx=b.x1-b.x0,dy=b.y1-b.y0-(b.H!=null?4*(1-2*k):PI*Math.cos(PI*k))*hh,a=Math.atan2(dy,dx),ca=Math.cos(a),sa=Math.sin(a),r=(b.big?3.2:2.2)*US,ty=b.ap?1:b.sap?2:0,ly=y-h,own=b.side===1,tl=Math.min(1,k*9)*r*(b.big?9:7);
   c.fillStyle='rgba(0,10,20,.25)';c.beginPath();c.ellipse(x,y,r*1.5,r*.6,Math.atan2(b.y1-b.y0,b.x1-b.x0),0,TAU);c.fill();
   // tracer: bright behind the shell, fading out
   const tc0=own?(ty===1?'190,226,255':ty===2?'255,176,96':'255,226,150'):'255,150,130';
@@ -4114,7 +4168,7 @@ function hud(){
  $('s2').textContent=`${G.obj&&G.obj.lim?leftTxt(mmss(Math.max(0,G.obj.lim-G.time))):String(t/60|0).padStart(2,'0')+':'+String(t%60).padStart(2,'0')} · ${envName()} · 发现敌人 ${lk}`;
  RC.forEach((b,i)=>{const u=RU[i];const dead=u.kind==='ship'?!!u.dead:u.n<=0;b.classList.toggle('sel',!!u.sel);b.classList.toggle('dead',dead);const bar=b.querySelector('u'),sm=b.querySelector('small');
   if(u.kind==='ship'){bar.style.width=(u.hp/u.max*100)+'%';bar.style.background=u.hp/u.max<.3?'#ff4d3d':'#fff';const rd=b.querySelector('.rd');if(rd)rd.classList.toggle('cool',u.srCD>0||dead);
-   const mw=u.C.msl&&u.weps.find(w=>w.k==='msl'||w.k==='sam');sm.textContent=dead?'已沉没':u.cls==='ss'?`${u.sub?'潜航':'水面'} ${u.C.bat>999?'核动力':`电池${Math.round(u.o2*100)}%`}`:`${fmt(Math.max(0,u.hp))}${u.pt===1?' · 补给中':''}${hurtN(u)?' · '+dmgList(u).join(' '):''}${mw?` · ${u.C.msn||MSN[u.C.msl]}${mw.am}`:''}${u.cls==='cv'?` · 后备 ${u.res|0}`:''}${u.C.W.gun?' · '+ammoN(u):''}`}
+   const mw=u.C.msl&&u.weps.find(w=>w.k==='msl'||w.k==='sam');sm.textContent=dead?'已沉没':u.cls==='ss'?`${u.sub?'潜航':'水面'} ${u.C.bat>999?'核动力':`电池${Math.round(u.o2*100)}%`}`:`${hillBlk(u)?'被山挡住'+' · ':''}${fmt(Math.max(0,u.hp))}${u.pt===1?' · 补给中':''}${hurtN(u)?' · '+dmgList(u).join(' '):''}${mw?` · ${u.C.msn||MSN[u.C.msl]}${mw.am}`:''}${u.cls==='cv'?` · 后备 ${u.res|0}`:''}${u.C.W.gun?' · '+ammoN(u):''}`}
   else{sm.textContent=`${qState(u)} · ${Math.max(0,u.n)} 架`;bar.style.width=(flying(u)?u.fuel/u.T.fuel:u.n/u.max)*100+'%'}});
  {const h=$('stat').offsetHeight;if(h&&h!==G.sth){G.sth=h;document.documentElement.style.setProperty('--st',h+'px')}}
  if(!G.ptH&&!G.tut&&G.phase==='battle'&&G.time>20&&PT.some(p=>p.side===1)&&OWA.some(s=>ctl(s)&&!s.C.civ&&s.hp<s.max*.4)){G.ptH=1;toast(ptTip())}
@@ -4292,6 +4346,9 @@ function edgeMarks(c){const now=performance.now(),x0=30,x1=W-30,y0=74,y1=H-190;f
   c.save();c.translate(x,y);c.fillStyle='rgba(5,22,36,.9)';c.strokeStyle=SLC[m.slot]||'#fff';c.lineWidth=2.4;c.beginPath();c.arc(0,0,15,0,TAU);c.fill();c.stroke();c.save();c.rotate(a);c.fillStyle=SLC[m.slot]||'#fff';c.beginPath();c.moveTo(25,0);c.lineTo(17,-6);c.lineTo(17,6);c.fill();c.restore();c.translate(-9.500,-9.500);c.scale(19/24,19/24);c.strokeStyle=SIGM[m.ty][1];c.lineWidth=2.6;c.lineJoin=c.lineCap='round';c.stroke(SIGQ[m.ty]);c.restore()}}
 // ---------- patch notes: one entry for every version, newest first (the build stops when the current version has none) ----------
 const NOTES=[
+ {v:'1.5.3',d:'2027-01-02',s:[
+  ['改动',['高山会挡住水面舰艇的视线，炮弹会打在山坡上。沙洲、浮冰和低矮的岛屿挡不住。','炮弹弹道改为近距离平直、远距离落角大。远处的炮弹可以越过山顶，躲得离山脚越近越安全。','飞机不受山的影响；雷达、水听和听音器仍能隔山发现敌舰；双方相距 2 km 以内时一定能互相发现。','反舰导弹可以飞过沙洲和低矮的陆地，只有高山能挡住；以前碰到任何陆地都会爆炸。','选中战舰时，主炮射程圈里打不到的海面画上红色斜线；山后看不到的海面会变暗；攻击路线被山挡住的地方画出红叉。','下令攻击后，如果目标被山挡住，战舰会自动绕到能开火的位置，舰艇卡片上显示「被山挡住」。电脑的战舰也会这样走位。','自动发射鱼雷前会先看中间有没有陆地，不再把鱼雷打到岸上。','段位赛的钻石 3、大师 4、宗师 2 级，敌方的苏联和俄罗斯舰队比相邻级别难得多，减弱了一些。','联机对战的速度固定，取消倍速按钮和房间规则里的「允许房主加速」。房间的战斗节奏最快为默认的「慢」，不能再选「原速」。单人模式不变。']]],
+  n:'可以和 1.4.3 到 1.5.2 的版本一起联机，山的遮挡和固定速度以房主的版本为准。段位和存档继续使用。'},
  {v:'1.5.2',d:'2027-01-02',s:[
   ['改动',['人机段位赛的编队点数改为随段位增加：黑铁 1,000 点，青铜 2,000 点，每升一个段位多 1,000 点，宗师 9,000 点。','45 级的敌方舰队全部按新点数重新编排：黑铁双方都只有几艘船，越往上规模越大，宗师的敌方舰队有 16 艘、约 11,700 到 13,000 点。','每个段位各有 5 套编队，升到新段位时会先沿用上一段位的编队，再用多出来的点数加船。','驱逐舰的深水炸弹重做：不开水听就能听到下潜潜艇的距离从 3 km 提高到 5 km（二战）、6.5 km（冷战）和 7.5 km（现代），进入射程后自动投放；射程从约 2.8 km 提高到 3.5、5 和 6 km；一组从 3 枚增加到 6、8 和 10 枚，单枚伤害相应降低。','武器栏的「深弹」可以手动投放（快捷键 L）。附近没有发现潜艇时也能投，炸中就能找出藏着的潜艇。','深弹的投放、入水和水下爆炸都有新的画面；选中驱逐舰并且附近有潜艇时，橙色虚线圈显示深弹射程。']],
   ['修复',['过关后点「重新挑战」会直接打下一级，现在会重打刚才那一级。']]],
@@ -4470,7 +4527,7 @@ $('aAll').addEventListener('click',selAll);
 $('bsig').addEventListener('click',()=>{if(G.sg!=null){G.sg=null;hud();return}sigPanel(!G.sgp)});
 $('sigp').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const q=b.dataset;if(q.sm!=null)sigArm(+q.sm);else if(q.sq!=null)sigSay(+q.sq);else sigClr()});
 $('sigf').addEventListener('click',e=>{const b=e.target.closest('[data-sf]'),f=b&&SGF[+b.dataset.sf];if(f&&f.at){cam.x=f.at.x;cam.y=f.at.y;clampCam()}});
-$('bspd').addEventListener('click',()=>{if(G.net==='guest'||(G.pvp&&G.rules&&!G.rules.sp))return;G.spd=G.spd%(G.pvp?3:4)+1;$('bspd').textContent=G.spd+'×'});
+$('bspd').addEventListener('click',()=>{if(G.pvp)return;G.spd=G.spd%4+1;$('bspd').textContent=G.spd+'×'});
 $('bp').addEventListener('click',()=>{if(G.pvp)pvpMenu(true);else setPause(true)});
 $('resume').addEventListener('click',()=>{if(G.pvp)$('pause').hidden=true;else setPause(false)});
 $('quit').addEventListener('click',()=>{if(G.pvp)surrender();else showHangar()});
@@ -4586,7 +4643,7 @@ function gfxTick(ms){if(GFX!=='auto'||!GL3||!GL3.on||document.hidden||ms>400){GF
 // models that will be needed soon are made ahead of time, one at a time
 let wmT=0;function gfxWarm(now){if(!g3||V3K||now<wmT||document.hidden)return;const bt=G.phase==='battle';wmT=now+(bt?30:260);const L=bt?SH.map(s=>s.key):[...fleet.map(f=>f.s),...(G.mode==='ai'?rkFoe(rkCur()).f.map(x=>x.s):[])];if(!GL3.warm(L))wmT=now+(bt?900:1500)}
 function loop(now){requestAnimationFrame(loop);if(g3&&last&&now-last<10)return;if(last)gfxTick(now-last);gfxWarm(now);const dt=last?Math.min(.05,(now-last)/1000):0;if(!LOQ&&!g3&&last&&scale*DPR>.9&&!document.hidden){SLOW=clamp(SLOW+(now-last>48&&now-last<400?1:-1.5),0,120);if(SLOW>=120)LOQ=true}last=now;
- if(!G.paused){const n=G.phase==='battle'&&G.net!=='guest'?G.spd:1;const pd=dt*PACE;for(let i=0;i<n;i++){G.t+=pd;update(pd)}}
+ if(!G.paused){const n=G.phase==='battle'&&!G.pvp?G.spd:1;const pd=dt*PACE;for(let i=0;i<n;i++){G.t+=pd;update(pd)}}
  try{netTick(dt);lobbyTick()}catch(e){}
  if(G.tut&&!G.paused)tutTick();
  if(V3K&&G.phase!=='hangar')v3Close();if(V3K)GL3.viewFrame(dt);else if(g3&&G.phase==='hangar'&&!$('fleetp').hidden)GL3.thumbs();else if(!g3||G.phase!=='hangar'||(mFr=!mFr))render(G.paused?0:g3&&G.phase==='hangar'?dt*2:dt);hudT-=dt;if(hudT<=0){hudT=.25;hud();if(G.phase==='hangar'&&NET.r)lobbyUI()}}
