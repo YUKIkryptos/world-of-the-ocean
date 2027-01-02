@@ -9602,5 +9602,69 @@
 "发布前修复：联机时的攻击提示用了房主的语言。": [
 "Fixed before release: attack messages online appeared in the host's language.",
 "公開前に修正：オンラインの攻撃メッセージがホストの言語で表示されていました。"
+],
+"美国末代驱逐舰：6 门 127mm 速射炮，两座五联装鱼雷射程 20.5 km。": [
+"The last US destroyer class: six rapid-fire 127 mm guns, two quintuple torpedo mounts with 20.5 km range.",
+"米国最後の駆逐艦：127mm速射砲6門、射程20.5kmの5連装魚雷2基。"
+],
+"鱼雷驱逐舰：三座五联装 610mm 鱼雷，射程 25 km，航速 39 节。": [
+"Torpedo destroyer: three quintuple 610 mm mounts with 25 km range, 39 knots.",
+"雷撃駆逐艦：610mm 5連装魚雷3基、射程25km、速度39ノット。"
+],
+"美国潜艇：鱼雷伤害高、射程 11.5 km，听音器能听到 9 km 内的水面舰。": [
+"US submarine: hard-hitting 11.5 km torpedoes; sonar hears surface ships within 9 km.",
+"米潜水艦：魚雷威力が高く射程11.5km。ソナーで9km以内の水上艦を探知。"
+],
+"核动力攻击潜艇：不受电池限制、可以一直潜航，水下 33 节，鱼雷射程 17.5 km，还能发射鱼叉导弹。": [
+"Nuclear attack submarine: no battery limit, so it can stay submerged; 33 knots underwater, 17.5 km torpedoes, and it can fire Harpoons.",
+"原子力攻撃型潜水艦。電池の制限がなくずっと潜航できる。水中33ノット、魚雷射程17.5km、ハープーンも発射可能。"
+],
+"日本驱逐舰：隐蔽好，鱼雷射程 15 km。": [
+"Japanese destroyer: stealthy, with 15 km torpedoes.",
+"日本駆逐艦：見つかりにくく、魚雷射程 15 km。"
+],
+"法国新一代攻击核潜艇：X 形尾舵，很安静，鱼雷射程 20 km、装填快。": [
+"New-generation French attack submarine: X-shaped stern planes, very quiet, 20 km torpedoes that reload fast.",
+"フランスの新世代攻撃型原潜：X字形の艦尾舵、とても静か。魚雷は射程20kmで装填も速い。"
+],
+"：战舰发现驶来的鱼雷后会自动转向躲避，但要过一会儿才有反应：驱逐舰约 1.6 秒，巡洋舰约 2.4 秒，战列舰和航母约 3 秒。看到鱼雷时最好自己下令转向，别只靠自动躲避。靠近驱逐舰和潜艇时记得开水听。": [
+": ships turn away on their own once they spot an incoming torpedo, but only after a moment: about 1.6 seconds for destroyers, 2.4 for cruisers and 3 for battleships and carriers. When you see torpedoes, give the order to turn yourself instead of relying on it. Switch on hydro when you get close to destroyers and submarines.",
+"：艦は迫る魚雷を発見すると自動で回避するが、反応するまで少しかかる。駆逐艦は約 1.6 秒、巡洋艦は約 2.4 秒、戦艦と空母は約 3 秒。魚雷が見えたら自動に頼らず、自分で旋回を命じよう。駆逐艦や潜水艦に近づくときはソナーを使おう。"
+],
+"鱼雷射程提高 25%，例如弗莱彻从 10.5 km 提高到 13 km。鱼雷伤害降低 10%，鱼雷机也一样。": [
+"Torpedo range is 25% longer; Fletcher, for example, goes from 10.5 km to 13 km. Torpedo damage is 10% lower, including torpedoes dropped by aircraft.",
+"魚雷の射程が 25% 伸びました。例えばフレッチャーは 10.5 km から 13 km になります。魚雷のダメージは雷撃機の魚雷も含めて 10% 下がりました。"
+],
+"战舰自动躲避鱼雷的反应变慢，鱼雷更容易命中：发现鱼雷后，驱逐舰约 1.6 秒、巡洋舰约 2.4 秒、战列舰和航母约 3 秒才开始转向，以前是立刻转向。": [
+"Ships react more slowly when they dodge torpedoes on their own, so torpedoes hit more often. After spotting one, destroyers start to turn after about 1.6 seconds, cruisers after 2.4, and battleships and carriers after 3; before, they turned at once.",
+"艦が自動で魚雷を避ける反応が遅くなり、魚雷が当たりやすくなりました。発見してから旋回を始めるまで、駆逐艦は約 1.6 秒、巡洋艦は約 2.4 秒、戦艦と空母は約 3 秒かかります。以前はすぐに旋回していました。"
+],
+"3D 画面里，自己的战舰进入烟幕后仍能看清。": [
+"In 3D you can still see your own ships inside a smoke screen.",
+"3D 画面で、自分の艦が煙幕の中にいても見えるようになりました。"
+],
+"烟幕、舰船的黑烟和鱼雷航迹会不停闪烁。": [
+"Smoke screens, smoke from ships and torpedo wakes flickered all the time.",
+"煙幕、艦から出る煙、魚雷の航跡が絶えずちらついていました。"
+],
+"战舰很多的大战里（例如沙盒 40 对 40），部分烟雾和特效会时有时无。": [
+"In very large battles, such as 40 against 40 in the sandbox, some smoke and effects came and went.",
+"サンドボックスの 40 対 40 のような大規模な戦闘で、一部の煙やエフェクトが出たり消えたりしていました。"
+],
+"敌舰在烟幕或山的边缘时，会快速地消失又出现。": [
+"Enemy ships at the edge of smoke or a mountain vanished and reappeared rapidly.",
+"煙幕や山の端にいる敵艦が、すばやく消えたり現れたりしていました。"
+],
+"战列舰、航母等大型战舰在狭窄水道里会顶住岸边动不了，现在会自动倒车离开。": [
+"Battleships, carriers and other large ships got stuck against the shore in narrow channels. Now they go astern and get clear on their own.",
+"戦艦や空母などの大型艦が、狭い水路で岸に引っかかって動けなくなっていました。自動で後進して離れるようにしました。"
+],
+"3–4 人联机、战舰很多时，队友战舰的位置更新很慢，看起来停在原地。": [
+"In online battles with 3–4 players and many ships, the positions of teammates' ships were updated so slowly that they seemed to stand still.",
+"3～4 人のオンライン対戦で艦が多いと、味方の艦の位置の更新が遅く、止まっているように見えていました。"
+],
+"可以和 1.4.3 到 1.5.3 的版本一起联机，鱼雷的规则以房主的版本为准。存档可以继续使用。": [
+"Works online with versions 1.4.3 to 1.5.3; the torpedo rules follow the host's version. Your saved game carries over.",
+"バージョン 1.4.3 から 1.5.3 とオンラインで一緒に遊べます。魚雷のルールはホストのバージョンに従います。セーブデータはそのまま使えます。"
 ]
 }

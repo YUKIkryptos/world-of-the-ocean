@@ -485,7 +485,7 @@ i.cw{font-style:normal;color:#ffd27a;font-weight:700}
       <li><b>雷达 / 水听</b>：雷达能找出范围内的敌舰、飞机，也能更早发现导弹；水听和潜艇的听音器能找出敌舰和潜艇，也能更早发现鱼雷。哪些战舰带有它们，看战舰卡片的「特性」。雷达开机会被对方截获大致方位。</li>
       <li><b>发现鱼雷和导弹</b>：敌方刚发射时你看不到它们，要等它们接近到一定距离才会显示。每艘战舰的发现距离不同，写在战舰卡片的「发现来袭」里；只选中一艘舰时，青色虚线圈就是它发现鱼雷的距离。射程越远的鱼雷越容易被发现。开启水听或听音器会大幅拉远发现鱼雷的距离，开启雷达会拉远发现导弹的距离，飞机也能帮忙发现。防空炮和防空导弹只能打已经发现的导弹。你的鱼雷和导弹对敌方也是这样。</li>
       <li><b>鱼雷伤害</b>：同一枚鱼雷打战列舰的伤害是基础值的 1.5 倍，打航母是 1.3 倍，打驱逐舰和潜艇是 0.75 倍，再按目标的「鱼雷防护」减少（最多减 40%）。舰船卡片上写的都是每发的实际伤害。</li>
-      <li><b>规避鱼雷</b>：战舰发现驶来的鱼雷后会自动转向躲避，但发现得晚就来不及。靠近驱逐舰和潜艇时记得开水听。</li>
+      <li><b>规避鱼雷</b>：战舰发现驶来的鱼雷后会自动转向躲避，但要过一会儿才有反应：驱逐舰约 1.6 秒，巡洋舰约 2.4 秒，战列舰和航母约 3 秒。看到鱼雷时最好自己下令转向，别只靠自动躲避。靠近驱逐舰和潜艇时记得开水听。</li>
       <li><b>深水炸弹</b>：所有驱逐舰都带，专门攻击下潜的潜艇，对水面舰艇无效。驱逐舰不用开水听，也能听到附近的潜艇（二战 5 km、冷战 6.5 km、现代 7.5 km）；潜艇进入射程后会自动投放。也可以点武器栏的「深弹」（快捷键 L）手动投一组：附近没有发现潜艇时，二战驱逐舰投在舰尾后方，冷战和现代驱逐舰用火箭投到舰首前方，炸中就能找出藏着的潜艇。点已发现的潜艇，驱逐舰会追过去攻击。</li>
       <li><b>烟幕与潜艇</b>：驱逐舰能放烟幕。潜艇下潜后，敌方只能靠声呐、水听和反潜直升机发现它。用潜艇时要避开驱逐舰，电池耗尽会被迫上浮。</li>
       <li><b>航母</b>：每艘航母有 3–5 个中队位，在「我的舰队」里分配三种飞机：制空战斗机（拦截敌机，也可当侦察机）、鱼雷机（投放鱼雷）、炸弹机（俯冲投弹，容易引起火灾）。选中中队点海面巡逻、点敌舰空袭；选中航母点敌舰会自动放飞待命的攻击机；敌机来袭时制空战斗机会自动起飞拦截。</li>
@@ -714,11 +714,11 @@ const SHIPS={
  fletcher:{c:'dd',n:'弗莱彻',en:'Fletcher',nat:'美国',cost:150,pr:0,hp:18500,kn:36.5,det:6.8,adet:3.6,L:56,Wd:12,gun:{cal:127,t:5,g:1,rel:3,rng:11.9,he:1800,fire:5,ap:2200},tor:{n:10,dmg:19033,rng:10.5,kn:66,rel:106},aa:[150,4],smoke:1,
   d:'全能型驱逐舰：5 门 127mm 速射炮、10 联装鱼雷，烟幕时间长。',tur:[[.35,1],[.24,1],[-.2,1],[-.3,1],[-.4,1]],sup:[.1,.15,.56],fun:[[0,.24],[-.08,.24]],tl:[[-.14,0]]},
  gearing:{c:'dd',n:'基林',en:'Gearing',nat:'美国',cost:165,pr:1200,hp:19400,kn:36,det:7.6,adet:3.7,L:58,Wd:12,gun:{cal:127,t:3,g:2,rel:3,rng:12,he:1800,fire:5,ap:2200},tor:{n:10,dmg:16767,rng:16.5,kn:55,rel:124},aa:[180,4],smoke:1,
-  d:'美国末代驱逐舰：6 门 127mm 速射炮，两座五联装鱼雷射程 16.5 km。',tur:[[.34,2],[.22,2],[-.36,2]],sup:[.1,.15,.56],fun:[[0,.22],[-.1,.22]],tl:[[-.12,0],[-.2,0]]},
+  d:'美国末代驱逐舰：6 门 127mm 速射炮，两座五联装鱼雷射程 20.5 km。',tur:[[.34,2],[.22,2],[-.36,2]],sup:[.1,.15,.56],fun:[[0,.22],[-.1,.22]],tl:[[-.12,0],[-.2,0]]},
  yugumo:{c:'dd',n:'夕云',en:'Yūgumo',nat:'日本',cost:155,pr:1500,hp:16100,kn:35,det:6.6,adet:3.2,L:57,Wd:11,gun:{cal:127,t:3,g:2,rel:6,rng:10.6,he:2100,fire:7,ap:2900},tor:{n:8,dmg:21100,rng:12,kn:67,rel:112},aa:[120,3],smoke:1,
   d:'隐蔽型鱼雷驱逐舰：隐蔽距离只有 6.6 km，8 枚 610mm 氧气鱼雷。',tur:[[.35,2],[-.25,2],[-.36,2]],sup:[.18,.13,.55],fun:[[.06,.24],[-.04,.2]],tl:[[-.1,0],[-.18,0]]},
  shimakaze:{c:'dd',n:'岛风',en:'Shimakaze',nat:'日本',cost:160,pr:2400,hp:17900,kn:39,det:7.6,adet:4.2,L:60,Wd:12,gun:{cal:127,t:3,g:2,rel:5.7,rng:11.4,he:2100,fire:7,ap:2900},tor:{n:15,dmg:20967,rng:20,kn:62,rel:150},aa:[170,3.6],smoke:1,
-  d:'鱼雷驱逐舰：三座五联装 610mm 鱼雷，射程 20 km，航速 39 节。',tur:[[.35,2],[-.3,2],[-.4,2]],sup:[.19,.13,.56],fun:[[.08,.24],[0,.22]],tl:[[-.07,0],[-.14,0],[-.21,0]]},
+  d:'鱼雷驱逐舰：三座五联装 610mm 鱼雷，射程 25 km，航速 39 节。',tur:[[.35,2],[-.3,2],[-.4,2]],sup:[.19,.13,.56],fun:[[.08,.24],[0,.22]],tl:[[-.07,0],[-.14,0],[-.21,0]]},
  baltimore:{c:'ca',n:'巴尔的摩',en:'Baltimore',nat:'美国',cost:240,pr:0,hp:42700,kn:33,det:13.4,adet:9,L:74,Wd:16,gun:{cal:203,t:3,g:3,rel:15,rng:15.4,he:2800,fire:14,ap:5100},sec:{rng:5,rel:6,he:1800,fire:5,n:2},aa:[300,5.8],tdr:.19,
   d:'标准重巡：9 门 203mm 超重弹主炮，装甲坚固、平衡耐打。',tur:[[.32,3],[.19,3],[-.34,3]],sup:[.04,.2,.6],fun:[[-.05,.22]]},
  eugen:{c:'ca',n:'欧根亲王',en:'Prinz Eugen',nat:'德国',cost:235,pr:1200,hp:39400,kn:32.5,det:12.6,adet:8.2,L:76,Wd:15,gun:{cal:203,t:4,g:2,rel:10,rng:15.1,he:2500,fire:14,ap:5900},sec:{rng:5,rel:4,he:1200,fire:5,n:2},tor:{n:6,dmg:14400,rng:6,kn:64,rel:84},aa:[380,5],search:{type:'hydro',r:6,dur:100,cd:120},tdr:.2,
@@ -744,7 +744,7 @@ const SHIPS={
  gato:{c:'ss',n:'加托',en:'Gato',nat:'美国',cost:180,pr:0,hp:13300,kn:20,skn:13,det:5.8,adet:3.6,L:48,Wd:9,tor:{n:6,dmg:10700,rng:8,kn:62,rel:80},search:{type:'phone',r:8,dur:30,cd:60},bat:90,
   d:'美国舰队潜艇：性能均衡的入门潜艇，听音器能听到 8 km 内的水面舰。',tur:[],sup:[.02,.2,.4],fun:[]},
  balao:{c:'ss',n:'白鱼',en:'Balao',nat:'美国',cost:200,pr:1500,hp:14500,kn:20,skn:15,det:5.6,adet:3.5,L:50,Wd:9,tor:{n:6,dmg:11300,rng:9,kn:64,rel:75},search:{type:'phone',r:9,dur:30,cd:60},bat:100,
-  d:'美国潜艇：鱼雷伤害高、射程 9 km，听音器能听到 9 km 内的水面舰。',tur:[],sup:[.02,.2,.42],fun:[]},
+  d:'美国潜艇：鱼雷伤害高、射程 11.5 km，听音器能听到 9 km 内的水面舰。',tur:[],sup:[.02,.2,.42],fun:[]},
  u2501:{c:'ss',n:'U-2501',en:'U-2501',nat:'德国',cost:190,pr:2000,hp:14000,kn:16,skn:17,det:5,adet:3.2,L:52,Wd:9,tor:{n:6,dmg:12000,rng:7.5,kn:67,rel:60},search:{type:'phone',r:7.5,dur:30,cd:60},bat:140,
   d:'XXI 型潜艇：水下比水面还快，电池最耐用，鱼雷装填快。',tur:[],sup:[.06,.26,.36],fun:[]},
  akagi:{c:'cv',n:'赤城',en:'Akagi',nat:'日本',cost:500,pr:0,hp:63600,kn:31,det:14.6,adet:10.5,L:118,Wd:26,sec:{rng:4.5,rel:6,he:1500,fire:7,n:2},aa:[200,4],tdr:.22,slots:4,wingK:.84,
@@ -767,7 +767,7 @@ const SHIPS={
  atlanta:{c:'ca',n:'亚特兰大',en:'Atlanta',nat:'美国',cost:200,pr:1000,hp:31500,kn:33,det:9.4,adet:6.5,L:70,Wd:13,gun:{cal:127,t:8,g:2,rel:3.5,rng:11.5,he:1800,fire:5,ap:2200},tor:{n:8,dmg:12000,rng:8,kn:55,rel:100},aa:[420,5.8],d:'防空巡洋舰：8 座双联 127mm 炮，射速极快、防空很强，但装甲薄。'},
  kongo:{c:'bb',n:'金刚',en:'Kongō',nat:'日本',cost:300,pr:1300,hp:53000,kn:30.5,det:15.2,adet:11,L:94,Wd:17,gun:{cal:356,t:4,g:2,rel:27,rng:18.5,he:5000,fire:30,ap:10000},sec:{rng:5,rel:7,he:1500,fire:7,n:2},aa:[200,4],tdr:.14,d:'由战列巡洋舰改装的高速战列舰：航速快，装甲较薄。'},
  mogami:{c:'ca',n:'最上',en:'Mogami',nat:'日本',cost:250,pr:1700,hp:41000,kn:35,det:12.5,adet:8.3,L:78,Wd:14,gun:{cal:155,t:5,g:3,rel:9,rng:15,he:2200,fire:9,ap:3100},tor:{n:12,dmg:20967,rng:10,kn:67,rel:90},aa:[220,4.5],tdr:.15,d:'日本巡洋舰：5 座三联 155mm 炮，一次齐射 15 发，还带长矛鱼雷。'},
- kagero:{c:'dd',n:'阳炎',en:'Kagerō',nat:'日本',cost:150,pr:1100,hp:15800,kn:35,det:6.1,adet:3.1,L:56,Wd:11,gun:{cal:127,t:3,g:2,rel:6,rng:10.5,he:2100,fire:7,ap:2900},tor:{n:8,dmg:21100,rng:12,kn:57,rel:110},aa:[100,3],smoke:1,d:'日本驱逐舰：隐蔽好，鱼雷射程 12 km。'},
+ kagero:{c:'dd',n:'阳炎',en:'Kagerō',nat:'日本',cost:150,pr:1100,hp:15800,kn:35,det:6.1,adet:3.1,L:56,Wd:11,gun:{cal:127,t:3,g:2,rel:6,rng:10.5,he:2100,fire:7,ap:2900},tor:{n:8,dmg:21100,rng:12,kn:57,rel:110},aa:[100,3],smoke:1,d:'日本驱逐舰：隐蔽好，鱼雷射程 15 km。'},
  nelson:{c:'bb',n:'纳尔逊',en:'Nelson',nat:'英国',cost:330,pr:1600,hp:61000,kn:23,det:15.6,adet:12.5,L:94,Wd:20,gun:{cal:406,t:3,g:3,rel:30,rng:17,he:5300,fire:34,ap:11800},sec:{rng:5,rel:6,he:1500,fire:7,n:2},aa:[300,4.5],tdr:.2,d:'英国战列舰：3 座三联 406mm 炮全部集中在舰桥前方，航速很慢。'},
  z23:{c:'dd',n:'Z-23',en:'Z-23',nat:'德国',cost:160,pr:1200,hp:19000,kn:36,det:7.2,adet:3.6,L:60,Wd:12,gun:{cal:150,t:4,g:1,rel:7.5,rng:12,he:2200,fire:9,ap:3000},tor:{n:8,dmg:14400,rng:9,kn:64,rel:90},aa:[200,4],search:{type:'hydro',r:5,dur:100,cd:120},smoke:1,d:'德国驱逐舰：150mm 大口径主炮，带水听。'},
  type7:{c:'ss',n:'VIIC 型 U 艇',en:'Type VIIC U-boat',nat:'德国',cost:170,pr:1000,hp:12000,kn:17.7,skn:11,det:5.5,adet:3.4,L:44,Wd:8,tor:{n:5,dmg:12000,rng:8,kn:60,rel:75},search:{type:'phone',r:7,dur:30,cd:60},bat:100,d:'德国潜艇：小巧隐蔽，造价低。'},
@@ -824,7 +824,7 @@ const SHIPS={
  newjersey:{c:'bb',n:'新泽西（1982）',en:'New Jersey (1982)',nat:'美国',era:'cw',cost:720,gd:260,hp:92000,kn:33,det:16,adet:13,L:100,Wd:20,gun:{cal:406,t:3,g:3,rel:28,rng:24,he:5700,fire:36,ap:13500},sec:{rng:6,rel:3,he:2200,fire:6,n:2},aa:[700,5],search:{type:'radar',r:12,dur:40,cd:150},tdr:.3,
   bm:{a:{sn:'鱼叉',n:4,am:4,d:12000,r:30,v:115,rel:45,fc:15},s:{am:24,r:3.5,v:300,rel:2,kill:.7,adm:1500}},d:'现代化改装的衣阿华级：9 门 406mm 主炮，加装鱼叉、战斧导弹和密集阵近防炮。'},
  losangeles:{c:'ss',n:'洛杉矶级',en:'Los Angeles',nat:'美国',era:'cw',cost:400,gd:150,hp:22000,kn:20,skn:33,det:4.4,adet:3,L:56,Wd:9,tor:{n:4,dmg:22000,rng:14,kn:55,rel:50},search:{type:'phone',r:14,dur:40,cd:50},bat:9999,
-  bm:{a:{sn:'鱼叉',n:1,am:4,d:12000,r:28,v:115,rel:50,fc:15}},d:'核动力攻击潜艇：不受电池限制、可以一直潜航，水下 33 节，鱼雷射程 14 km，还能发射鱼叉导弹。'},
+  bm:{a:{sn:'鱼叉',n:1,am:4,d:12000,r:28,v:115,rel:50,fc:15}},d:'核动力攻击潜艇：不受电池限制、可以一直潜航，水下 33 节，鱼雷射程 17.5 km，还能发射鱼叉导弹。'},
  alfa:{c:'ss',n:'阿尔法级',en:'Alfa',nat:'苏联',era:'cw',cost:380,gd:150,hp:19000,kn:14,skn:41,det:5,adet:3.4,L:46,Wd:10,tor:{n:6,dmg:20000,rng:12,kn:50,rel:45},search:{type:'phone',r:12,dur:40,cd:50},bat:9999,d:'钛合金核潜艇：水下 41 节，史上最快的潜艇之一，可以一直潜航。'},
  nimitz:{c:'cv',n:'尼米兹',en:'Nimitz',nat:'美国',era:'cw',cost:1100,gd:350,hp:180000,kn:31.5,det:18,adet:13,L:132,Wd:30,aa:[700,4],tdr:.4,slots:6,wingK:1.2,jet:1.5,resK:1.2,
   bm:{s:{sn:'海麻雀',am:16,r:8,v:220,rel:5,kill:.85,adm:3000}},d:'核动力超级航母：6 个中队位、每队 7 架喷气式飞机，飞机更快、更耐打。'},
@@ -978,7 +978,7 @@ const SHIPS={
  forbin:{c:'dd',n:'福尔班',en:'Forbin',nat:'法国',era:'mod',fl:1,rk:5,cost:540,hp:37000,kn:29,det:7.8,adet:6,L:70,Wd:14.5,gun:{cal:76,t:2,g:1,rel:.8,rng:18,he:1100,fire:4,ap:1500},aa:[420,5.4],search:{type:'radar',r:15.5,dur:45,cd:135},tdr:.1,
   bm:{a:{sn:'飞鱼',n:4,am:3,d:13000,r:34,v:125,rel:45,fc:17},s:{sn:'紫菀-30',am:32,r:16,v:290,rel:3.5,kill:.92,adm:3800}},d:'法国地平线级防空驱逐舰：紫菀-30 防空导弹射程 16 km，速度快。'},
  suffren:{c:'ss',n:'叙弗伦',en:'Suffren',nat:'法国',era:'mod',fl:1,rk:6,cost:500,hp:23500,kn:16,skn:28,det:3.5,adet:2.3,L:54,Wd:10.5,tor:{n:4,dmg:24500,rng:16,kn:58,rel:36},search:{type:'phone',r:15.5,dur:40,cd:45},bat:9999,
-  bm:{a:{sn:'海军巡航导弹',n:2,am:4,d:15000,r:36,v:110,rel:50,fc:20}},d:'法国新一代攻击核潜艇：X 形尾舵，很安静，鱼雷射程 16 km、装填快。'},
+  bm:{a:{sn:'海军巡航导弹',n:2,am:4,d:15000,r:36,v:110,rel:50,fc:20}},d:'法国新一代攻击核潜艇：X 形尾舵，很安静，鱼雷射程 20 km、装填快。'},
  daring:{c:'dd',n:'勇敢（45 型）',en:'Daring (Type 45)',nat:'英国',era:'mod',fl:1,rk:6,cost:535,hp:43000,kn:32,det:7.9,adet:6.1,L:70,Wd:15.5,gun:{cal:114,t:1,g:1,rel:2,rng:21,he:2100,fire:6,ap:2500},aa:[400,5.4],search:{type:'radar',r:17,dur:45,cd:130},tdr:.12,
   bm:{a:{sn:'鱼叉',n:2,am:5,d:13000,r:30,v:115,rel:40,fc:15},s:{sn:'紫菀-30',am:32,r:17,v:290,rel:3,kill:.93,adm:3800}},d:'英国防空驱逐舰：高桅顶端的球形雷达能看到 17 km，防空导弹拦截率很高。'},
  astute:{c:'ss',n:'机敏级',en:'Astute',nat:'英国',era:'mod',fl:1,rk:7,cost:530,hp:26500,kn:20,skn:30,det:3.5,adet:2.3,L:56,Wd:11.5,tor:{n:6,dmg:25500,rng:15,kn:60,rel:42},search:{type:'phone',r:16.5,dur:40,cd:45},bat:9999,
@@ -1142,10 +1142,11 @@ for(const k in SHIPS){const S=SHIPS[k],[a,b,m]=SPT[S.c],e=S.era==='cw'?1:S.era==
 // ships that carried mines: mines per drop
 const MINER={benson:5,gato:4,balao:4,kagero:4,yugumo:4,javelin:4,tclass:4,z23:6,z1:6,type7:4,maestrale:5,abruzzi:6,fantasque:5,tashkent:6,gnevny:6,gorky:6,kavkaz:6,sovremenny:5,udaloy:5,fubuki:4,t22:5,konigsberg:6,type9:4,mogador:5,bertin:6,lanciere:5,regolo:6,leningrad:6,chapayev:6,k21:5,sverdlov:6,jinan:5,danyang:4,ognevoy:5,krym:6,l3:6,darecco:6,nurnberg:6,trekronor:6,halland:5,blyskawica:5};
 // Cold War ships are unlocked with silver for now; gd keeps their price in gold for the day gold can be obtained
-for(const k in SHIPS){const S=SHIPS[k],D=CD[S.c];if(S.gd)S.pr=Math.round(S.gd*.25)*100;Object.assign(S,{key:k,acc:D.acc*.8,turn:D.turn*.34,sdet:D.sdet,son:D.son,size:D.size,spd:S.kn*KN,sspd:(S.skn||0)*KN,tdr:Math.min(TDRMAX,S.tdr||0),aaD:S.aa?S.aa[0]:0,aaR:S.aa?S.aa[1]*KM:0,W:{},slots:S.slots||0});
+const TRG=1.25,TDM=.9;// torpedo range and damage compared with the source values
+for(const k in SHIPS){const S=SHIPS[k],D=CD[S.c];if(S.tor){S.tor={...S.tor,r0:S.tor.rng,rng:Math.round(S.tor.rng*TRG*2)/2,dmg:Math.round(S.tor.dmg*TDM/50)*50}}if(S.gd)S.pr=Math.round(S.gd*.25)*100;Object.assign(S,{key:k,acc:D.acc*.8,turn:D.turn*.34,sdet:D.sdet,son:D.son,size:D.size,spd:S.kn*KN,sspd:(S.skn||0)*KN,tdr:Math.min(TDRMAX,S.tdr||0),aaD:S.aa?S.aa[0]:0,aaR:S.aa?S.aa[1]*KM:0,W:{},slots:S.slots||0});
  if(S.gun){const g=S.gun;S.W.gun={r:g.rng*KM,rel:g.rel*RK,n:g.t,mult:g.g,he:g.he,ap:g.ap,sap:g.sap||0,kr:g.kr,ov:g.ov,fc:1-Math.pow(1-g.fire/100,g.g),v:(g.cal>=380?400:g.cal>=200?430:460)*(g.vk||1),sp:D.sp,big:g.cal>=380}}
  if(S.sec){const g=S.sec;S.W.sec={r:g.rng*KM,rel:g.rel*RK,n:g.n,mult:2,he:g.he,ap:0,fc:g.fire/100,v:460,sp:24,big:false}}
- if(S.tor){const t=S.tor;S.W.tor={r:t.rng*KM,rel:t.rel*RK,n:t.n,d:t.dmg,v:t.kn*KN*TK,vf:clamp(.8+t.rng*.02,.85,1.2)*((S.tr||[]).includes('lance')?1.2:1)*((S.tr||[]).includes('deep')?.65:1)*(S.era?.8:1),dp:(S.tr||[]).includes('deep')?1:0}}
+ if(S.tor){const t=S.tor;S.W.tor={r:t.rng*KM,rel:t.rel*RK,n:t.n,d:t.dmg,v:t.kn*KN*TK,r0:t.r0*KM,vf:clamp(.8+t.r0*.02,.85,1.2)*((S.tr||[]).includes('lance')?1.2:1)*((S.tr||[]).includes('deep')?.65:1)*(S.era?.8:1),dp:(S.tr||[]).includes('deep')?1:0}}
  // depth charges: the older destroyers roll them off the stern and throw them to both sides, later ones fire them with rockets. son: how far a submerged boat is heard without switching anything on
  if(S.c==='dd'){const q=S.era==='mod'?[6,10,2100,7.5]:S.era==='cw'?[5,8,1900,6.5]:[3.5,6,1700,5];S.son=q[3];S.W.dc={r:q[0]*KM,rel:20*RK,n:q[1],d:q[2],rk:S.era?1:0}}
  if(S.search)S.SR={type:S.search.type,r:S.search.r*KM,dur:S.search.dur,cd:S.search.cd*RK};
@@ -1936,7 +1937,7 @@ function drawShip(c,s,px){
  if(C.HL&&!MD.cv&&mid&&!s.dead){const q=s.wing[s.wing.length-1],o=MD.P.find(o=>o.t==='H');if(o&&q&&q.n>0&&q.state!=='fly'&&q.state!=='rtb')plane(c,o.x-.5,o.y,0,Math.min(.62,w*.042),side?'#d3dae0':'#5c636b','hl',-1)}
  fires(c,s,L,w,ult);c.restore()}
 
-const AIR={ft:{n:'制空',full:'制空战斗机',k:6,hp:1700,spd:101,fuel:180,ad:220},tb:{n:'鱼雷',full:'鱼雷机',k:6,hp:2600,spd:90,fuel:195,ad:30,tor:7767,tkn:40,trng:7},db:{n:'炸弹',full:'炸弹机',k:6,hp:2250,spd:93,fuel:195,ad:30,bomb:5300,fc:.3},
+const AIR={ft:{n:'制空',full:'制空战斗机',k:6,hp:1700,spd:101,fuel:180,ad:220},tb:{n:'鱼雷',full:'鱼雷机',k:6,hp:2600,spd:90,fuel:195,ad:30,tor:7000,tkn:40,trng:7},db:{n:'炸弹',full:'炸弹机',k:6,hp:2250,spd:93,fuel:195,ad:30,bomb:5300,fc:.3},
  // anti-submarine helicopter: son = dipping sonar while hovering, sonM = while flying (world units), am = drops per sortie
  hl:{n:'直升机',full:'反潜直升机',k:1,hp:2600,spd:62,fuel:100,ad:0,son:240,sonM:120,am:2,asw:1400,tkn:52,trng:7,arm:40}};
 const WT=['ft','tb','db'];
@@ -3044,6 +3045,8 @@ function emitWake(s,dt,spd){const C=s.C;if(s.dead||spd<3||(s.sub&&s.side!==1)||g
 function stepFort(s,dt){s.v=0;if(s.dead){if(s.dead>6)return;s.dead+=dt;if(Math.random()<dt*5)FX.push(smokeFx(s.x+rnd(-12,12),s.y+rnd(-12,12),9,s.side));return}
  s.ta+=clamp(adiff(s.aim,s.ta),-1.4*dt,1.4*dt);for(const w of s.weps)if(w.cd>0)w.cd=Math.max(0,w.cd-dt);s.hurtT=Math.max(0,s.hurtT-dt);s.bloom=Math.max(0,s.bloom-dt);
  if(s.fires.length){const k=s.fires.length;s.fires=s.fires.map(f=>f-dt).filter(f=>f>0);const a=s.max*.0025*k*dt;s.hp-=a;dealt(s.fsrc,7,s,a);if(Math.random()<dt*k*3)FX.push(smokeFx(s.x+rnd(-14,14),s.y+rnd(-14,14),7,s.side));if(s.hp<=0){s.hp=1;hurt(s,1,s.x,s.y,0)}}}
+// seconds from seeing a torpedo to putting the rudder over
+const DGT={dd:1.6,ss:2,ca:2.4,bb:2.9,cv:3.1};
 function stepShip(s,dt){
  const C=s.C;if(C.st){stepFort(s,dt);return}
  if(s.dead){if(s.dead>6)return;s.dead+=dt;s.v*=1-dt;
@@ -3054,7 +3057,8 @@ function stepShip(s,dt){
  s.qT+=dt;if(C.rep){if(s.qT>8&&s.repL>0&&s.hp<s.max&&!s.fires.length&&!s.fl.length&&G.phase==='battle'){const a=Math.min(s.max*.005*dt,s.repL,s.max-s.hp);s.hp+=a;s.repL-=a}}
  const bat=G.phase!=='hangar',eg_=s.md[1]>0?.5:1,vk=bat?eg_*(1-.12*s.fl.length)*(s.sub?1:ENV.sp):1;
  for(let i=0;i<3;i++)if(s.md[i]>0)s.md[i]-=dt;if(s.dcCD>0)s.dcCD-=dt;if(s.mnCD>0&&s.mnL<=0)s.mnCD-=dt;
- s.v+=clamp(Math.min(s.thr,s.swp?.6:1)*(s.sub?C.sspd:C.spd*(s.bst>0?C.BST.k:1))*vk-s.v,-C.acc*dt,C.acc*eg_*dt*(s.bst>0?1.6:1));
+ if(s.bkT>0)s.bkT-=dt;
+ s.v+=clamp((s.bkT>0?-.4:Math.min(s.thr,s.swp?.6:1))*(s.sub?C.sspd:C.spd*(s.bst>0?C.BST.k:1))*vk-s.v,-C.acc*dt,C.acc*eg_*dt*(s.bst>0?1.6:1));
  const tr=C.turn*(s.md[0]>0?.15:1)*clamp(.3+Math.abs(s.v)/C.spd,.55,1)*dt;s.a+=clamp(adiff(s.ha,s.a),-tr,tr);
  s.ta+=clamp(adiff(s.aim,s.ta),-1.4*dt,1.4*dt);
  for(const w of s.weps)if(w.cd>0)w.cd=Math.max(0,w.cd-dt*(s.md[2]>0&&(w.k==='gun'||w.k==='tor')?.55:1));
@@ -3064,9 +3068,10 @@ function stepShip(s,dt){
  if(s.mnL>0&&G.phase==='battle')layStep(s);
  if(s.smkT>0){s.smkT-=dt;s.smkE+=dt;if(s.smkE>.35){s.smkE=0;addSmoke(s.x-Math.cos(s.a)*C.L*.5,s.y-Math.sin(s.a)*C.L*.5,rnd(80,100),s.side)}}
  if(s.hp<s.max*.4&&Math.random()<dt*2)FX.push(smokeFx(s.x+Math.cos(s.a)*rnd(-.3,.3)*C.L,s.y+Math.sin(s.a)*rnd(-.3,.3)*C.L,6,s.side));
- if(s.dodgeT>0)s.dodgeT-=dt;else if(G.phase==='battle'&&G.net!=='guest'){for(const t of TP){if(t.side===s.side||(t.as?s.cls!=='ss':s.sub)||!seenP(t,s.side))continue;const dx=s.x-t.x,dy=s.y-t.y;if(dx*dx+dy*dy>280*280)continue;if(Math.abs(adiff(Math.atan2(dy,dx),t.a))<.35){s.dodgeT=3.5;s.dodgeA=Math.abs(adiff(t.a,s.a))<PI/2?t.a:t.a+PI;break}}}
+ if(s.dodgeT>0)s.dodgeT-=dt;else if(G.phase==='battle'&&G.net!=='guest'){if(s.dgA&&G.t-s.dgS>2.5)s.dgA=0;for(const t of TP){if(t.side===s.side||(t.as?s.cls!=='ss':s.sub)||!seenP(t,s.side))continue;const dx=s.x-t.x,dy=s.y-t.y;if(dx*dx+dy*dy>280*280)continue;if(Math.abs(adiff(Math.atan2(dy,dx),t.a))<.35){s.dgS=G.t;if(!s.dgA)s.dgA=G.t+DGT[s.cls]*(.8+Math.random()*.4);if(G.t<s.dgA)break;s.dodgeT=3.5;s.dodgeA=Math.abs(adiff(t.a,s.a))<PI/2?t.a:t.a+PI;break}}}
  s.x+=Math.cos(s.a)*s.v*dt;s.y+=Math.sin(s.a)*s.v*dt;
- for(const f of[.42,0,-.42]){const px=s.x+Math.cos(s.a)*C.L*f,py=s.y+Math.sin(s.a)*C.L*f,v=landS(px,py)+C.Wd*.5;if(v>0){const[gx,gy]=landG(px,py),l=hyp(gx,gy)||1;s.x-=gx/l*v;s.y-=gy/l*v;s.v*=.96}}
+ let hitB=0;for(const f of[.42,0,-.42]){const px=s.x+Math.cos(s.a)*C.L*f,py=s.y+Math.sin(s.a)*C.L*f,v=landS(px,py)+C.Wd*.5;if(v>0){if(f>0)hitB=1;else if(f<0&&s.bkT>0)s.bkT=0;const[gx,gy]=landG(px,py),l=hyp(gx,gy)||1;s.x-=gx/l*v;s.y-=gy/l*v;s.v*=.96}}
+ if(hitB&&s.thr>.3&&!(s.bkT>0)){s.lc=(s.lc||0)+dt;if(s.lc>2.5){s.lc=0;s.bkT=7}}else if(s.lc>0)s.lc=Math.max(0,s.lc-dt);
  s.x=clamp(s.x,40,WORLD-40);s.y=clamp(s.y,40,WORLD-40);emitWake(s,dt,Math.abs(s.v))}
 // ---------- harbours: what happens inside the circle (see portSetup) ----------
 const portOf=s=>PT.find(p=>p.side===s.side&&(s.x-p.x)**2+(s.y-p.y)**2<p.r*p.r),airLow=s=>s.wing.some(q=>q.type==='hl'?q.n<q.max:q.n<q.max&&!flying(q))||(s.res0|0)>(s.res|0),portNeed=s=>s.hp<s.max-.5||s.fires.length>0||hurtN(s)||airLow(s);
@@ -3085,7 +3090,7 @@ function avoid(s,h,dd){const look=Math.min(dd+40,150+s.C.L+Math.abs(s.v)*4),m=s.
  const ok=a=>{const c=Math.cos(a),n=Math.sin(a);for(const f of[.35,.7,1])if(landS(s.x+c*look*f,s.y+n*look*f)>-m)return false;return true};
  h=dodgeMines(s,h,ok);if(ok(h))return h;const sg=s.avs||(s.ai&&s.ai.dir)||1;for(const d of[.4,.8,1.2,1.6,2.1,2.7]){if(ok(h+d*sg)){s.avs=sg;return h+d*sg}if(ok(h-d*sg)){s.avs=-sg;return h-d*sg}}return h+PI}
 function separate(){for(let i=0;i<SH.length;i++){const a=SH[i];if(a.dead||a.sub||a.C.st)continue;for(let j=i+1;j<SH.length;j++){const b=SH[j];if(b.dead||b.sub||b.C.st)continue;const dx=b.x-a.x,dy=b.y-a.y;if(Math.abs(dx)>150||Math.abs(dy)>150)continue;const d=hyp(dx,dy)||1,m=(a.C.L+b.C.L)*.34;if(d<m){const p=(m-d)/2;a.x-=dx/d*p;a.y-=dy/d*p;b.x+=dx/d*p;b.y+=dy/d*p}}}}
-function engageR(s,t){if(t&&t.sub){const q=s.C.W.dc;return q?q.rk?q.r*.5:50:300}if(s.cls==='ss')return s.C.W.tor?s.C.W.tor.r*.7:900;if(s.cls==='cv')return 1500;return Math.max(s.C.W.gun?s.C.W.gun.r*.9:0,s.C.W.tor&&s.cls==='dd'?s.C.W.tor.r*.6:0)}
+function engageR(s,t){if(t&&t.sub){const q=s.C.W.dc;return q?q.rk?q.r*.5:50:300}if(s.cls==='ss')return s.C.W.tor?s.C.W.tor.r0*.75:900;if(s.cls==='cv')return 1500;return Math.max(s.C.W.gun?s.C.W.gun.r*.9:0,s.C.W.tor&&s.cls==='dd'?s.C.W.tor.r0*.65:0)}
 // a ship whose next point lies inside its turning circle slows down instead of circling it
 function turnThr(s,h,dq,thr){const a=Math.abs(adiff(h,s.a));return a>.35&&dq<2.2*s.C.spd/s.C.turn?Math.min(thr,Math.max(.08,1-a/1.3)):thr}
 // ---------- waypoint queue: u.order is the active order, u.wq the ones after it ----------
@@ -3205,7 +3210,7 @@ function autoFire(s){
  if(foes.length>40){if(G.t<(s.scT||0))return;s.scT=G.t+.12+Math.random()*.08}
  for(const w of s.weps){if(w.cd>0||(s.sub&&w.k==='gun'))continue;const P=s.C.W[w.k];
   if(w.k==='sam'){if(w.am>0)fireSAM(s,w,P);continue}if(w.k==='msl'&&w.am<=0)continue;if((w.k==='tor'&&manual(s.slot,'mt'))||(w.k==='msl'&&manual(s.slot,'mm')))continue;
-  const Rr=w.k==='tor'?P.r*.85:P.r;
+  const Rr=w.k==='tor'?P.r*.8:P.r;
   let t=null,bk=null;if(ot&&tgtOK(s.side,ot,w.k)&&hyp(ot.x-s.x,ot.y-s.y)<Rr){if(wayOpen(s,ot,w.k))t=ot;else bk=ot}
   if(!t){let bd=Rr;for(const e of foes){if(!tgtOK(s.side,e,w.k))continue;const d=hyp(e.x-s.x,e.y-s.y);if(d<bd){if(wayOpen(s,e,w.k)){bd=d;t=e}else if(!bk)bk=e}}}
   if(!t){if(bk&&w.k===mainW(s)){s.hbT=G.t;s.hbE=bk}continue}if(w.k===mainW(s))s.hbT=-9;
@@ -3219,7 +3224,7 @@ function discover(side,u){if(u.kind==='air')say(side,'air',0,8);else if(u.sub)sa
 function detect(dt){
  refresh();const obs={},units=[];for(const t of TEAMS){obs[t]=[...TSA[t],...TQF[t]];units.push(...TSA[t],...TQF[t])}
  for(const u of units){let sp=false,tr=0;
-  for(const t of TEAMS){if(t===u.side)continue;u.K[t]=Math.max(0,u.K[t]-dt);{let o=u.OB[t];if(!(o&&o.side===t&&(o.kind==='ship'?!o.dead:flying(o))&&sees(o,u)))o=obs[t].find(o=>sees(o,u));u.V[t]=!!o;if(o)u.OB[t]=o}if((u.V[t]||u.K[t]>0)&&!u.S[t]){u.S[t]=1;discover(t,u)}if(u.V[t])sp=true;if(u.K[t]>tr)tr=u.K[t]}
+  for(const t of TEAMS){if(t===u.side)continue;u.K[t]=Math.max(0,u.K[t]-dt);{let o=u.OB[t];if(!(o&&o.side===t&&(o.kind==='ship'?!o.dead:flying(o))&&sees(o,u)))o=obs[t].find(o=>sees(o,u));const VT=u.VT||(u.VT=[-9,-9,-9,-9]);if(o){u.OB[t]=o;VT[t]=G.t}u.V[t]=!!o||G.t-VT[t]<.8&&G.t>=VT[t]}if((u.V[t]||u.K[t]>0)&&!u.S[t]){u.S[t]=1;discover(t,u)}if(u.V[t])sp=true;if(u.K[t]>tr)tr=u.K[t]}
   if(u.side!==1){u.vis=!!u.V[1];u.track=u.K[1];if(u.vis||u.track>0){u.seen=true;u.lx=u.x;u.ly=u.y;u.lt=0}else u.lt+=dt}
   u.evis=sp;u.etr=tr}
  for(const q of ALLQ)if(!flying(q)){q.V.fill(0);q.K.fill(0);q.vis=q.evis=false;q.track=q.etr=0}
@@ -3827,7 +3832,11 @@ function sendCh(ch){if(!ch.r)return;const g=ch.side,p={q:ch.lastCmd,c:ch.cfgAck?
   if(G.cap)p.s.cp=[G.cap.pts.map(q=>[q.own==null?-1:locSide(g,q.own),q.by==null?-1:locSide(g,q.by),R(q.p*100),q.ct?1:0]),TEAMS.map(t=>[locSide(g,t),R(G.cap.sc[t])])];
   {const L=MN.filter(m=>mineKnown(m,g));p.s.mc=L.length;if(L.length){const st=ch.mi=(ch.mi||0)%L.length;p.s.mn=[];for(let i=0;i<Math.min(8,L.length);i++){const m=L[(st+i)%L.length];p.s.mn.push([m.id,R(m.x),R(m.y),locSide(g,m.side)])}ch.mi=st+8}}
   let js=JSON.stringify(p);const lim=3700;
-  if(js.length>lim&&al.length>6){let k=al.length;const st=ch.ai=(ch.ai||0)%k;while(js.length>lim&&k>6){k=Math.max(6,Math.floor(k*.75));p.s.al=Array.from({length:k},(_,i)=>al[(st+i)%al.length]);js=JSON.stringify(p)}
+  if(js.length>lim&&al.length>6){let k=al.length;const st=ch.ai=(ch.ai||0)%k,cut=m=>{while(js.length>lim&&k>m){k=Math.max(m,Math.floor(k*.8));p.s.al=Array.from({length:k},(_,i)=>al[(st+i)%al.length]);js=JSON.stringify(p)}};cut(24);
+   if(js.length>lim){const pic=x=>x[1]==='s'||x[1]==='h'||x[1]==='p';let n=p.e.filter(pic).length;while(js.length>lim&&n>8){for(let i=0,z=0;i<p.e.length&&z<4;)if(pic(p.e[i])){p.e.splice(i,1);z++;n--}else i++;js=JSON.stringify(p)}}
+   // torpedoes and missiles near the guest's own ships matter most
+   if(js.length>lim){const mine=aliveOf(g).filter(s=>s.slot===me),nr=x=>mine.reduce((a,s)=>Math.min(a,hyp(s.x-x[0],s.y-x[1])),1e9);for(const[L,m]of[[p.s.tp,14],[p.s.ms,8]])if(L.length>m){L.sort((a,b)=>nr(a)-nr(b));while(js.length>lim&&L.length>m){L.length=Math.max(m,Math.floor(L.length*.8));js=JSON.stringify(p)}}}
+   cut(14);while(js.length>lim&&p.s.tp.length>8){p.s.tp.length--;js=JSON.stringify(p)}cut(6);
    // a guest may miss messages at a steady rhythm; now and then the turn jumps, so that no ship is left out every time
    ch.ai=st+k+(Math.random()<.35?Math.floor(Math.random()*al.length):0)}
   while(js.length>lim&&p.s.tp.length>4){p.s.tp.length=Math.floor(p.s.tp.length*.7);js=JSON.stringify(p)}
@@ -4346,9 +4355,10 @@ function edgeMarks(c){const now=performance.now(),x0=30,x1=W-30,y0=74,y1=H-190;f
   c.save();c.translate(x,y);c.fillStyle='rgba(5,22,36,.9)';c.strokeStyle=SLC[m.slot]||'#fff';c.lineWidth=2.4;c.beginPath();c.arc(0,0,15,0,TAU);c.fill();c.stroke();c.save();c.rotate(a);c.fillStyle=SLC[m.slot]||'#fff';c.beginPath();c.moveTo(25,0);c.lineTo(17,-6);c.lineTo(17,6);c.fill();c.restore();c.translate(-9.500,-9.500);c.scale(19/24,19/24);c.strokeStyle=SIGM[m.ty][1];c.lineWidth=2.6;c.lineJoin=c.lineCap='round';c.stroke(SIGQ[m.ty]);c.restore()}}
 // ---------- patch notes: one entry for every version, newest first (the build stops when the current version has none) ----------
 const NOTES=[
- {v:'1.5.4',d:'2027-01-02',s:[
-  ['改动',['「更新公告」补全了从 1.0.0 开始的全部版本，点版本号可以展开查看。']]],
-  n:'玩法没有变化，可以和 1.4.3 到 1.5.3 的版本一起联机。存档可以继续使用。'},
+ {v:'1.5.4',d:'2027-01-03',r:2,s:[
+  ['改动',['鱼雷射程提高 25%，例如弗莱彻从 10.5 km 提高到 13 km。鱼雷伤害降低 10%，鱼雷机也一样。','战舰自动躲避鱼雷的反应变慢，鱼雷更容易命中：发现鱼雷后，驱逐舰约 1.6 秒、巡洋舰约 2.4 秒、战列舰和航母约 3 秒才开始转向，以前是立刻转向。','3D 画面里，自己的战舰进入烟幕后仍能看清。','「更新公告」补全了从 1.0.0 开始的全部版本，点版本号可以展开查看。']],
+  ['修复',['烟幕、舰船的黑烟和鱼雷航迹会不停闪烁。','战舰很多的大战里（例如沙盒 40 对 40），部分烟雾和特效会时有时无。','敌舰在烟幕或山的边缘时，会快速地消失又出现。','战列舰、航母等大型战舰在狭窄水道里会顶住岸边动不了，现在会自动倒车离开。','3–4 人联机、战舰很多时，队友战舰的位置更新很慢，看起来停在原地。']]],
+  n:'可以和 1.4.3 到 1.5.3 的版本一起联机，鱼雷的规则以房主的版本为准。存档可以继续使用。'},
  {v:'1.5.3',d:'2027-01-02',s:[
   ['改动',['高山会挡住水面舰艇的视线，炮弹会打在山坡上。沙洲、浮冰和低矮的岛屿挡不住。','炮弹弹道改为近距离平直、远距离落角大。远处的炮弹可以越过山顶，躲得离山脚越近越安全。','飞机不受山的影响；雷达、水听和听音器仍能隔山发现敌舰；双方相距 2 km 以内时一定能互相发现。','反舰导弹可以飞过沙洲和低矮的陆地，只有高山能挡住；以前碰到任何陆地都会爆炸。','选中战舰时，主炮射程圈里打不到的海面画上红色斜线；山后看不到的海面会变暗；攻击路线被山挡住的地方画出红叉。','下令攻击后，如果目标被山挡住，战舰会自动绕到能开火的位置，舰艇卡片上显示「被山挡住」。电脑的战舰也会这样走位。','自动发射鱼雷前会先看中间有没有陆地，不再把鱼雷打到岸上。','段位赛的钻石 3、大师 4、宗师 2 级，敌方的苏联和俄罗斯舰队比相邻级别难得多，减弱了一些。','联机对战的速度固定，取消倍速按钮和房间规则里的「允许房主加速」。房间的战斗节奏最快为默认的「慢」，不能再选「原速」。单人模式不变。']]],
   n:'可以和 1.4.3 到 1.5.2 的版本一起联机，山的遮挡和固定速度以房主的版本为准。段位和存档继续使用。'},
@@ -4433,8 +4443,8 @@ const NOTES=[
   ['新增',['第一个正式版本：106 艘战舰，9 个国家，5 套编队方案，战舰升级，11 位舰长，美国海军军衔等级。','人机对战、剧情模式（38 关）、沙盒模式（最多 40 对 40）、2–4 人联机对战。','8 张地图、4 种地图大小、昼夜和天气、水雷、部件损伤与损管、占领据点。','手动操控鱼雷、导弹和舰载机，多段移动，自定义快捷键，音效和音乐。','支持中文、英文、日文。']],
   ['修复',['发布前修复：联机对战途中断线或服务器关闭时，双方会停在一场不会结束的战斗里。','发布前修复：联机对战中没有菜单，无法退出。','发布前修复：联机时的攻击提示用了房主的语言。']]]},
 ];
-const newsDot=()=>$('newsBtn').classList.toggle('dot',store.get('news','')!==NOTES[0].v);newsDot();
-function openNews(){lastFocus=$('newsBtn');$('newsL').innerHTML=NOTES.map((x,i)=>`<details class="hg"${i?'':' open'}><summary>v${x.v}<small>${x.d}</small></summary><div class="nw">${x.s.map(([h,l])=>`<h3>${h}</h3><ul>${l.map(t=>`<li>${t}</li>`).join('')}</ul>`).join('')}${x.n?`<p class="hint2">${x.n}</p>`:''}</div></details>`).join('');$('newsp').hidden=false;$('newsL').scrollTop=0;store.set('news',NOTES[0].v);newsDot();$('newsX').focus({preventScroll:true})}
+const newsDot=()=>$('newsBtn').classList.toggle('dot',store.get('news','')!==NOTES[0].v+(NOTES[0].r||''));newsDot();
+function openNews(){lastFocus=$('newsBtn');$('newsL').innerHTML=NOTES.map((x,i)=>`<details class="hg"${i?'':' open'}><summary>v${x.v}<small>${x.d}</small></summary><div class="nw">${x.s.map(([h,l])=>`<h3>${h}</h3><ul>${l.map(t=>`<li>${t}</li>`).join('')}</ul>`).join('')}${x.n?`<p class="hint2">${x.n}</p>`:''}</div></details>`).join('');$('newsp').hidden=false;$('newsL').scrollTop=0;store.set('news',NOTES[0].v+(NOTES[0].r||''));newsDot();$('newsX').focus({preventScroll:true})}
 const PANELS=['optp','helpp','newsp','medp','fleetp'];
 function closePanel(id){$(id).hidden=true;if(lastFocus&&lastFocus.isConnected)lastFocus.focus({preventScroll:true});else if(id==='optp')$('tiles').querySelector('button')?.focus({preventScroll:true})}
 const closePanels=()=>{for(const id of PANELS)$(id).hidden=true};

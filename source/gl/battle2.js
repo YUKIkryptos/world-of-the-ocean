@@ -1,7 +1,7 @@
 // ---------- smoke, water, fire and light: flat pictures that face the camera, all drawn at once ----------
 // a0 = place and size; a1 = kind, opacity, seed, turn; a2 = colour, stretch
 // kinds: 0 smoke 1 spray 2 fire 3 glow 4 streak 5 foam on the water 6 ring on the water 7 flash 8 splinter 9 light on the water 10 disc of a propeller
-const NPA=5200,NPG=1400;let LA,LG3;
+const NPA=12000,NPG=4000;let LA,LG3;
 class Layer{constructor(cap,ground){this.cap=cap;this.n=0;const g=this.g=new THREE.InstancedBufferGeometry();g.setAttribute('position',new THREE.BufferAttribute(new Float32Array([-1,-1,0,1,-1,0,1,1,0,-1,1,0]),3));g.setIndex([0,1,2,0,2,3]);this.A=[0,1,2].map(i=>{const a=new THREE.InstancedBufferAttribute(new Float32Array(cap*4),4).setUsage(THREE.DynamicDrawUsage);g.setAttribute('a'+i,a);return a});g.instanceCount=0;
   const m=new THREE.ShaderMaterial({uniforms:UU,transparent:true,depthWrite:false,depthTest:!!ground,side:THREE.DoubleSide,blending:THREE.CustomBlending,blendSrc:THREE.OneFactor,blendDst:THREE.OneMinusSrcAlphaFactor,vertexShader:`attribute vec4 a0,a1,a2;varying vec2 q;varying vec4 k;varying vec4 c;void main(){q=position.xy;k=a1;c=a2;float s=sin(a1.w),o=cos(a1.w);vec2 p=vec2(position.x*a2.w,position.y)*a0.w;p=vec2(p.x*o-p.y*s,p.x*s+p.y*o);vec3 w=a0.xyz;`+(ground?'w+=vec3(p.x,0.,p.y);':`w+=vec3(p.x,-p.y*${(ST*CT).toFixed(5)},p.y*${(CT*CT).toFixed(5)});`)+`gl_Position=projectionMatrix*viewMatrix*vec4(w,1.);}`,
    fragmentShader:`uniform sampler2D uN;uniform vec3 uSC,uHor;uniform float uT;varying vec2 q;varying vec4 k,c;void main(){float r=length(q),K=floor(k.x+.5),a=0.,add=0.;vec3 o=c.rgb;
